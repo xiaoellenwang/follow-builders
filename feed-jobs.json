@@ -1,6 +1,71 @@
 {
-  "generatedAt": "2026-11-28T07:30:09.730Z",
+  "generatedAt": "2026-11-29T07:03:10.271Z",
   "jobs": [
+    {
+      "title": "AI / ML Engineer",
+      "company": "FRACTAL TECHNOLOGIES PTE. LTD.",
+      "salary": "S$7,500 – S$8,500",
+      "type": "Full Time",
+      "skills": [
+        "Azure AI",
+        "Business Understanding",
+        "Teamwork"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/46c2c050e9211cab3bbef8c919c4f0a0",
+      "posted": "2026-11-29T06:12:43.000Z"
+    },
+    {
+      "title": "Full Stack Engineer (AI experience required)",
+      "company": "INTUIT RECRUITMENT PTE. LTD.",
+      "salary": "S$5,000 – S$7,600",
+      "type": "Contract",
+      "skills": [
+        "HTML + CSS",
+        "API Development",
+        "Front-End Architecture"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/032a57cbf593170283901f64588a91c6",
+      "posted": "2026-11-29T03:51:08.000Z"
+    },
+    {
+      "title": "Junior AI / ML Engineer #10481",
+      "company": "ANRADUS PTE. LTD.",
+      "salary": "S$3,000 – S$4,500",
+      "type": "Permanent",
+      "skills": [
+        "documentation of test results",
+        "Distributed Platforms",
+        "Ship Security"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/ed06d618d11eea67043caeeb02c86002",
+      "posted": "2026-11-28T18:33:05.000Z"
+    },
+    {
+      "title": "Senior Engineer , AI",
+      "company": "SINGAPORE POST LIMITED",
+      "salary": "S$8,500 – S$11,800",
+      "type": "Permanent",
+      "skills": [
+        "Data Quality Checks",
+        "Model Serving",
+        "Production Performance Management"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/c041d5279b551565bb485993318e5f2e",
+      "posted": "2026-11-28T11:56:11.000Z"
+    },
+    {
+      "title": "System Support Engineer (AI & IT)",
+      "company": "SEARCH AVENUE PRIVATE LIMITED",
+      "salary": "S$4,000 – S$5,000",
+      "type": "Permanent",
+      "skills": [
+        "Azure AI",
+        "Information Technology and Services",
+        "Windows Network Administration"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/e681ab44a236b156e28e074996b66422",
+      "posted": "2026-11-28T07:34:43.000Z"
+    },
     {
       "title": "Data Engineer for MSE",
       "company": "WEBSPARKS PTE. LTD.",
@@ -28,19 +93,6 @@
       "posted": "2026-11-27T20:28:38.000Z"
     },
     {
-      "title": "Assistant Vice President, Data AI & Governance (Job ID:10080968)",
-      "company": "MUFG BANK, LTD. SINGAPORE BRANCH",
-      "salary": "S$5,443 – S$10,996",
-      "type": "Permanent",
-      "skills": [
-        "Compliance Mindset Development",
-        "Matrix Management",
-        "Issue Escalation"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/33fc5034bbab00c8ebd37ae0b508ace1",
-      "posted": "2026-11-27T13:50:48.000Z"
-    },
-    {
       "title": "Data Scientist (AI Business Analyst)",
       "company": "ACHIEVE CAREER CONSULTANT PTE LTD",
       "salary": "S$5,000 – S$6,500",
@@ -65,19 +117,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/502ba700270d90d59a4a88b5ed8f6cb3",
       "posted": "2026-11-27T11:25:00.000Z"
-    },
-    {
-      "title": "Data Engineer (Software) - #1841",
-      "company": "JOBSTER PRIVATE LTD.",
-      "salary": "S$8,000 – S$10,000",
-      "type": "Contract",
-      "skills": [
-        "real-time applications",
-        "Health Promotion",
-        "Distributed Platforms"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/b3d7288b5c5f2c61f16fa6142f576149",
-      "posted": "2026-11-27T10:41:47.000Z"
     },
     {
       "title": "Software Engineer (AI Engineer) - #1840",
@@ -132,19 +171,6 @@
       "posted": "2026-11-27T08:54:50.000Z"
     },
     {
-      "title": "Chief Technology Officer (CTO) – Artificial Intelligence [ 5 days, Promenade ]",
-      "company": "ZHONG QI FUTURE (SINGAPORE) PTE. LTD.",
-      "salary": "S$19,000 – S$23,500",
-      "type": "Full Time",
-      "skills": [
-        "Technological Innovation",
-        "Leadership",
-        "Enterprise IT Infrastructure"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/8a4c008e3df9eb95717a17ab4406f2bb",
-      "posted": "2026-11-27T08:20:31.000Z"
-    },
-    {
       "title": "[T04] Machine Learning Engineer (ML) - Permanent Role",
       "company": "TALENTSIS PTE. LTD.",
       "salary": "S$5,500 – S$6,500",
@@ -158,43 +184,17 @@
       "posted": "2026-11-27T07:45:22.000Z"
     },
     {
-      "title": "Data Engineer - Databricks Platform",
-      "company": "KYNDRYL (SINGAPORE) PTE. LTD.",
-      "salary": "S$7,000 – S$10,000",
-      "type": "Full Time",
-      "skills": [
-        "Spark SQL",
-        "Apache Spark",
-        "Architecture"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/ef6e17bdd7dbed1c7b5c982c2032cac4",
-      "posted": "2026-11-27T07:15:34.000Z"
-    },
-    {
-      "title": "Data Engineer / Data Science Engineer",
-      "company": "TALENT TRADER GROUP PTE. LTD.",
-      "salary": "S$8,000 – S$15,000",
+      "title": "Lead Data Scientist – AI Evaluation",
+      "company": "ALLEGIS GROUP SINGAPORE PRIVATE LIMITED",
+      "salary": "S$8,000 – S$13,000",
       "type": "Contract",
       "skills": [
-        "Data Quality Checks",
-        "Machine Learning",
-        "Algorithm Analysis"
+        "Sample Size",
+        "Ai",
+        "Stability Testing"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/9eee38636f2b6f5366cefcf5d0250d2e",
-      "posted": "2026-11-27T06:41:23.000Z"
-    },
-    {
-      "title": "AI Engineer – Design Automation",
-      "company": "REALTEK SINGAPORE PRIVATE LIMITED",
-      "salary": "S$6,000 – S$8,000",
-      "type": "Permanent",
-      "skills": [
-        "Multi-Agent Systems",
-        "Machine Learning",
-        "Representation Learning"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/b198662ac2caa6f9d2aaad2cef57e32a",
-      "posted": "2026-11-27T05:33:43.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/e5ad96bba47a77dcc23b85213c3faac8",
+      "posted": "2026-11-27T04:34:09.000Z"
     }
   ]
 }
