@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-11-29T07:03:10.271Z",
+  "generatedAt": "2026-11-30T07:51:35.355Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "Coding is solved: Now what do we do? | Simon Willison",
+      "url": "https://www.youtube.com/watch?v=izuAcwXLDso",
+      "published": "2026-11-29T13:30:28.000Z",
+      "description": "Simon Willison’s first visit to the podcast was a crowd favorite, and now he’s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it actually feels like to"
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "The Most Important Task A PM Can Do",
@@ -42,20 +49,6 @@
       "url": "https://www.youtube.com/watch?v=ivjraoHQb4o",
       "published": "2026-11-23T14:00:31.000Z",
       "description": "Muse's top use case is one nobody on the team saw coming | Mona Sarantakos (Head of Product, Muse)"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "The Best Marketers Are Allergic To AI",
-      "url": "https://www.youtube.com/watch?v=52zX-vp0Ags",
-      "published": "2026-11-22T23:00:27.000Z",
-      "description": "Why Hector Serrano (Former Head of Content, Wispr Flow) believes the best marketers are allergic to AI"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "Why “everyone becoming a builder” isn't working",
-      "url": "https://www.youtube.com/watch?v=hRtmV1mCBSE",
-      "published": "2026-11-22T13:30:32.000Z",
-      "description": "Sherif Mansour is Head of AI and Product Craft at Atlassian (the company behind Jira and Confluence), where he has spent 17 years building and scaling some of the most successful enterprise products in history. He joined Atlassian as its first PM on Confluence, eventually becoming its first Distingu"
     }
   ]
 }

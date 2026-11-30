@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-11-29T07:03:10.271Z",
+  "generatedAt": "2026-11-30T07:51:35.355Z",
   "articles": [
+    {
+      "source": "DataEngineeringWeekly",
+      "title": "Data Engineering Weekly #298",
+      "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
+      "description": "The Weekly Data Engineering Newsletter",
+      "published": "2026-11-30T04:30:06.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "CloudPe launches cloud region in Noida, India",
+      "url": "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/",
+      "description": "Hosted in Yotta's data center",
+      "published": "2026-11-29T18:00:33.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Telco Play launches standalone 5G network in Poland",
+      "url": "https://www.datacenterdynamics.com/en/news/telco-play-launches-standalone-5g-network-in-poland/",
+      "description": "The network is now operational in the Polish cities of Warsaw, Białystok, and Łódź",
+      "published": "2026-11-29T12:00:43.000Z"
+    },
     {
       "source": "Data Center Dynamics",
       "title": "AI data center developer Lian plans $500m IPO in London, UK",
@@ -21,20 +42,6 @@
       "url": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
       "description": "As enterprise AI moves from experimentation to production, infrastructure decisions carry greater weight. Here are three areas leaders should evaluate to scale AI with control, cost visibility, and operational resilience",
       "published": "2026-11-28T16:00:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Federal state of Vienna, Austria, publishes new data center strategy",
-      "url": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
-      "description": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city",
-      "published": "2026-11-28T12:00:47.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "The hidden reliability layer in data centers: why physical connections matter more than ever",
-      "url": "https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/",
-      "description": "The infrastructure layer nobody measures until it fails",
-      "published": "2026-11-28T11:00:27.000Z"
     },
     {
       "source": "The Next Platform",
@@ -63,20 +70,6 @@
       "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
       "description": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s ",
       "published": "2026-11-27T10:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-      "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he&#8217;s cycled through a f",
-      "published": "2026-11-26T13:10:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The next generation of bionic hands is here—and they can feel",
-      "url": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-      "description": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects&#82",
-      "published": "2026-11-26T09:59:00.000Z"
     }
   ]
 }
