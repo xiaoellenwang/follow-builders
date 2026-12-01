@@ -1,200 +1,200 @@
 {
-  "generatedAt": "2026-11-30T07:51:35.355Z",
+  "generatedAt": "2026-12-01T15:46:42.865Z",
   "jobs": [
     {
-      "title": "[T04] Software Engineer (AI) - Permanent Role",
-      "company": "TALENTSIS PTE. LTD.",
-      "salary": "S$5,500 – S$6,500",
+      "title": "Junior Business Analyst (Data Analytics & AI)",
+      "company": "XCELLINK PTE. LTD.",
+      "salary": "S$3,000 – S$4,500",
+      "type": "Contract",
+      "skills": [
+        "Analytics Support",
+        "Business Data Analysis",
+        "Business Intelligence and Data Analytics"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/5ec22cb606ea2278c14c91715559daa3",
+      "posted": "2026-12-01T09:23:35.000Z"
+    },
+    {
+      "title": "Principal AI Engineer (Generative & Agentic AI Systems)",
+      "company": "ST ENGINEERING IHQ PTE. LTD.",
+      "salary": "S$7,500 – S$10,500",
+      "type": "Contract",
+      "skills": [
+        "large datasets",
+        "AI Agents",
+        "Agent Orchestration"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/db07c082cfe930834566f4fff0a18e6e",
+      "posted": "2026-12-01T09:05:23.000Z"
+    },
+    {
+      "title": "Principal Enterprise AI Architect | Gen AI | Cloud",
+      "company": "RANDSTAD PTE. LIMITED",
+      "salary": "S$9,000 – S$13,000",
       "type": "Permanent",
       "skills": [
-        "Large Systems Integration",
-        "Workflow Automation",
-        "Cloud Applications"
+        "Influencing Key Stakeholders",
+        "Azure AI",
+        "Team Mentoring"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/a12e0986adba8ca9f9cc5819ab757fb2",
-      "posted": "2026-11-30T07:19:35.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/42676592842b142973308d4e4f31664c",
+      "posted": "2026-12-01T07:16:45.000Z"
     },
     {
-      "title": "Machine learning (Global Payment) - Graduate (Global Payment) - 2027 Start",
-      "company": "PIPO RESOURCE (SG) PTE. LTD.",
-      "salary": "S$7,666 – S$12,666",
-      "type": "Permanent",
-      "skills": [
-        "TensorFlow",
-        "Apache MXNet",
-        "Machine Learning"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/e749c91b4f4cb206ea58c79add85026c",
-      "posted": "2026-11-30T07:00:38.000Z"
-    },
-    {
-      "title": "Software Engineer lll, Android Velocity and Quality AI Agents - Singapore",
-      "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
-      "salary": "S$9,000 – S$18,000",
-      "type": "Full Time",
-      "skills": [
-        "Machine Learning",
-        "Research Findings Communication",
-        "Direct experience"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/46c2cd079702f91a855fbdb73cc98312",
-      "posted": "2026-11-30T06:28:11.000Z"
-    },
-    {
-      "title": "IT Engineer (AI & Automation)",
-      "company": "SEARCH AVENUE PRIVATE LIMITED",
-      "salary": "S$4,500 – S$5,000",
-      "type": "Permanent",
-      "skills": [
-        "Project Team Management",
-        "supplier liaison",
-        "Design"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/087fa96573edb732dcb322a248d5f236",
-      "posted": "2026-11-30T04:44:07.000Z"
-    },
-    {
-      "title": "AI Engineer (Intern)",
-      "company": "AKRO AI PTE. LTD.",
-      "salary": "S$1,000 – S$3,000",
-      "type": "Internship/Attachment",
-      "skills": [
-        "Machine Learning",
-        "Ai",
-        "Automation System Maintenance"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/7a4399b28f43a4f93b8d610d3a5cedfc",
-      "posted": "2026-11-30T04:41:43.000Z"
-    },
-    {
-      "title": "AI Engineer",
-      "company": "AKRO AI PTE. LTD.",
-      "salary": "S$5,500 – S$7,500",
-      "type": "Full Time",
-      "skills": [
-        "Machine Learning",
-        "Operational Efficiency",
-        "Design"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/67d53dcb0d74a6dd2483f4923b3708c0",
-      "posted": "2026-11-30T04:26:59.000Z"
-    },
-    {
-      "title": "Machine Learning Engineer Graduate (Global E-Commerce, Recommendation) - 2027 Start (PhD)",
+      "title": "AI Agent Algorithm Engineer Graduate (Global E-Commerce, Affiliate) - 2027 Start (PhD)",
       "company": "TIKTOK PTE. LTD.",
       "salary": "S$11,250 – S$22,500",
       "type": "Full Time",
       "skills": [
-        "Collaborative Filtering",
-        "TensorFlow",
+        "Internships",
+        "Metrics Management",
         "Ai"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/e032104aaf089d13dbd46fde15f2573f",
-      "posted": "2026-11-30T03:47:25.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/6674bbb3eaf5d353b7c1c2825d7298a7",
+      "posted": "2026-12-01T07:09:01.000Z"
     },
     {
-      "title": "Machine Learning Engineer Graduate (Global E-Commerce, Search) - 2027 Start",
+      "title": "AI Agent Algorithm Engineer Graduate (Global E-Commerce, Affiliate) - 2027 Start",
       "company": "TIKTOK PTE. LTD.",
       "salary": "S$8,000 – S$16,000",
       "type": "Full Time",
       "skills": [
-        "Enterprise Search",
-        "Complex Data Sources",
-        "Machine Learning"
+        "Internships",
+        "Metrics Management",
+        "Ai"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/90ed56a139482baf3484a562292d520b",
-      "posted": "2026-11-30T03:42:12.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/287188b93f4e46ca55d333996e85afaf",
+      "posted": "2026-12-01T07:07:56.000Z"
     },
     {
-      "title": "Machine Learning Engineer Graduate (Global E-Commerce, Search) - 2027 Start (PHD)",
+      "title": "Machine Learning Engineer Graduate (Global E-Commerce, User Growth) - 2027 Start (PhD)",
       "company": "TIKTOK PTE. LTD.",
       "salary": "S$11,250 – S$22,500",
       "type": "Full Time",
       "skills": [
-        "Complex Data Sources",
-        "Machine Learning",
-        "Social Skills"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/e24206ee4d990bbfe6b2f2113fc50a51",
-      "posted": "2026-11-30T03:40:40.000Z"
-    },
-    {
-      "title": "System Support Engineer (AI Enablement IT Support)",
-      "company": "ALLIED OUTSOURCING SERVICES PTE. LTD.",
-      "salary": "S$3,000 – S$5,000",
-      "type": "Full Time",
-      "skills": [
-        "IT Security Policies",
-        "API Development",
-        "Information Technology and Services"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/24b75caa05ecd2d2d8422ec2ad92f254",
-      "posted": "2026-11-30T02:14:17.000Z"
-    },
-    {
-      "title": "Senior Fullstack Software Engineer (With AI Tools Experience)",
-      "company": "PALO IT SINGAPORE PTE. LTD.",
-      "salary": "S$8,000 – S$13,000",
-      "type": "Permanent",
-      "skills": [
-        "Software Consulting",
-        "Kanban",
-        "Node.js"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/92602c6abb2c31060908c912f4690962",
-      "posted": "2026-11-30T02:05:50.000Z"
-    },
-    {
-      "title": "Principal Specialist, AI Security",
-      "company": "SIVANTOS PTE. LTD.",
-      "salary": "S$9,000 – S$12,000",
-      "type": "Full Time",
-      "skills": [
-        "Junior Security",
+        "Live Streaming",
         "AI Agents",
-        "Application Security"
+        "Advertising"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/065e6fcf18018a894630c140c9fe2613",
-      "posted": "2026-11-29T16:32:24.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/8895fd9dda1e6a38e936df85d061c2d8",
+      "posted": "2026-12-01T07:06:36.000Z"
     },
     {
-      "title": "AI / ML Engineer",
-      "company": "FRACTAL TECHNOLOGIES PTE. LTD.",
-      "salary": "S$7,500 – S$8,500",
+      "title": "Machine Learning Engineer Graduate (Global E-Commerce, User Growth) - 2027",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$8,000 – S$16,000",
       "type": "Full Time",
       "skills": [
-        "Azure AI",
-        "Business Understanding",
-        "Teamwork"
+        "Live Streaming",
+        "AI Agents",
+        "Advertising"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/46c2c050e9211cab3bbef8c919c4f0a0",
-      "posted": "2026-11-29T06:12:43.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/9d13b5cb861f377a3c864216b2d1e45c",
+      "posted": "2026-12-01T07:05:29.000Z"
     },
     {
-      "title": "Data Scientist (AI Business Analyst)",
-      "company": "ACHIEVE CAREER CONSULTANT PTE LTD",
-      "salary": "S$5,000 – S$6,500",
+      "title": "Content Understanding LLM Algorithm Engineer Graduate (Global E-Commerce) - 2027 Start (PhD)",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$11,250 – S$22,500",
+      "type": "Full Time",
+      "skills": [
+        "Deep Learning",
+        "International Conferences",
+        "online competitions"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/785db8163da21f79998f93daf85806e2",
+      "posted": "2026-12-01T07:03:15.000Z"
+    },
+    {
+      "title": "Content Understanding LLM Algorithm Engineer Graduate (Global E-Commerce) - 2027 Start",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$8,000 – S$16,000",
+      "type": "Full Time",
+      "skills": [
+        "Deep Learning",
+        "online competitions",
+        "E-commerce Optimization"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/99ab5d5612515f4ca33f2601d515e64f",
+      "posted": "2026-12-01T07:01:33.000Z"
+    },
+    {
+      "title": "Machine Learning Engineer Graduate (Global E-Commerce, Platform Governance) - 2027 Start (PhD)",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$11,250 – S$22,500",
+      "type": "Full Time",
+      "skills": [
+        "Product, Content and Experience Performance Management",
+        "TensorFlow",
+        "Live Streaming"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/0a7a24019d9627515186ab1a771ba803",
+      "posted": "2026-12-01T06:59:36.000Z"
+    },
+    {
+      "title": "Machine Learning Engineer Graduate (Global E-Commerce, Platform Governance) - 2027 Start",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$8,000 – S$16,000",
+      "type": "Full Time",
+      "skills": [
+        "Product, Content and Experience Performance Management",
+        "TensorFlow",
+        "Live Streaming"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/ab6f5f9724a3c947b45d4e8a4d4d4bef",
+      "posted": "2026-12-01T06:58:02.000Z"
+    },
+    {
+      "title": "Multimodal LLM Algorithm Engineer Graduate (Global E-Commerce, Knowledge Graph) - 2027 Start (PhD)",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$11,250 – S$22,500",
+      "type": "Full Time",
+      "skills": [
+        "Generative Model",
+        "developing catalogues",
+        "Representation Learning"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/76d4d94077fcd66d074b93c4bf09c097",
+      "posted": "2026-12-01T06:55:47.000Z"
+    },
+    {
+      "title": "Multimodal LLM Algorithm Engineer Graduate (Global E-Commerce, Knowledge Graph) - 2027 Start",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$8,000 – S$16,000",
+      "type": "Full Time",
+      "skills": [
+        "Generative Model",
+        "Representation Learning",
+        "Computer Engineering"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/b68fae11240d5ba7777a67efdbfb4417",
+      "posted": "2026-12-01T06:54:03.000Z"
+    },
+    {
+      "title": "Full‑Stack Applied AI Engineer (Agentic AI)",
+      "company": "FLINTEX CONSULTING PTE. LTD.",
+      "salary": "S$6,000 – S$8,500",
       "type": "Contract",
       "skills": [
-        "Ai",
-        "Microsoft Azure",
-        "Liaising with project stakeholders"
+        "Azure AI",
+        "Security",
+        "DevOps"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/4ac01ec7d6e17f182ab918a1a7529aba",
-      "posted": "2026-11-27T12:46:04.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/e3e43168d096b7e3bc7af98ed4c11c71",
+      "posted": "2026-12-01T06:52:25.000Z"
     },
     {
-      "title": "AI/ML Engineer (Azure & GenAI)",
-      "company": "ITCAN PTE. LIMITED",
-      "salary": "S$6,500 – S$11,500",
+      "title": "AI Agent Machine Learning Engineer Graduate (Global E-Commerce, Supply Chain and Logistics) - 2027 Start (PhD)",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$11,250 – S$22,500",
       "type": "Full Time",
       "skills": [
-        "AutoGen",
-        "Azure AI",
-        "Vector Search"
+        "online competitions",
+        "Computer Engineering",
+        "Handling Deliveries"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/c3ae80d2fdc87db947f594fa1aeb33e2",
-      "posted": "2026-11-27T10:35:09.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/c511d82cb3c14adf65dd0a3bbffa2b31",
+      "posted": "2026-12-01T06:52:06.000Z"
     }
   ]
 }

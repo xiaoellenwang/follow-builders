@@ -1,75 +1,117 @@
 {
-  "generatedAt": "2026-11-30T07:51:35.355Z",
+  "generatedAt": "2026-12-01T15:46:42.865Z",
   "articles": [
+    {
+      "source": "MIT Technology Review",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
+      "published": "2026-12-01T15:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Nvidia partners with big chip co. Cerebras to boost agentic AI inference",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-cerebras-to-boost-agentic-ai-inference/",
+      "description": "Multi-year agreement will see Nvidia’s GB300 NVL72 offering combined with Cerebras CS-3 systems",
+      "published": "2026-12-01T14:43:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptogra",
+      "published": "2026-12-01T13:10:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
+      "published": "2026-12-01T13:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Wind Mobile founder sets out ambitions to return to Canadian telecoms market",
+      "url": "https://www.datacenterdynamics.com/en/news/wind-mobile-founder-sets-out-ambitions-to-return-to-canadian-telecoms-market/",
+      "description": "Amid potential consolidation in Canada's telecoms market, Anthony Lacavera says his investment firm will return",
+      "published": "2026-12-01T12:48:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "nLighten acquires Verizon data center in Stockholm, Sweden",
+      "url": "https://www.datacenterdynamics.com/en/news/nlighten-acquires-verizon-data-center-in-stockholm-sweden/",
+      "description": "Operator takes over Verizon facility",
+      "published": "2026-12-01T12:41:37.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "US representatives introduce bill to give federal regulators data center rate-class authority",
+      "url": "https://www.datacenterdynamics.com/en/news/us-representatives-introduce-bill-to-give-federal-regulators-data-center-rate-class-authority/",
+      "description": "Would see large load data centers bear the full allocation of costs associated with grid and generation infrastructure",
+      "published": "2026-12-01T12:34:43.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Amazon's Eero to disrupt enterprise networking with commercial mesh WiFi",
+      "url": "https://www.datacenterdynamics.com/en/news/amazons-eero-to-disrupt-enterprise-networking-with-commercial-mesh-wifi/",
+      "description": "Home connectivity brand now powering networks in Amazon fulfillment centers",
+      "published": "2026-12-01T12:24:43.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
+      "published": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
+      "published": "2026-12-01T10:25:16.000Z"
+    },
+    {
+      "source": "Ars Technica Tech",
+      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "description": "\n                        \"We made our accounting folks extremely ecstatic.\" \n                    ",
+      "published": "2026-11-30T23:29:26.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "The Moving Targets Of AI Spending Forecasts",
+      "url": "https://www.nextplatform.com/compute/2026/11/30/the-moving-targets-of-ai-spending-forecasts/5313505",
+      "description": "",
+      "published": "2026-11-30T21:40:40.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Freezer Hacks Should Be a Wake-Up Call for Data Centers",
+      "url": "https://www.datacenterknowledge.com/cybersecurity/freezer-hacks-should-be-a-wake-up-call-for-data-centers",
+      "description": "Hacks targeting supermarket freezers show how exposed OT can be, warning data center operators to secure cooling, power, remote access, and legacy systems before attackers strike.",
+      "published": "2026-11-30T21:40:17.000Z"
+    },
+    {
+      "source": "Ars Technica Tech",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "description": "\n                        AI agents can make edits, leave comments on documents, spreadsheets, presentations. \n                    ",
+      "published": "2026-11-30T20:13:36.000Z"
+    },
+    {
+      "source": "Import AI",
+      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+      "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really g",
+      "published": "2026-11-30T13:31:36.000Z"
+    },
     {
       "source": "DataEngineeringWeekly",
       "title": "Data Engineering Weekly #298",
       "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
       "description": "The Weekly Data Engineering Newsletter",
       "published": "2026-11-30T04:30:06.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "CloudPe launches cloud region in Noida, India",
-      "url": "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/",
-      "description": "Hosted in Yotta's data center",
-      "published": "2026-11-29T18:00:33.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Telco Play launches standalone 5G network in Poland",
-      "url": "https://www.datacenterdynamics.com/en/news/telco-play-launches-standalone-5g-network-in-poland/",
-      "description": "The network is now operational in the Polish cities of Warsaw, Białystok, and Łódź",
-      "published": "2026-11-29T12:00:43.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "AI data center developer Lian plans $500m IPO in London, UK",
-      "url": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
-      "description": "Luxembourg firm working with BNP Paribas SA, Berenberg, Investec Plc and Societe Generale SA to arrange the offering",
-      "published": "2026-11-29T06:00:42.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Construction begins on AI data center for Leipzig University, Germany",
-      "url": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
-      "description": "Facility being constructed at Alte Messe",
-      "published": "2026-11-28T18:00:42.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter",
-      "url": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
-      "description": "As enterprise AI moves from experimentation to production, infrastructure decisions carry greater weight. Here are three areas leaders should evaluate to scale AI with control, cost visibility, and operational resilience",
-      "published": "2026-11-28T16:00:00.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "The Software-Defined Mirage And The Alien Worlds Of Socket Cores And OS Kernels",
-      "url": "https://www.nextplatform.com/control/2026/11/27/the-software-defined-mirage-and-the-alien-worlds-of-socket-cores-and-os-kernels/5313186",
-      "description": "",
-      "published": "2026-11-27T15:04:38.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world&#8217;s brightest young scientists, entr",
-      "published": "2026-11-27T13:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Our 2027 Innovators Under 35 competition is now open",
-      "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-      "description": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.&#160; We’re on the hunt for researchers and f",
-      "published": "2026-11-27T10:48:47.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "description": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s ",
-      "published": "2026-11-27T10:00:00.000Z"
     }
   ]
 }
