@@ -1,19 +1,131 @@
 {
-  "generatedAt": "2026-12-01T15:46:42.865Z",
+  "generatedAt": "2026-12-02T21:20:11.162Z",
   "articles": [
+    {
+      "source": "Data Center Dynamics",
+      "title": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
+      "url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
+      "description": "Ground station company continues acquisition moves",
+      "published": "2026-12-02T21:00:46.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Vodafone secures €433m loan for African expansion plans",
+      "url": "https://www.datacenterdynamics.com/en/news/vodafone-secures-433m-loan-for-african-expansion-plans/",
+      "description": "EU and EIB-backed facility will support upgrades across five countries",
+      "published": "2026-12-02T19:00:36.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "AWS and Anthropic team up to bring Claude to AWS’ on-prem AI offering",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-and-anthropic-team-up-to-bring-claude-to-aws-on-prem-ai-offering/",
+      "description": "Will be offered via AWS AI Factories",
+      "published": "2026-12-02T18:28:10.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Millicom acquires Entel Peru for $1.7bn",
+      "url": "https://www.datacenterdynamics.com/en/news/millicom-buys-entel-peru-for-1714-million-and-expands-tigo/",
+      "description": "Expands the company's presence in Latin America to 13 markets",
+      "published": "2026-12-02T18:00:46.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "UK gov't urges British telecom companies to provide assurances over upcoming PSTN switch-off",
+      "url": "https://www.datacenterdynamics.com/en/news/uk-govt-urges-british-telecom-companies-to-provide-assurances-over-upcoming-pstn-switch-off/",
+      "description": "Ageing technology is being phased out",
+      "published": "2026-12-02T17:56:20.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "How renewables can work together for cheaper power",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "description": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resourc",
+      "published": "2026-12-02T17:01:00.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "HPE Bets on Mixed-GPU AI Infrastructure Management",
+      "url": "https://www.datacenterknowledge.com/servers/hpe-bets-on-mixed-gpu-ai-infrastructure-management",
+      "description": "HPE is broadening its AI stack with software to manage AMD and Nvidia GPUs, as well as new networking and storage support for AMD Helios.",
+      "published": "2026-12-02T16:59:12.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Data Center World Canada 2026: AI Ambitions Hinge on Data Center Capacity",
+      "url": "https://www.datacenterknowledge.com/build-design/data-center-world-canada-2026-ai-ambitions-hinge-on-who-gets-data-center-capacity",
+      "description": "Equinix, EllisDon and WZMH executives warn that foreign AI demand, permitting hurdles and construction constraints could complicate Canada's effort to capture more of AI's economic value.",
+      "published": "2026-12-02T16:42:45.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "AWS Forges Its Own SRAM-Heavy AI Compute Engine For Decode",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987",
+      "description": "",
+      "published": "2026-12-02T13:22:48.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to Ch",
+      "published": "2026-12-02T13:10:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "description": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki",
+      "published": "2026-12-02T10:00:00.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Why Data Centers Create More Jobs Than You Think",
+      "url": "https://www.datacenterknowledge.com/data-center-career-development/why-data-centers-create-more-jobs-than-you-think",
+      "description": "Data centers create relatively few on-site jobs, but they support a much broader workforce across manufacturing, logistics, telecom, real estate, and IT.",
+      "published": "2026-12-02T10:00:00.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "Nvidia Partners With SpaceX To Launch Datacenters Into Space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "description": "",
+      "published": "2026-12-02T00:46:32.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "AWS Fills AI Chip Gap with Trainium3SR",
+      "url": "https://www.datacenterknowledge.com/data-center-chips/aws-fills-ai-chip-gap-with-trainium3sr",
+      "description": "AWS used re:Invent to close a key gap in its AI chip lineup with Trainium3SR, while signaling a broader push to expand its in-house AI infrastructure.",
+      "published": "2026-12-01T22:40:13.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "HPE Is The Best Barometer For Enterprise GenAI Adoption",
+      "url": "https://www.nextplatform.com/compute/2026/12/01/hpe-is-the-best-barometer-for-enterprise-genai-adoption/5313804",
+      "description": "",
+      "published": "2026-12-01T21:12:59.000Z"
+    },
+    {
+      "source": "Ars Technica Tech",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "description": "\n                        New algorithm is wildly impractical. Here's why it matters anyway.\n                    ",
+      "published": "2026-12-01T19:17:08.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Europe’s AI Data Center Boom Has a Water Resilience Gap",
+      "url": "https://www.datacenterknowledge.com/sustainability/europe-s-ai-data-center-boom-has-a-water-resilience-gap",
+      "description": "Europe is accelerating approvals for AI data centers, but water resilience is still assessed too late, raising the risk of drought-related conflict, delays, and costly fixes.",
+      "published": "2026-12-01T16:45:28.000Z"
+    },
     {
       "source": "MIT Technology Review",
       "title": "Building the next cognitive network",
       "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
       "published": "2026-12-01T15:00:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Nvidia partners with big chip co. Cerebras to boost agentic AI inference",
-      "url": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-cerebras-to-boost-agentic-ai-inference/",
-      "description": "Multi-year agreement will see Nvidia’s GB300 NVL72 offering combined with Cerebras CS-3 systems",
-      "published": "2026-12-01T14:43:00.000Z"
     },
     {
       "source": "MIT Technology Review",
@@ -23,95 +135,11 @@
       "published": "2026-12-01T13:10:00.000Z"
     },
     {
-      "source": "MIT Technology Review",
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
-      "published": "2026-12-01T13:00:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Wind Mobile founder sets out ambitions to return to Canadian telecoms market",
-      "url": "https://www.datacenterdynamics.com/en/news/wind-mobile-founder-sets-out-ambitions-to-return-to-canadian-telecoms-market/",
-      "description": "Amid potential consolidation in Canada's telecoms market, Anthony Lacavera says his investment firm will return",
-      "published": "2026-12-01T12:48:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "nLighten acquires Verizon data center in Stockholm, Sweden",
-      "url": "https://www.datacenterdynamics.com/en/news/nlighten-acquires-verizon-data-center-in-stockholm-sweden/",
-      "description": "Operator takes over Verizon facility",
-      "published": "2026-12-01T12:41:37.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "US representatives introduce bill to give federal regulators data center rate-class authority",
-      "url": "https://www.datacenterdynamics.com/en/news/us-representatives-introduce-bill-to-give-federal-regulators-data-center-rate-class-authority/",
-      "description": "Would see large load data centers bear the full allocation of costs associated with grid and generation infrastructure",
-      "published": "2026-12-01T12:34:43.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Amazon's Eero to disrupt enterprise networking with commercial mesh WiFi",
-      "url": "https://www.datacenterdynamics.com/en/news/amazons-eero-to-disrupt-enterprise-networking-with-commercial-mesh-wifi/",
-      "description": "Home connectivity brand now powering networks in Amazon fulfillment centers",
-      "published": "2026-12-01T12:24:43.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
-      "published": "2026-12-01T12:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
-      "published": "2026-12-01T10:25:16.000Z"
-    },
-    {
       "source": "Ars Technica Tech",
       "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
       "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
       "description": "\n                        \"We made our accounting folks extremely ecstatic.\" \n                    ",
       "published": "2026-11-30T23:29:26.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "The Moving Targets Of AI Spending Forecasts",
-      "url": "https://www.nextplatform.com/compute/2026/11/30/the-moving-targets-of-ai-spending-forecasts/5313505",
-      "description": "",
-      "published": "2026-11-30T21:40:40.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Freezer Hacks Should Be a Wake-Up Call for Data Centers",
-      "url": "https://www.datacenterknowledge.com/cybersecurity/freezer-hacks-should-be-a-wake-up-call-for-data-centers",
-      "description": "Hacks targeting supermarket freezers show how exposed OT can be, warning data center operators to secure cooling, power, remote access, and legacy systems before attackers strike.",
-      "published": "2026-11-30T21:40:17.000Z"
-    },
-    {
-      "source": "Ars Technica Tech",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "description": "\n                        AI agents can make edits, leave comments on documents, spreadsheets, presentations. \n                    ",
-      "published": "2026-11-30T20:13:36.000Z"
-    },
-    {
-      "source": "Import AI",
-      "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
-      "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really g",
-      "published": "2026-11-30T13:31:36.000Z"
-    },
-    {
-      "source": "DataEngineeringWeekly",
-      "title": "Data Engineering Weekly #298",
-      "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
-      "description": "The Weekly Data Engineering Newsletter",
-      "published": "2026-11-30T04:30:06.000Z"
     }
   ]
 }

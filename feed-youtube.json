@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:46:42.865Z",
+  "generatedAt": "2026-12-02T21:20:11.162Z",
   "videos": [
     {
       "channel": "Lenny's Podcast",
@@ -35,13 +35,6 @@
       "url": "https://www.youtube.com/watch?v=H1gRkTkEo7I",
       "published": "2026-11-26T13:45:17.000Z",
       "description": "The case for keeping distinct roles in your team | Sherif Mansour (Head of Product and AI, Atlassian)"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "Why Muse Has Jolly",
-      "url": "https://www.youtube.com/watch?v=lTOV04EGkOA",
-      "published": "2026-11-25T14:00:29.000Z",
-      "description": "The story behind Muse's iconic character, Jolly | Mona Sarantakos (Head of Product, Muse)"
     }
   ]
 }
