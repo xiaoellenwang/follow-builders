@@ -1,40 +1,82 @@
 {
-  "generatedAt": "2026-12-02T21:20:11.162Z",
+  "generatedAt": "2026-12-04T00:52:44.606Z",
   "articles": [
     {
-      "source": "Data Center Dynamics",
-      "title": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
-      "url": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
-      "description": "Ground station company continues acquisition moves",
-      "published": "2026-12-02T21:00:46.000Z"
+      "source": "Ars Technica Tech",
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "description": "\n                        Something is definitely afoot, but the NSA's vagueness makes it hard to know what.\n                    ",
+      "published": "2026-12-03T19:28:02.000Z"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Vodafone secures €433m loan for African expansion plans",
-      "url": "https://www.datacenterdynamics.com/en/news/vodafone-secures-433m-loan-for-african-expansion-plans/",
-      "description": "EU and EIB-backed facility will support upgrades across five countries",
-      "published": "2026-12-02T19:00:36.000Z"
+      "title": "Danish telco TDC Net confirms 2029 switch-off date for 2G network",
+      "url": "https://www.datacenterdynamics.com/en/news/danish-telco-tdc-net-confirms-2029-switch-off-date-for-2g-network/",
+      "description": "M2M services still rely on the technology",
+      "published": "2026-12-03T16:31:16.000Z"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "AWS and Anthropic team up to bring Claude to AWS’ on-prem AI offering",
-      "url": "https://www.datacenterdynamics.com/en/news/aws-and-anthropic-team-up-to-bring-claude-to-aws-on-prem-ai-offering/",
-      "description": "Will be offered via AWS AI Factories",
-      "published": "2026-12-02T18:28:10.000Z"
+      "title": "GlobalConnect beefs up Norwegian fiber network with 446km of new routes",
+      "url": "https://www.datacenterdynamics.com/en/news/globalconnect-beefs-up-norwegian-fiber-network-with-446km-of-new-routes/",
+      "description": "As company seeks to expand its Nordic network",
+      "published": "2026-12-03T16:29:35.000Z"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Millicom acquires Entel Peru for $1.7bn",
-      "url": "https://www.datacenterdynamics.com/en/news/millicom-buys-entel-peru-for-1714-million-and-expands-tigo/",
-      "description": "Expands the company's presence in Latin America to 13 markets",
-      "published": "2026-12-02T18:00:46.000Z"
+      "title": "Australia's Queensland delays assessment of proposed 1.4GW Anthropic data center following local pushback",
+      "url": "https://www.datacenterdynamics.com/en/news/australias-queensland-delays-assessment-of-proposed-14gw-anthropic-data-center-following-local-pushback/",
+      "description": "State plans to tighten data center approval process",
+      "published": "2026-12-03T16:20:21.000Z"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "UK gov't urges British telecom companies to provide assurances over upcoming PSTN switch-off",
-      "url": "https://www.datacenterdynamics.com/en/news/uk-govt-urges-british-telecom-companies-to-provide-assurances-over-upcoming-pstn-switch-off/",
-      "description": "Ageing technology is being phased out",
-      "published": "2026-12-02T17:56:20.000Z"
+      "title": "Munters acquires chiller optimization software provider Exergenics",
+      "url": "https://www.datacenterdynamics.com/en/news/munters-acquires-chiller-optimization-software-provider-exergenics/",
+      "description": "Aussie firm develops optimization software for chiller plants in data centers",
+      "published": "2026-12-03T16:17:59.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Elon Musk wants 100 ASML EUV lithography machines at Texas TeraFab by end of decade – report",
+      "url": "https://www.datacenterdynamics.com/en/news/elon-musk-wants-100-asml-euv-lithography-machines-at-texas-terafab-by-end-of-decade-report/",
+      "description": "But Dutch equipment maker is yet to factor Musk’s $40bn proposed order into its internal forecasts",
+      "published": "2026-12-03T16:00:34.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
+      "url": "https://www.nextplatform.com/ai/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5313397",
+      "description": "PARTNER CONTENT: It turns out boundaries still matter",
+      "published": "2026-12-03T16:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+      "published": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "description": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+      "published": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths co",
+      "published": "2026-12-03T13:10:00.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "HPE Takes Aim At AI Tokenomics",
+      "url": "https://www.nextplatform.com/compute/2026/12/03/hpe-takes-aim-at-ai-tokenomics/5314137",
+      "description": "",
+      "published": "2026-12-03T00:34:57.000Z"
     },
     {
       "source": "MIT Technology Review",
@@ -51,13 +93,6 @@
       "published": "2026-12-02T16:59:12.000Z"
     },
     {
-      "source": "Data Center Knowledge",
-      "title": "Data Center World Canada 2026: AI Ambitions Hinge on Data Center Capacity",
-      "url": "https://www.datacenterknowledge.com/build-design/data-center-world-canada-2026-ai-ambitions-hinge-on-who-gets-data-center-capacity",
-      "description": "Equinix, EllisDon and WZMH executives warn that foreign AI demand, permitting hurdles and construction constraints could complicate Canada's effort to capture more of AI's economic value.",
-      "published": "2026-12-02T16:42:45.000Z"
-    },
-    {
       "source": "The Next Platform",
       "title": "AWS Forges Its Own SRAM-Heavy AI Compute Engine For Decode",
       "url": "https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987",
@@ -70,13 +105,6 @@
       "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
       "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to Ch",
       "published": "2026-12-02T13:10:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "description": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki",
-      "published": "2026-12-02T10:00:00.000Z"
     },
     {
       "source": "Data Center Knowledge",
@@ -112,34 +140,6 @@
       "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "description": "\n                        New algorithm is wildly impractical. Here's why it matters anyway.\n                    ",
       "published": "2026-12-01T19:17:08.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Europe’s AI Data Center Boom Has a Water Resilience Gap",
-      "url": "https://www.datacenterknowledge.com/sustainability/europe-s-ai-data-center-boom-has-a-water-resilience-gap",
-      "description": "Europe is accelerating approvals for AI data centers, but water resilience is still assessed too late, raising the risk of drought-related conflict, delays, and costly fixes.",
-      "published": "2026-12-01T16:45:28.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
-      "published": "2026-12-01T15:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptogra",
-      "published": "2026-12-01T13:10:00.000Z"
-    },
-    {
-      "source": "Ars Technica Tech",
-      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-      "description": "\n                        \"We made our accounting folks extremely ecstatic.\" \n                    ",
-      "published": "2026-11-30T23:29:26.000Z"
     }
   ]
 }

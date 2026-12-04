@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-02T21:20:11.162Z",
+  "generatedAt": "2026-12-04T00:52:44.606Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "\"It Doesn't Get Easier, You Just Get Faster\"",
+      "url": "https://www.youtube.com/watch?v=f2GM8C1s0ew",
+      "published": "2026-12-03T11:00:09.000Z",
+      "description": "The biggest misconception is that AI agents made programming easier | Simon Willison (Co-creator of Django)"
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "The Surprising Winners Of AI Coding",
@@ -28,13 +35,6 @@
       "url": "https://www.youtube.com/watch?v=VsfzasDVzgQ",
       "published": "2026-11-27T16:00:33.000Z",
       "description": "The best PMs should actually ignore their Jira backlog | Sherif Mansour (Head of Product and AI, Atlassian)"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "Why \"Everyone's An AI Builder\" Is A Myth",
-      "url": "https://www.youtube.com/watch?v=H1gRkTkEo7I",
-      "published": "2026-11-26T13:45:17.000Z",
-      "description": "The case for keeping distinct roles in your team | Sherif Mansour (Head of Product and AI, Atlassian)"
     }
   ]
 }
