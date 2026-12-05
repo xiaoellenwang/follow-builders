@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-04T00:52:44.606Z",
+  "generatedAt": "2026-12-05T07:23:29.914Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "The Tables Have Turned For Engineers",
+      "url": "https://www.youtube.com/watch?v=oRzpme1oMng",
+      "published": "2026-12-04T20:00:31.000Z",
+      "description": "Why every engineer now needs a marketing co-founder | Simon Willison (Co-creator of Django)"
+    },
+    {
+      "channel": "Lenny's Podcast",
+      "title": "AI Models Just Solved This Impossible Problem",
+      "url": "https://www.youtube.com/watch?v=NCLFx6cEHbI",
+      "published": "2026-12-04T14:00:17.000Z",
+      "description": "If you asked Simon Willison (Co-creator of Django) about prompt injection at the start of 2026, he would have called it an impossible problem to solve. I asked him again, and his answer has changed."
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "\"It Doesn't Get Easier, You Just Get Faster\"",
@@ -28,13 +42,6 @@
       "url": "https://www.youtube.com/watch?v=izuAcwXLDso",
       "published": "2026-11-29T13:30:28.000Z",
       "description": "Simon Willison’s first visit to the podcast was a crowd favorite, and now he’s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it actually feels like to"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "The Most Important Task A PM Can Do",
-      "url": "https://www.youtube.com/watch?v=VsfzasDVzgQ",
-      "published": "2026-11-27T16:00:33.000Z",
-      "description": "The best PMs should actually ignore their Jira backlog | Sherif Mansour (Head of Product and AI, Atlassian)"
     }
   ]
 }
