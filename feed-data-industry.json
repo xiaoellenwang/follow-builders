@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-05T07:23:29.914Z",
+  "generatedAt": "2026-12-06T07:10:22.815Z",
   "articles": [
+    {
+      "source": "Data Center Dynamics",
+      "title": "Cellnex deploys Two TETRA Networks to strengthen emergency communications in Andalusia, Spain",
+      "url": "https://www.datacenterdynamics.com/en/news/cellnex-deploys-two-tetra-networks-to-strengthen-emergency-communications-in-andalusia-spain/",
+      "description": "The contracts cover the modernization of the infrastructure of the Málaga Provincial Fire Department and the Mairena del Aljarafe Local Police Department in Seville",
+      "published": "2026-12-05T16:00:34.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sponsored: Thermal triage: Not every watt needs intensive care",
+      "url": "https://www.datacenterdynamics.com/en/opinions/thermal-triage-not-every-watt-needs-intensive-care/",
+      "description": "AI data centers produce varied heat grades. Using one facility water loop and setpoint wastes compressor energy and power, like admitting every ER patient to the ICU wastes critical care",
+      "published": "2026-12-05T16:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+      "url": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+      "description": "Companies targeting paper mill in Ehime, following similar GetWorks deal in Kushiro",
+      "published": "2026-12-05T15:00:49.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sponsored: The progression of power",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
+      "description": "How AI and high-density workloads are catalyzing an evolution in data center power distribution",
+      "published": "2026-12-05T08:00:00.000Z"
+    },
     {
       "source": "Data Center Dynamics",
       "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
@@ -9,39 +37,11 @@
       "published": "2026-12-05T06:00:38.000Z"
     },
     {
-      "source": "Data Center Dynamics",
-      "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
-      "url": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
-      "description": "Data center expected to be operational in 2028",
-      "published": "2026-12-04T19:39:36.000Z"
-    },
-    {
       "source": "The Next Platform",
       "title": "AWS Takes A Different Tack With Ergo Open Weight AI Models",
       "url": "https://www.nextplatform.com/ai/2026/12/04/aws-takes-a-different-tack-with-ergo-open-weight-ai-models/5314775",
       "description": "",
       "published": "2026-12-04T19:38:01.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
-      "url": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/",
-      "description": "Company planning five-building campus, leased to unnamed hyperscaler",
-      "published": "2026-12-04T19:37:25.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
-      "url": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
-      "description": "Project located in Harlingen",
-      "published": "2026-12-04T19:34:42.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Brazil's BNDES approves R$19.3m loan for Zamix to expand its mobile and fiber networks in Rio de Janeiro",
-      "url": "https://www.datacenterdynamics.com/en/news/bndes-approves-r193-million-from-fust-for-zamix-to-expand-mobile-and-fiber-networks-in-rio-de-janeiro/",
-      "description": "Funds will be used to finance rural towers, 52 4G and 5G cell towers, and fiber-optic networks in six municipalities in Rio de Janeiro state",
-      "published": "2026-12-04T19:33:48.000Z"
     },
     {
       "source": "MIT Technology Review",
@@ -98,41 +98,6 @@
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
       "description": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
       "published": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "HPE Takes Aim At AI Tokenomics",
-      "url": "https://www.nextplatform.com/compute/2026/12/03/hpe-takes-aim-at-ai-tokenomics/5314137",
-      "description": "",
-      "published": "2026-12-03T00:34:57.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "HPE Bets on Mixed-GPU AI Infrastructure Management",
-      "url": "https://www.datacenterknowledge.com/servers/hpe-bets-on-mixed-gpu-ai-infrastructure-management",
-      "description": "HPE is broadening its AI stack with software to manage AMD and Nvidia GPUs, as well as new networking and storage support for AMD Helios.",
-      "published": "2026-12-02T16:59:12.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Data Center World Canada 2026: AI Ambitions Hinge on Data Center Capacity",
-      "url": "https://www.datacenterknowledge.com/build-design/data-center-world-canada-2026-ai-ambitions-hinge-on-who-gets-data-center-capacity",
-      "description": "Equinix, EllisDon and WZMH executives warn that foreign AI demand, permitting hurdles and construction constraints could complicate Canada's effort to capture more of AI's economic value.",
-      "published": "2026-12-02T16:42:45.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "AWS Forges Its Own SRAM-Heavy AI Compute Engine For Decode",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987",
-      "description": "",
-      "published": "2026-12-02T13:22:48.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Why Data Centers Create More Jobs Than You Think",
-      "url": "https://www.datacenterknowledge.com/data-center-career-development/why-data-centers-create-more-jobs-than-you-think",
-      "description": "Data centers create relatively few on-site jobs, but they support a much broader workforce across manufacturing, logistics, telecom, real estate, and IT.",
-      "published": "2026-12-02T10:00:00.000Z"
     }
   ]
 }

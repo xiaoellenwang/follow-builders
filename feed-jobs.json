@@ -1,6 +1,45 @@
 {
-  "generatedAt": "2026-12-05T07:23:29.914Z",
+  "generatedAt": "2026-12-06T07:10:22.815Z",
   "jobs": [
+    {
+      "title": "Full Stack Engineer (AI experience required)",
+      "company": "INTUIT RECRUITMENT PTE. LTD.",
+      "salary": "S$5,000 – S$7,600",
+      "type": "Contract",
+      "skills": [
+        "HTML + CSS",
+        "API Development",
+        "Front-End Architecture"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/6f001a190dc1fbcaef4162ad84183204",
+      "posted": "2026-12-06T03:34:43.000Z"
+    },
+    {
+      "title": "Senior AI Governance Manager",
+      "company": "PRUDENTIAL ASSURANCE COMPANY SINGAPORE (PTE) LIMITED",
+      "salary": "S$9,000 – S$14,000",
+      "type": "Permanent",
+      "skills": [
+        "Ai",
+        "Risk Governance",
+        "AI Governance"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/4119aef02c4bedfc9cfe3021820873a2",
+      "posted": "2026-12-05T15:23:15.000Z"
+    },
+    {
+      "title": "AI / Data Scientist Project Manager",
+      "company": "ACHIEVE CAREER CONSULTANT PTE LTD",
+      "salary": "S$4,500 – S$6,500",
+      "type": "Contract",
+      "skills": [
+        "Ai",
+        "Microsoft Azure",
+        "Liaising with project stakeholders"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/e966696fd5495ae34e453cb81aad09c0",
+      "posted": "2026-12-05T12:02:37.000Z"
+    },
     {
       "title": "AI Engineer (Agent)",
       "company": "PENTAS VISION PTE. LTD.",
@@ -80,58 +119,6 @@
       "posted": "2026-12-04T07:26:46.000Z"
     },
     {
-      "title": "AI Application Infra - Technical Specialist/Engineer Graduate (Global LIVE Service Arch) - 2027 Start - Graduate (TikTok Global LIVE) - 2027 Start",
-      "company": "TIKTOK PTE. LTD.",
-      "salary": "S$7,000 – S$14,000",
-      "type": "Permanent",
-      "skills": [
-        "Webcasting",
-        "Onboarding",
-        "Idea Generation"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/ea93fc44e6291adead55e1298177fa36",
-      "posted": "2026-12-04T06:40:22.000Z"
-    },
-    {
-      "title": "Staff Machine Learning Engineer - Behaviors",
-      "company": "MOTIONAL SINGAPORE PTE. LIMITED",
-      "salary": "S$11,000 – S$19,000",
-      "type": "Permanent",
-      "skills": [
-        "Deep Learning",
-        "Machine Learning",
-        "large datasets"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/25d7a733a236fe84cb08ea273258329f",
-      "posted": "2026-12-04T05:59:41.000Z"
-    },
-    {
-      "title": "Senior Machine Learning Engineer - Behaviors",
-      "company": "MOTIONAL SINGAPORE PTE. LIMITED",
-      "salary": "S$9,000 – S$16,000",
-      "type": "Permanent",
-      "skills": [
-        "Deep Learning",
-        "Machine Learning",
-        "large datasets"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/f014be0315dd9eb2793d4b9a7505629a",
-      "posted": "2026-12-04T05:57:17.000Z"
-    },
-    {
-      "title": "AI Engineering",
-      "company": "STRAITDEER PTE. LTD.",
-      "salary": "S$6,500 – S$10,000",
-      "type": "Full Time",
-      "skills": [
-        "Cloud Technologies",
-        "AI Agents",
-        "Cloud Security"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/f0d23b6ff016c58babb6058f1badf752",
-      "posted": "2026-12-04T05:06:52.000Z"
-    },
-    {
       "title": "AI Platform Engineer (Azure)",
       "company": "JONDAVIDSON PTE. LTD.",
       "salary": "S$8,000 – S$12,000",
@@ -195,6 +182,19 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/ea54c40212139eadbbd09ca864d59357",
       "posted": "2026-12-03T18:14:17.000Z"
+    },
+    {
+      "title": "AI Security Engineer",
+      "company": "U3 INFOTECH PTE. LTD.",
+      "salary": "S$8,000 – S$13,000",
+      "type": "Full Time",
+      "skills": [
+        "Azure AI",
+        "JSON",
+        "Security Assessments"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/52483e81cd0b56e5c5f5f127c385d403",
+      "posted": "2026-12-03T17:31:15.000Z"
     }
   ]
 }

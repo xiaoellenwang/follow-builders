@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-05T07:23:29.914Z",
+  "generatedAt": "2026-12-06T07:10:22.815Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "Are You Suffering From AI Mania?",
+      "url": "https://www.youtube.com/watch?v=Y-Gr-wmp9G4",
+      "published": "2026-12-05T18:00:29.000Z",
+      "description": "If you're shipping six releases in a single day, you might be suffering from AI mania | Simon Willison (Co-creator of Django)"
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "The Tables Have Turned For Engineers",
