@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-06T07:10:22.815Z",
+  "generatedAt": "2026-12-07T07:46:20.834Z",
   "articles": [
+    {
+      "source": "DataEngineeringWeekly",
+      "title": "Data Engineering Weekly #299",
+      "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
+      "description": "The Weekly Data Engineering Newsletter",
+      "published": "2026-12-07T04:31:01.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Why every CFO in the data center industry is suddenly worried about energy",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
+      "description": "An immense energy challenge",
+      "published": "2026-12-06T11:00:36.000Z"
+    },
     {
       "source": "Data Center Dynamics",
       "title": "Cellnex deploys Two TETRA Networks to strengthen emergency communications in Andalusia, Spain",
@@ -28,13 +42,6 @@
       "url": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
       "description": "How AI and high-density workloads are catalyzing an evolution in data center power distribution",
       "published": "2026-12-05T08:00:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
-      "url": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",
-      "description": "Funding will be used to expand inference platform and compute footprint",
-      "published": "2026-12-05T06:00:38.000Z"
     },
     {
       "source": "The Next Platform",
@@ -70,34 +77,6 @@
       "url": "https://www.datacenterknowledge.com/energy-power-supply/aluminum-generators-could-ease-data-center-backlash",
       "description": "Microsoft and other industry players are backing aluminum-air generators as a quieter, lower-emission alternative to diesel backup power.",
       "published": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "source": "Ars Technica Tech",
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
-      "description": "\n                        Something is definitely afoot, but the NSA's vagueness makes it hard to know what.\n                    ",
-      "published": "2026-12-03T19:28:02.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
-      "url": "https://www.nextplatform.com/ai/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5313397",
-      "description": "PARTNER CONTENT: It turns out boundaries still matter",
-      "published": "2026-12-03T16:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
-      "published": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "description": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
-      "published": "2026-12-03T14:00:00.000Z"
     }
   ]
 }
