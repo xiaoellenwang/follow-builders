@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T07:46:20.834Z",
+  "generatedAt": "2026-12-08T10:44:56.491Z",
   "videos": [
     {
       "channel": "Lenny's Podcast",
-      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+      "title": "We’re entering the era of generalists | Inside tech’s next wave",
       "url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
       "published": "2026-12-06T13:30:19.000Z",
       "description": "Forward deployed engineering is the fastest-growing role in tech, with job postings up 400% in the past year, yet few people understand what an FDE actually does. Jack Gaul is the Lead Deployed Software Engineer at Serval, the AI-native ServiceNow challenger now valued at over $3 billion. He joined "
@@ -42,13 +42,6 @@
       "url": "https://www.youtube.com/watch?v=teNenCF-q_E",
       "published": "2026-12-01T11:00:38.000Z",
       "description": "Simon Willison (Co-creator of Django) explains who wins in the AI coding era"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "The Paradox Of AI Coding",
-      "url": "https://www.youtube.com/watch?v=QT_0SA-8EtQ",
-      "published": "2026-12-01T01:00:14.000Z",
-      "description": "Despite the increased capability of AI coding, Simon Willison (Co-creator of Django) is working harder than ever"
     }
   ]
 }
