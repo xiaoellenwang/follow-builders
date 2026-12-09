@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-08T10:44:56.491Z",
+  "generatedAt": "2026-12-09T10:59:32.650Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "Why Is Everyone Hiring An FDE?",
+      "url": "https://www.youtube.com/watch?v=9RrGhiJ6XQc",
+      "published": "2026-12-09T01:00:05.000Z",
+      "description": "The two reasons why forward deployed engineering is the fastest-growing role in tech | Jack Gaul (Founding Deployed Engineer at Serval)"
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "We’re entering the era of generalists | Inside tech’s next wave",
@@ -35,13 +42,6 @@
       "url": "https://www.youtube.com/watch?v=f2GM8C1s0ew",
       "published": "2026-12-03T11:00:09.000Z",
       "description": "The biggest misconception is that AI agents made programming easier | Simon Willison (Co-creator of Django)"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "The Surprising Winners Of AI Coding",
-      "url": "https://www.youtube.com/watch?v=teNenCF-q_E",
-      "published": "2026-12-01T11:00:38.000Z",
-      "description": "Simon Willison (Co-creator of Django) explains who wins in the AI coding era"
     }
   ]
 }

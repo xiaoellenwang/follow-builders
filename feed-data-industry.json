@@ -1,40 +1,117 @@
 {
-  "generatedAt": "2026-12-08T10:44:56.491Z",
+  "generatedAt": "2026-12-09T10:59:32.650Z",
   "articles": [
+    {
+      "source": "Data Center Dynamics",
+      "title": "Iran threatens to attack US data centers in region if war restarts",
+      "url": "https://www.datacenterdynamics.com/en/news/iran-threatens-to-attack-us-data-centers-in-region-if-war-restarts/",
+      "description": "Iran’s top national security official told CNN “the heart of the US economy is now right under our feet”",
+      "published": "2026-12-09T10:49:49.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Samsung to pay record-breaking $14.5bn for data center cooling vendor Modexus, previously known as Modine",
+      "url": "https://www.datacenterdynamics.com/en/news/samsung-to-pay-record-breaking-145bn-for-cooling-vendor-modexus/",
+      "description": "The artist formerly known as Modine will boost Korean electronics giant's cooling portfolio",
+      "published": "2026-12-09T10:04:00.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Neuromorphic Chips May Reach Data Centers Soon",
+      "url": "https://www.datacenterknowledge.com/data-center-chips/neuromorphic-chips-may-reach-data-centers-soon",
+      "description": "Neuromorphic chips are not yet mainstream, but their energy efficiency could make them an important option for data centers planning for AI-era power limits.",
+      "published": "2026-12-09T10:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Dish settles claims with more creditors, but still not Crown Castle",
+      "url": "https://www.datacenterdynamics.com/en/news/dish-settles-claims-with-more-creditors-but-still-not-crown-castle/",
+      "description": "Reaches settlements with companies including SBA Communications, Comcast, Verizon, and more",
+      "published": "2026-12-09T09:21:05.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sponsored: Why a two-phase cooling approach could change everything",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/why-a-two-phase-cooling-approach-could-change-everything/",
+      "description": "The data center is only getting hotter, but the cooling revolution is on its way to soothe community and revenue concerns",
+      "published": "2026-12-09T09:00:00.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Trump Signs BAAJA, Putting New Power Costs on Data Centers",
+      "url": "https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers",
+      "description": "New data center sites must cover the electricity infrastructure costs they create. Financial guarantees could reshape project economics.",
+      "published": "2026-12-08T21:29:17.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "5 Ways to Verify a Transformer Meets IEEE Standards",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/5-ways-to-verify-a-transformer-meets-ieee-standards",
+      "description": "Transformer quality is hard to judge by appearance, so data center buyers should verify test reports, quality certifications, and warranty terms.",
+      "published": "2026-12-08T21:11:09.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Stop Shredding: IT Asset Shortages Make Recovery the Smarter Default",
+      "url": "https://www.datacenterknowledge.com/ai-data-centers/stop-shredding-it-asset-shortages-make-recovery-the-smarter-default",
+      "description": "With AI driving up memory prices and accelerating refresh cycles, verified erasure and diagnostics make hardware recovery a smarter default than shredding.",
+      "published": "2026-12-08T20:05:46.000Z"
+    },
+    {
+      "source": "Ars Technica Tech",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "description": "\n                        Executive floats pre-release testing or halting of models \"deemed too dangerous.\"\n                    ",
+      "published": "2026-12-08T19:44:47.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "TACC’s “Sagebrush” Cluster Is All About Flexible AI Inference For Science",
+      "url": "https://www.nextplatform.com/hpc/2026/12/08/taccs-sagebrush-cluster-is-all-about-flexible-ai-inference-for-science/5315381",
+      "description": "",
+      "published": "2026-12-08T19:04:29.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
+      "published": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
+      "description": "Acquired from aluminum rolling and recycling company Speira",
+      "published": "2026-12-08T16:53:49.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Energy Systems for the Future",
+      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+      "description": "\n\n\n\n",
+      "published": "2026-12-08T15:54:39.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "HPE Expects More Silicon Diversity – In The EU At Least",
+      "url": "https://www.nextplatform.com/enterprise/2026/12/08/hpe-expects-more-silicon-diversity-in-the-eu-at-least/5314635",
+      "description": "",
+      "published": "2026-12-08T15:33:41.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, b",
+      "published": "2026-12-08T13:10:00.000Z"
+    },
     {
       "source": "MIT Technology Review",
       "title": "Why nostalgia and retro tech went mainstream this year",
       "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
       "description": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s s",
       "published": "2026-12-08T09:40:15.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "The Networking Supplement",
-      "url": "https://www.datacenterdynamics.com/en/magazines/the-networking-supplement-2026/",
-      "description": "Networking for the AI era",
-      "published": "2026-12-08T09:15:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "NVIDIA says 45°C. We hit 54°C.",
-      "url": "https://www.datacenterdynamics.com/en/whitepapers/nvidia-says-45c-we-hit-54c/",
-      "description": "Why that 9-degree difference changes the game",
-      "published": "2026-12-08T08:54:58.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "ERCOT asks Texas data centers to voluntarily disclose energy and water use ahead of 2027 legislative session",
-      "url": "https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session/",
-      "description": "So far, only six have volunteered to do so",
-      "published": "2026-12-08T08:39:42.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Sponsored: Can AI make data center cooling autonomous – without compromising reliability?",
-      "url": "https://www.datacenterdynamics.com/en/marketwatch/can-ai-make-data-center-cooling-autonomous-without-compromising-reliability/",
-      "description": "AI’s growing compute demands triggered a fundamental rethink of infrastructure optimization. Now, machine learning, digital twins, and control safeguards are helping operators move from reaction to anticipation",
-      "published": "2026-12-08T08:00:00.000Z"
     },
     {
       "source": "The Next Platform",
@@ -51,13 +128,6 @@
       "published": "2026-12-07T18:28:21.000Z"
     },
     {
-      "source": "Data Center Dynamics",
-      "title": "Building the intelligent data center",
-      "url": "https://www.datacenterdynamics.com/en/whitepapers/building-the-intelligent-data-center/",
-      "description": "This report examines how the value of intelligent operations is evolving and how operator priorities are shifting",
-      "published": "2026-12-07T17:19:55.000Z"
-    },
-    {
       "source": "Data Center Knowledge",
       "title": "SpaceX Approval Boosts the Push for Orbital Data Centers",
       "url": "https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers",
@@ -70,34 +140,6 @@
       "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
       "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at a play kitchen. Subs",
       "published": "2026-12-07T14:02:45.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he ",
-      "published": "2026-12-07T13:10:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
-      "published": "2026-12-07T11:21:08.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Can Spray Cooling Scale for AI Data Center Workloads?",
-      "url": "https://www.datacenterknowledge.com/cooling/can-spray-cooling-scale-for-ai-data-center-workloads-",
-      "description": "Spray-based server cooling could help data centers manage dense AI heat, especially in high-density racks where targeted liquid cooling may offer an edge.",
-      "published": "2026-12-07T10:00:00.000Z"
-    },
-    {
-      "source": "DataEngineeringWeekly",
-      "title": "Data Engineering Weekly #299",
-      "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
-      "description": "The Weekly Data Engineering Newsletter",
-      "published": "2026-12-07T04:31:01.000Z"
     }
   ]
 }
