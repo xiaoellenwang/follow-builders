@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-09T10:59:32.650Z",
+  "generatedAt": "2026-12-10T14:13:42.527Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "The Hardest FDE Skill Is Product Sense",
+      "url": "https://www.youtube.com/watch?v=wlxIqjlcIBo",
+      "published": "2026-12-09T17:00:10.000Z",
+      "description": "The hardest part about forward-deployed engineering doesn't have anything to do with engineering | Jack Gaul (Founding Deployed Engineer at Serval)"
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "Why Is Everyone Hiring An FDE?",
@@ -35,13 +42,6 @@
       "url": "https://www.youtube.com/watch?v=NCLFx6cEHbI",
       "published": "2026-12-04T14:00:17.000Z",
       "description": "If you asked Simon Willison (Co-creator of Django) about prompt injection at the start of 2026, he would have called it an impossible problem to solve. I asked him again, and his answer has changed."
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "\"It Doesn't Get Easier, You Just Get Faster\"",
-      "url": "https://www.youtube.com/watch?v=f2GM8C1s0ew",
-      "published": "2026-12-03T11:00:09.000Z",
-      "description": "The biggest misconception is that AI agents made programming easier | Simon Willison (Co-creator of Django)"
     }
   ]
 }

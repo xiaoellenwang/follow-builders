@@ -1,19 +1,103 @@
 {
-  "generatedAt": "2026-12-09T10:59:32.650Z",
+  "generatedAt": "2026-12-10T14:13:42.527Z",
   "articles": [
     {
       "source": "Data Center Dynamics",
-      "title": "Iran threatens to attack US data centers in region if war restarts",
-      "url": "https://www.datacenterdynamics.com/en/news/iran-threatens-to-attack-us-data-centers-in-region-if-war-restarts/",
-      "description": "Iran’s top national security official told CNN “the heart of the US economy is now right under our feet”",
-      "published": "2026-12-09T10:49:49.000Z"
+      "title": "Nscale to develop data center project at North Sea Energy Park in Norway",
+      "url": "https://www.datacenterdynamics.com/en/news/nscale-to-develop-data-center-project-at-north-sea-energy-park-in-norway/",
+      "description": "Neocloud has signed on to get the rights to the planned data center project",
+      "published": "2026-12-10T13:51:28.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential repor",
+      "published": "2026-12-10T13:10:00.000Z"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Samsung to pay record-breaking $14.5bn for data center cooling vendor Modexus, previously known as Modine",
-      "url": "https://www.datacenterdynamics.com/en/news/samsung-to-pay-record-breaking-145bn-for-cooling-vendor-modexus/",
-      "description": "The artist formerly known as Modine will boost Korean electronics giant's cooling portfolio",
-      "published": "2026-12-09T10:04:00.000Z"
+      "title": "SCX.ai to deploy sovereign AI compute node in Melbourne, Australia",
+      "url": "https://www.datacenterdynamics.com/en/news/scxai-to-deploy-sovereign-ai-compute-node-in-melbourne-australia/",
+      "description": "Is the company's second deployment",
+      "published": "2026-12-10T12:33:32.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "IQM Quantum Computers raises $89.5m from institutional investors",
+      "url": "https://www.datacenterdynamics.com/en/news/iqm-quantum-computers-raises-895m-from-institutional-investors/",
+      "description": "Funds raised through share placement on Nasdaq Helsinki",
+      "published": "2026-12-10T12:18:24.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Australian gov't pledges $9.5m to support Telstra upgrades across Tasmania",
+      "url": "https://www.datacenterdynamics.com/en/news/australian-govt-pledges-95m-to-support-telstra-upgrades-across-tasmania/",
+      "description": "Will cover 14 projects in total",
+      "published": "2026-12-10T12:12:58.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "OpenAI: Average ChatGPT query consumes 2.9 watt-hours of electricity and 0.91 milliliters of water",
+      "url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
+      "description": "Numbers did not include training",
+      "published": "2026-12-10T11:41:08.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "description": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’",
+      "published": "2026-12-10T11:00:00.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Latin America’s Data Center Growth Hits Power Limits",
+      "url": "https://www.datacenterknowledge.com/data-center-site-selection/latin-america-s-data-center-growth-hits-power-limits",
+      "description": "Latin America’s data center pipeline is growing fast, but power shortages, financing costs, and uneven local demand will determine which markets scale next.",
+      "published": "2026-12-10T10:00:00.000Z"
+    },
+    {
+      "source": "DataEngineeringWeekly",
+      "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
+      "url": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
+      "description": "How autonomous agents stress-tested every layer of the data stack&#8212;and what production teams actually built to survive it.",
+      "published": "2026-12-10T02:03:46.000Z"
+    },
+    {
+      "source": "Ars Technica Tech",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "description": "\n                        Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.\n                    ",
+      "published": "2026-12-09T19:24:38.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Hot Bricks Could Unlock Clean Data Center Power",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/hot-bricks-could-unlock-clean-data-center-power",
+      "description": "Thermal storage paired with renewables and steam turbines could power data centers without initial grid or gas connections, although commercial deployment will require further testing.",
+      "published": "2026-12-09T18:36:57.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "description": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
+      "published": "2026-12-09T14:54:05.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "description": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document",
+      "published": "2026-12-09T14:22:13.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and se",
+      "published": "2026-12-09T13:10:00.000Z"
     },
     {
       "source": "Data Center Knowledge",
@@ -21,20 +105,6 @@
       "url": "https://www.datacenterknowledge.com/data-center-chips/neuromorphic-chips-may-reach-data-centers-soon",
       "description": "Neuromorphic chips are not yet mainstream, but their energy efficiency could make them an important option for data centers planning for AI-era power limits.",
       "published": "2026-12-09T10:00:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Dish settles claims with more creditors, but still not Crown Castle",
-      "url": "https://www.datacenterdynamics.com/en/news/dish-settles-claims-with-more-creditors-but-still-not-crown-castle/",
-      "description": "Reaches settlements with companies including SBA Communications, Comcast, Verizon, and more",
-      "published": "2026-12-09T09:21:05.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Sponsored: Why a two-phase cooling approach could change everything",
-      "url": "https://www.datacenterdynamics.com/en/marketwatch/why-a-two-phase-cooling-approach-could-change-everything/",
-      "description": "The data center is only getting hotter, but the cooling revolution is on its way to soothe community and revenue concerns",
-      "published": "2026-12-09T09:00:00.000Z"
     },
     {
       "source": "Data Center Knowledge",
@@ -51,13 +121,6 @@
       "published": "2026-12-08T21:11:09.000Z"
     },
     {
-      "source": "Data Center Knowledge",
-      "title": "Stop Shredding: IT Asset Shortages Make Recovery the Smarter Default",
-      "url": "https://www.datacenterknowledge.com/ai-data-centers/stop-shredding-it-asset-shortages-make-recovery-the-smarter-default",
-      "description": "With AI driving up memory prices and accelerating refresh cycles, verified erasure and diagnostics make hardware recovery a smarter default than shredding.",
-      "published": "2026-12-08T20:05:46.000Z"
-    },
-    {
       "source": "Ars Technica Tech",
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
       "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
@@ -72,74 +135,11 @@
       "published": "2026-12-08T19:04:29.000Z"
     },
     {
-      "source": "MIT Technology Review",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
-      "published": "2026-12-08T17:00:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
-      "url": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
-      "description": "Acquired from aluminum rolling and recycling company Speira",
-      "published": "2026-12-08T16:53:49.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Energy Systems for the Future",
-      "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
-      "description": "\n\n\n\n",
-      "published": "2026-12-08T15:54:39.000Z"
-    },
-    {
       "source": "The Next Platform",
       "title": "HPE Expects More Silicon Diversity – In The EU At Least",
       "url": "https://www.nextplatform.com/enterprise/2026/12/08/hpe-expects-more-silicon-diversity-in-the-eu-at-least/5314635",
       "description": "",
       "published": "2026-12-08T15:33:41.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: The retro tech revival and AI’s communication problem",
-      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, b",
-      "published": "2026-12-08T13:10:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Why nostalgia and retro tech went mainstream this year",
-      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "description": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s s",
-      "published": "2026-12-08T09:40:15.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "IBM Releases PQC Roadmap Amid AI Quantum Encryption Maelstrom",
-      "url": "https://www.nextplatform.com/compute/2026/12/07/ibm-releases-pqc-roadmap-amid-ai-quantum-encryption-maelstrom/5315108",
-      "description": "",
-      "published": "2026-12-07T18:48:53.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor",
-      "published": "2026-12-07T18:28:21.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "SpaceX Approval Boosts the Push for Orbital Data Centers",
-      "url": "https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers",
-      "description": "The Starmind authorization could spur investment in orbital computing, with early commercial opportunities centered on processing satellite data before tackling larger workloads.",
-      "published": "2026-12-07T14:07:15.000Z"
-    },
-    {
-      "source": "Import AI",
-      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
-      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
-      "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at a play kitchen. Subs",
-      "published": "2026-12-07T14:02:45.000Z"
     }
   ]
 }
