@@ -1,12 +1,89 @@
 {
-  "generatedAt": "2026-12-10T14:13:42.527Z",
+  "generatedAt": "2026-12-11T14:49:14.623Z",
   "articles": [
     {
+      "source": "MIT Technology Review",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to ",
+      "published": "2026-12-11T13:10:00.000Z"
+    },
+    {
       "source": "Data Center Dynamics",
-      "title": "Nscale to develop data center project at North Sea Energy Park in Norway",
-      "url": "https://www.datacenterdynamics.com/en/news/nscale-to-develop-data-center-project-at-north-sea-energy-park-in-norway/",
-      "description": "Neocloud has signed on to get the rights to the planned data center project",
-      "published": "2026-12-10T13:51:28.000Z"
+      "title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
+      "url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
+      "description": "Signed a PPA with Google last year",
+      "published": "2026-12-11T12:41:01.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage",
+      "url": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/",
+      "description": "Will apply to facilities with a capacity of 15MW or more",
+      "published": "2026-12-11T12:37:45.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Global colocation revenues surpass $20bn in Q3 2026",
+      "url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/",
+      "description": "An increase of 18 percent YoY",
+      "published": "2026-12-11T12:07:42.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "AWS buys 150 acres for data center project in Aurora, Colorado",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/",
+      "description": "Land was purchased for $78.65m",
+      "published": "2026-12-11T12:05:26.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Apple signs 100MW offshore wind PPA with EnBW in Germany",
+      "url": "https://www.datacenterdynamics.com/en/news/apple-signs-100mw-offshore-wind-ppa-with-enbw-in-germany/",
+      "description": "Also inks solar PPA with ib vogt",
+      "published": "2026-12-11T12:03:43.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "description": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrou",
+      "published": "2026-12-11T10:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "description": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI ",
+      "published": "2026-12-11T10:00:00.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "The AI XPU Business Is Still Accelerating At Broadcom",
+      "url": "https://www.nextplatform.com/compute/2026/12/11/the-ai-xpu-business-is-still-accelerating-at-broadcom/5315969",
+      "description": "",
+      "published": "2026-12-11T00:24:46.000Z"
+    },
+    {
+      "source": "Ars Technica Tech",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "description": "\n                        Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.\n                    ",
+      "published": "2026-12-10T21:02:53.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "The Coming ChatGPT Moment For Quantum Computing",
+      "url": "https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885",
+      "description": "",
+      "published": "2026-12-10T18:21:41.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "IDCA Chief Calls for Military-Protected Data Center Hubs",
+      "url": "https://www.datacenterknowledge.com/data-center-construction/idca-chief-calls-for-military-protected-data-center-hubs",
+      "description": "IDCA chairman Mehdi Paryavi says that military-secured digital hubs and planned communities could strengthen US infrastructure and ease opposition to data centers.",
+      "published": "2026-12-10T17:55:17.000Z"
     },
     {
       "source": "MIT Technology Review",
@@ -14,34 +91,6 @@
       "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
       "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential repor",
       "published": "2026-12-10T13:10:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "SCX.ai to deploy sovereign AI compute node in Melbourne, Australia",
-      "url": "https://www.datacenterdynamics.com/en/news/scxai-to-deploy-sovereign-ai-compute-node-in-melbourne-australia/",
-      "description": "Is the company's second deployment",
-      "published": "2026-12-10T12:33:32.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "IQM Quantum Computers raises $89.5m from institutional investors",
-      "url": "https://www.datacenterdynamics.com/en/news/iqm-quantum-computers-raises-895m-from-institutional-investors/",
-      "description": "Funds raised through share placement on Nasdaq Helsinki",
-      "published": "2026-12-10T12:18:24.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Australian gov't pledges $9.5m to support Telstra upgrades across Tasmania",
-      "url": "https://www.datacenterdynamics.com/en/news/australian-govt-pledges-95m-to-support-telstra-upgrades-across-tasmania/",
-      "description": "Will cover 14 projects in total",
-      "published": "2026-12-10T12:12:58.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "OpenAI: Average ChatGPT query consumes 2.9 watt-hours of electricity and 0.91 milliliters of water",
-      "url": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
-      "description": "Numbers did not include training",
-      "published": "2026-12-10T11:41:08.000Z"
     },
     {
       "source": "MIT Technology Review",
@@ -79,27 +128,6 @@
       "published": "2026-12-09T18:36:57.000Z"
     },
     {
-      "source": "MIT Technology Review",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "description": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
-      "published": "2026-12-09T14:54:05.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Fraud prevention as a catalyst for growth",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "description": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document",
-      "published": "2026-12-09T14:22:13.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: AI maps the world, and reverse game theory",
-      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and se",
-      "published": "2026-12-09T13:10:00.000Z"
-    },
-    {
       "source": "Data Center Knowledge",
       "title": "Neuromorphic Chips May Reach Data Centers Soon",
       "url": "https://www.datacenterknowledge.com/data-center-chips/neuromorphic-chips-may-reach-data-centers-soon",
@@ -112,34 +140,6 @@
       "url": "https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers",
       "description": "New data center sites must cover the electricity infrastructure costs they create. Financial guarantees could reshape project economics.",
       "published": "2026-12-08T21:29:17.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "5 Ways to Verify a Transformer Meets IEEE Standards",
-      "url": "https://www.datacenterknowledge.com/energy-power-supply/5-ways-to-verify-a-transformer-meets-ieee-standards",
-      "description": "Transformer quality is hard to judge by appearance, so data center buyers should verify test reports, quality certifications, and warranty terms.",
-      "published": "2026-12-08T21:11:09.000Z"
-    },
-    {
-      "source": "Ars Technica Tech",
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "description": "\n                        Executive floats pre-release testing or halting of models \"deemed too dangerous.\"\n                    ",
-      "published": "2026-12-08T19:44:47.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "TACC’s “Sagebrush” Cluster Is All About Flexible AI Inference For Science",
-      "url": "https://www.nextplatform.com/hpc/2026/12/08/taccs-sagebrush-cluster-is-all-about-flexible-ai-inference-for-science/5315381",
-      "description": "",
-      "published": "2026-12-08T19:04:29.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "HPE Expects More Silicon Diversity – In The EU At Least",
-      "url": "https://www.nextplatform.com/enterprise/2026/12/08/hpe-expects-more-silicon-diversity-in-the-eu-at-least/5314635",
-      "description": "",
-      "published": "2026-12-08T15:33:41.000Z"
     }
   ]
 }

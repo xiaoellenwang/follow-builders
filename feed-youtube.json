@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:13:42.527Z",
+  "generatedAt": "2026-12-11T14:49:14.623Z",
   "videos": [
     {
       "channel": "Lenny's Podcast",
@@ -35,13 +35,6 @@
       "url": "https://www.youtube.com/watch?v=oRzpme1oMng",
       "published": "2026-12-04T20:00:31.000Z",
       "description": "Why every engineer now needs a marketing co-founder | Simon Willison (Co-creator of Django)"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "AI Models Just Solved This Impossible Problem",
-      "url": "https://www.youtube.com/watch?v=NCLFx6cEHbI",
-      "published": "2026-12-04T14:00:17.000Z",
-      "description": "If you asked Simon Willison (Co-creator of Django) about prompt injection at the start of 2026, he would have called it an impossible problem to solve. I asked him again, and his answer has changed."
     }
   ]
 }
