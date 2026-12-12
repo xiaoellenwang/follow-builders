@@ -1,47 +1,75 @@
 {
-  "generatedAt": "2026-12-11T14:49:14.623Z",
+  "generatedAt": "2026-12-12T14:37:13.191Z",
   "articles": [
+    {
+      "source": "Ars Technica Tech",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "description": "\n                        This will boost \"platform security,\" Broadcom tells Ars. \n                    ",
+      "published": "2026-12-11T21:21:37.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "The 800 VDC Shift Runs Through Every Connection Point",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/the-800-vdc-shift-runs-through-every-connection-point",
+      "description": "As AI racks approach megawatt scale, 800 VDC is emerging as a more efficient power architecture, but connectors, protection, and standards remain key hurdles.",
+      "published": "2026-12-11T18:52:15.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "description": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
+      "published": "2026-12-11T18:23:07.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Data Center Expansion Outpaces Monitoring, Survey Finds",
+      "url": "https://www.datacenterknowledge.com/cooling/data-center-expansion-outpaces-monitoring-survey-finds",
+      "description": "A Butlr-commissioned survey suggests many data centers are expanding for AI before monitoring is fully in place, increasing the risk of missed heat and cooling issues.",
+      "published": "2026-12-11T17:30:39.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sea gets approval for 40MW data center in Singapore",
+      "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
+      "description": "Will be located in Jurong Island Data Center Park",
+      "published": "2026-12-11T17:23:37.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Data center project in Reșița, Romania, canceled",
+      "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
+      "description": "The development in western Romania failed to secure the requisite power, fiber, and water network connections",
+      "published": "2026-12-11T16:44:38.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
+      "description": "Company is joining Fontainebleau Digital and Warfield 18 LLC as development partners",
+      "published": "2026-12-11T16:42:01.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
+      "description": "Disqualifies 18 proposed projects as part of data center audit",
+      "published": "2026-12-11T16:37:24.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Samsung powers Verizon toward 6G with vRAN deployment",
+      "url": "https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/",
+      "description": "AI-RAN efforts powered by Granite Rapids",
+      "published": "2026-12-11T16:33:22.000Z"
+    },
     {
       "source": "MIT Technology Review",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
       "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to ",
       "published": "2026-12-11T13:10:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "I Squared-backed LCI reaches FID on 400MW Google-linked gas and CCS plant in Illinois",
-      "url": "https://www.datacenterdynamics.com/en/news/i-squared-backed-lci-reaches-fid-on-400mw-google-linked-gas-and-ccs-plant-in-illinois/",
-      "description": "Signed a PPA with Google last year",
-      "published": "2026-12-11T12:41:01.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "New South Wales finalizes rules requiring large data centers to match demand with new renewables and storage",
-      "url": "https://www.datacenterdynamics.com/en/news/new-south-wales-finalizes-rules-requiring-large-data-centers-to-match-demand-with-new-renewables-and-storage/",
-      "description": "Will apply to facilities with a capacity of 15MW or more",
-      "published": "2026-12-11T12:37:45.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Global colocation revenues surpass $20bn in Q3 2026",
-      "url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/",
-      "description": "An increase of 18 percent YoY",
-      "published": "2026-12-11T12:07:42.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "AWS buys 150 acres for data center project in Aurora, Colorado",
-      "url": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/",
-      "description": "Land was purchased for $78.65m",
-      "published": "2026-12-11T12:05:26.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Apple signs 100MW offshore wind PPA with EnBW in Germany",
-      "url": "https://www.datacenterdynamics.com/en/news/apple-signs-100mw-offshore-wind-ppa-with-enbw-in-germany/",
-      "description": "Also inks solar PPA with ib vogt",
-      "published": "2026-12-11T12:03:43.000Z"
     },
     {
       "source": "MIT Technology Review",
@@ -93,13 +121,6 @@
       "published": "2026-12-10T13:10:00.000Z"
     },
     {
-      "source": "MIT Technology Review",
-      "title": "The EV transition is coming. What happens to gas stations?",
-      "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-      "description": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’",
-      "published": "2026-12-10T11:00:00.000Z"
-    },
-    {
       "source": "Data Center Knowledge",
       "title": "Latin America’s Data Center Growth Hits Power Limits",
       "url": "https://www.datacenterknowledge.com/data-center-site-selection/latin-america-s-data-center-growth-hits-power-limits",
@@ -119,27 +140,6 @@
       "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
       "description": "\n                        Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.\n                    ",
       "published": "2026-12-09T19:24:38.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Hot Bricks Could Unlock Clean Data Center Power",
-      "url": "https://www.datacenterknowledge.com/energy-power-supply/hot-bricks-could-unlock-clean-data-center-power",
-      "description": "Thermal storage paired with renewables and steam turbines could power data centers without initial grid or gas connections, although commercial deployment will require further testing.",
-      "published": "2026-12-09T18:36:57.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Neuromorphic Chips May Reach Data Centers Soon",
-      "url": "https://www.datacenterknowledge.com/data-center-chips/neuromorphic-chips-may-reach-data-centers-soon",
-      "description": "Neuromorphic chips are not yet mainstream, but their energy efficiency could make them an important option for data centers planning for AI-era power limits.",
-      "published": "2026-12-09T10:00:00.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Trump Signs BAAJA, Putting New Power Costs on Data Centers",
-      "url": "https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers",
-      "description": "New data center sites must cover the electricity infrastructure costs they create. Financial guarantees could reshape project economics.",
-      "published": "2026-12-08T21:29:17.000Z"
     }
   ]
 }

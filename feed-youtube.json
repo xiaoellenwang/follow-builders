@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-11T14:49:14.623Z",
+  "generatedAt": "2026-12-12T14:37:13.191Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "How FDEs Avoid Feature Bloat",
+      "url": "https://www.youtube.com/watch?v=ZiRbNb7coWA",
+      "published": "2026-12-12T00:00:27.000Z",
+      "description": "A forward deployed engineer's favorite word is \"No\" | Jack Gaul (Founding Deployed Engineer at Serval)"
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "The Hardest FDE Skill Is Product Sense",
@@ -28,13 +35,6 @@
       "url": "https://www.youtube.com/watch?v=Y-Gr-wmp9G4",
       "published": "2026-12-05T18:00:29.000Z",
       "description": "If you're shipping six releases in a single day, you might be suffering from AI mania | Simon Willison (Co-creator of Django)"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "The Tables Have Turned For Engineers",
-      "url": "https://www.youtube.com/watch?v=oRzpme1oMng",
-      "published": "2026-12-04T20:00:31.000Z",
-      "description": "Why every engineer now needs a marketing co-founder | Simon Willison (Co-creator of Django)"
     }
   ]
 }
