@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-12T14:37:13.191Z",
+  "generatedAt": "2026-12-13T13:05:30.143Z",
   "articles": [
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027",
+      "url": "https://www.datacenterdynamics.com/en/opinions/the-cooling-question-is-settled-five-predictions-for-ai-data-centers-in-2027/",
+      "description": "Looking ahead to 2027, Gordon Johnson, senior CFD manager at Subzero Engineering, expects to see five shifts that will shape how next-generation AI facilities are designed, built, and operated",
+      "published": "2026-12-12T16:00:00.000Z"
+    },
     {
       "source": "Ars Technica Tech",
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -58,13 +65,6 @@
       "published": "2026-12-11T16:37:24.000Z"
     },
     {
-      "source": "Data Center Dynamics",
-      "title": "Samsung powers Verizon toward 6G with vRAN deployment",
-      "url": "https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/",
-      "description": "AI-RAN efforts powered by Granite Rapids",
-      "published": "2026-12-11T16:33:22.000Z"
-    },
-    {
       "source": "MIT Technology Review",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
@@ -119,27 +119,6 @@
       "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
       "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential repor",
       "published": "2026-12-10T13:10:00.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Latin America’s Data Center Growth Hits Power Limits",
-      "url": "https://www.datacenterknowledge.com/data-center-site-selection/latin-america-s-data-center-growth-hits-power-limits",
-      "description": "Latin America’s data center pipeline is growing fast, but power shortages, financing costs, and uneven local demand will determine which markets scale next.",
-      "published": "2026-12-10T10:00:00.000Z"
-    },
-    {
-      "source": "DataEngineeringWeekly",
-      "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
-      "url": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
-      "description": "How autonomous agents stress-tested every layer of the data stack&#8212;and what production teams actually built to survive it.",
-      "published": "2026-12-10T02:03:46.000Z"
-    },
-    {
-      "source": "Ars Technica Tech",
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "description": "\n                        Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.\n                    ",
-      "published": "2026-12-09T19:24:38.000Z"
     }
   ]
 }

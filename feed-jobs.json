@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-12-12T14:37:13.191Z",
+  "generatedAt": "2026-12-13T13:05:30.143Z",
   "jobs": [
+    {
+      "title": "Full Stack Engineer (AI experience required)",
+      "company": "INTUIT RECRUITMENT PTE. LTD.",
+      "salary": "S$5,000 – S$7,600",
+      "type": "Contract",
+      "skills": [
+        "HTML + CSS",
+        "API Development",
+        "Front-End Architecture"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/bd9eda9dba983fb3681e1c4addc50b05",
+      "posted": "2026-12-13T08:31:15.000Z"
+    },
+    {
+      "title": "Senior Full Stack Engineer (AI)",
+      "company": "JJ CONSULTING SERVICES",
+      "salary": "S$5,000 – S$7,000",
+      "type": "Full Time",
+      "skills": [
+        "MVC",
+        "CSS",
+        "Literacy"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/b5394abc72d59d692fe4c6ad9cf2cb80",
+      "posted": "2026-12-12T23:32:24.000Z"
+    },
     {
       "title": "AI / Data Scientist Project Manager",
       "company": "ACHIEVE CAREER CONSULTANT PTE LTD",
@@ -119,19 +145,6 @@
       "posted": "2026-12-11T11:35:46.000Z"
     },
     {
-      "title": "Operations Support Engineer (applied AI and data analytics)",
-      "company": "RAPSYS TECHNOLOGIES PTE. LTD.",
-      "salary": "S$4,500 – S$6,200",
-      "type": "Contract",
-      "skills": [
-        "Metrics Management",
-        "Requirement Documents",
-        "Data Quality Standards"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/19ac96290cce089001107b485447edd4",
-      "posted": "2026-12-11T10:27:43.000Z"
-    },
-    {
       "title": "Data Engineer, Information Technology Division",
       "company": "AIM GLOBAL TALENT PTE. LTD.",
       "salary": "S$4,500 – S$6,300",
@@ -182,19 +195,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/b9fcd47d90b16be10d38a649eb4c777b",
       "posted": "2026-12-11T07:09:51.000Z"
-    },
-    {
-      "title": "AI Engineer (Permanent)",
-      "company": "TALENTSIS PTE. LTD.",
-      "salary": "S$5,000 – S$7,000",
-      "type": "Full Time",
-      "skills": [
-        "Graph Database",
-        "Generative AI Application Development and Deployment",
-        "Computer Engineering"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/e5fc3ebdd8d6b6d23bda9feb64c2d17a",
-      "posted": "2026-12-11T06:33:43.000Z"
     }
   ]
 }
