@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-13T13:05:30.143Z",
+  "generatedAt": "2026-12-14T13:47:17.279Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "url": "https://www.youtube.com/watch?v=asPA1ke_c8c",
+      "published": "2026-12-13T13:30:32.000Z",
+      "description": "Jeff Patton is the author of User Story Mapping, one of the most influential books in product management. Jeff has been coaching product teams for over 20 years, from the earliest days of Agile, and, unlike most guests, has worked with teams across industries, from insurance companies to SMB softwar"
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "How FDEs Avoid Feature Bloat",
@@ -21,13 +28,6 @@
       "url": "https://www.youtube.com/watch?v=9RrGhiJ6XQc",
       "published": "2026-12-09T01:00:05.000Z",
       "description": "The two reasons why forward deployed engineering is the fastest-growing role in tech | Jack Gaul (Founding Deployed Engineer at Serval)"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "We’re entering the era of generalists | Inside tech’s next wave",
-      "url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg",
-      "published": "2026-12-06T13:30:19.000Z",
-      "description": "Forward deployed engineering is the fastest-growing role in tech, with job postings up 400% in the past year, yet few people understand what an FDE actually does. Jack Gaul is the Lead Deployed Software Engineer at Serval, the AI-native ServiceNow challenger now valued at over $3 billion. He joined "
     }
   ]
 }

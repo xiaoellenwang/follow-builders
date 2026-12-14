@@ -1,12 +1,61 @@
 {
-  "generatedAt": "2026-12-13T13:05:30.143Z",
+  "generatedAt": "2026-12-14T13:47:17.279Z",
   "articles": [
     {
+      "source": "MIT Technology Review",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. ",
+      "published": "2026-12-14T13:10:00.000Z"
+    },
+    {
       "source": "Data Center Dynamics",
-      "title": "Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027",
-      "url": "https://www.datacenterdynamics.com/en/opinions/the-cooling-question-is-settled-five-predictions-for-ai-data-centers-in-2027/",
-      "description": "Looking ahead to 2027, Gordon Johnson, senior CFD manager at Subzero Engineering, expects to see five shifts that will shape how next-generation AI facilities are designed, built, and operated",
-      "published": "2026-12-12T16:00:00.000Z"
+      "title": "Blackstone to purchase four buildings at Amazon’s JAN campus in Mississippi for $1.42bn",
+      "url": "https://www.datacenterdynamics.com/en/news/blackstone-to-purchase-four-buildings-at-amazons-jan-campus-in-mississippi-for-142bn/",
+      "description": "Part of its larger $5bn majority interest acquisition in two JVs with AWS",
+      "published": "2026-12-14T12:15:34.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Shanghai Electric to develop solid state transformer solution for AI data center sector",
+      "url": "https://www.datacenterdynamics.com/en/news/shanghai-electric-to-develop-solid-state-transformer-solution-for-ai-data-center-sector/",
+      "description": "Will unveil a SST prototype in the near future",
+      "published": "2026-12-14T11:46:33.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Bedrock Infrastructure plans two gas-fired power parks to supply data centers in Wyoming",
+      "url": "https://www.datacenterdynamics.com/en/news/bedrock-infrastructure-plans-two-gas-fired-power-parks-to-supply-data-centers-in-wyoming/",
+      "description": "Expected to have a combined capacity of 2GW",
+      "published": "2026-12-14T11:43:48.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Karman Industries raises $320m to fund CO2-based heat proccessing units for data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/karman-industries-raises-320m-to-fund-co2-based-heat-proccessing-units-for-data-centers/",
+      "description": "Cooling system promises big efficiency savings, and the potential to reuse waste heat",
+      "published": "2026-12-14T11:05:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sapphire Technologies launches oil-free compressor for air-cooled data centers",
+      "url": "https://www.datacenterdynamics.com/en/news/sapphire-technologies-launches-oil-free-compressor-for-air-cooled-data-centers/",
+      "description": "Technology works in hot ambient temperatures",
+      "published": "2026-12-14T11:02:32.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "description": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
+      "published": "2026-12-14T10:00:00.000Z"
+    },
+    {
+      "source": "DataEngineeringWeekly",
+      "title": "Data Engineering Weekly #300",
+      "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
+      "description": "The Weekly Data Engineering Newsletter",
+      "published": "2026-12-14T05:48:43.000Z"
     },
     {
       "source": "Ars Technica Tech",
@@ -35,90 +84,6 @@
       "url": "https://www.datacenterknowledge.com/cooling/data-center-expansion-outpaces-monitoring-survey-finds",
       "description": "A Butlr-commissioned survey suggests many data centers are expanding for AI before monitoring is fully in place, increasing the risk of missed heat and cooling issues.",
       "published": "2026-12-11T17:30:39.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Sea gets approval for 40MW data center in Singapore",
-      "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/",
-      "description": "Will be located in Jurong Island Data Center Park",
-      "published": "2026-12-11T17:23:37.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Data center project in Reșița, Romania, canceled",
-      "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/",
-      "description": "The development in western Romania failed to secure the requisite power, fiber, and water network connections",
-      "published": "2026-12-11T16:44:38.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
-      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/",
-      "description": "Company is joining Fontainebleau Digital and Warfield 18 LLC as development partners",
-      "published": "2026-12-11T16:42:01.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
-      "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/",
-      "description": "Disqualifies 18 proposed projects as part of data center audit",
-      "published": "2026-12-11T16:37:24.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to ",
-      "published": "2026-12-11T13:10:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Four not-quite-breakthroughs that will shape 2027",
-      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-      "description": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrou",
-      "published": "2026-12-11T10:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "description": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI ",
-      "published": "2026-12-11T10:00:00.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "The AI XPU Business Is Still Accelerating At Broadcom",
-      "url": "https://www.nextplatform.com/compute/2026/12/11/the-ai-xpu-business-is-still-accelerating-at-broadcom/5315969",
-      "description": "",
-      "published": "2026-12-11T00:24:46.000Z"
-    },
-    {
-      "source": "Ars Technica Tech",
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "description": "\n                        Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.\n                    ",
-      "published": "2026-12-10T21:02:53.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "The Coming ChatGPT Moment For Quantum Computing",
-      "url": "https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885",
-      "description": "",
-      "published": "2026-12-10T18:21:41.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "IDCA Chief Calls for Military-Protected Data Center Hubs",
-      "url": "https://www.datacenterknowledge.com/data-center-construction/idca-chief-calls-for-military-protected-data-center-hubs",
-      "description": "IDCA chairman Mehdi Paryavi says that military-secured digital hubs and planned communities could strengthen US infrastructure and ease opposition to data centers.",
-      "published": "2026-12-10T17:55:17.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential repor",
-      "published": "2026-12-10T13:10:00.000Z"
     }
   ]
 }
