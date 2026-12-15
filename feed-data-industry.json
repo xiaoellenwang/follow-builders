@@ -1,47 +1,117 @@
 {
-  "generatedAt": "2026-12-14T13:47:17.279Z",
+  "generatedAt": "2026-12-15T19:22:20.504Z",
   "articles": [
+    {
+      "source": "The Next Platform",
+      "title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
+      "url": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+      "description": "",
+      "published": "2026-12-15T18:48:03.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn loan",
+      "url": "https://www.datacenterdynamics.com/en/news/brightspeed-files-for-chapter-11-bankruptcy-secures-25bn-loan/",
+      "description": "The company says the funding will enable it to continue operating and fulfill fiber network builds",
+      "published": "2026-12-15T18:38:05.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Automotive tech company Rivian unveils inference card powered by its custom RAP1 chip",
+      "url": "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/",
+      "description": "STAR inference card will serve as interface between vehicles and the company’s in-house simulation infrastructure",
+      "published": "2026-12-15T17:00:48.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "The One System Your Data Center Didn’t Make Redundant",
+      "url": "https://www.datacenterknowledge.com/colocation/the-one-system-your-data-center-didn-t-make-redundant",
+      "description": "Data centers plan for redundant power and cooling but often overlook in-building wireless, creating avoidable operational and leasing risks.",
+      "published": "2026-12-15T17:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "AWS Chile cloud region now generally available",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-chile-cloud-region-now-generally-available/",
+      "description": "One month after it was available to select customers",
+      "published": "2026-12-15T16:50:38.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Visa to establish data center in France",
+      "url": "https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france/",
+      "description": "Will be home to the payment card services' European data center",
+      "published": "2026-12-15T16:42:39.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Korea's KT looks to convert 3,500 telephone exchanges into AI Edge sites",
+      "url": "https://www.datacenterdynamics.com/en/news/koreas-kt-looks-to-convert-3500-telephone-exchanges-into-ai-edge-sites/",
+      "description": "Company latest telco to repurpose legacy copper sites",
+      "published": "2026-12-15T16:35:39.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Data Center NDAs Lose Ground as Cities Push Back",
+      "url": "https://www.datacenterknowledge.com/regulations/data-center-ndas-lose-ground-as-cities-push-back",
+      "description": "Cities are demanding more transparency from data center developers as public pushback grows over water, power, noise, and secretive dealmaking.",
+      "published": "2026-12-15T14:30:00.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "The Infrastructure That Got You Here May Be Costing You Too Much",
+      "url": "https://www.datacenterknowledge.com/cloud/the-infrastructure-that-got-you-here-may-be-costing-you-too-much",
+      "description": "As workloads mature, companies should reassess whether cloud-first infrastructure still delivers the best mix of performance, flexibility and cost.",
+      "published": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Roboti",
+      "published": "2026-12-15T13:10:00.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Texas Firms Eye Data Center Upside Amid Cost Pressures",
+      "url": "https://www.datacenterknowledge.com/data-center-construction/texas-firms-eye-data-center-upside-amid-cost-pressures",
+      "description": "Texas businesses expect data center growth to boost demand, but power bottlenecks, labor shortages, and local infrastructure constraints will determine which projects move forward.",
+      "published": "2026-12-15T10:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "description": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
+      "published": "2026-12-15T08:24:23.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "To Infinity And Beyond With AI Server Spending!",
+      "url": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+      "description": "",
+      "published": "2026-12-15T01:46:27.000Z"
+    },
+    {
+      "source": "Ars Technica Tech",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "description": "\n                        The NemesIIS fallout is still very much in play.\n                    ",
+      "published": "2026-12-14T21:38:06.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "We might be easier to clone than we think",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
+      "published": "2026-12-14T18:07:49.000Z"
+    },
     {
       "source": "MIT Technology Review",
       "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
       "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
       "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. ",
       "published": "2026-12-14T13:10:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Blackstone to purchase four buildings at Amazon’s JAN campus in Mississippi for $1.42bn",
-      "url": "https://www.datacenterdynamics.com/en/news/blackstone-to-purchase-four-buildings-at-amazons-jan-campus-in-mississippi-for-142bn/",
-      "description": "Part of its larger $5bn majority interest acquisition in two JVs with AWS",
-      "published": "2026-12-14T12:15:34.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Shanghai Electric to develop solid state transformer solution for AI data center sector",
-      "url": "https://www.datacenterdynamics.com/en/news/shanghai-electric-to-develop-solid-state-transformer-solution-for-ai-data-center-sector/",
-      "description": "Will unveil a SST prototype in the near future",
-      "published": "2026-12-14T11:46:33.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Bedrock Infrastructure plans two gas-fired power parks to supply data centers in Wyoming",
-      "url": "https://www.datacenterdynamics.com/en/news/bedrock-infrastructure-plans-two-gas-fired-power-parks-to-supply-data-centers-in-wyoming/",
-      "description": "Expected to have a combined capacity of 2GW",
-      "published": "2026-12-14T11:43:48.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Karman Industries raises $320m to fund CO2-based heat proccessing units for data centers",
-      "url": "https://www.datacenterdynamics.com/en/news/karman-industries-raises-320m-to-fund-co2-based-heat-proccessing-units-for-data-centers/",
-      "description": "Cooling system promises big efficiency savings, and the potential to reuse waste heat",
-      "published": "2026-12-14T11:05:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Sapphire Technologies launches oil-free compressor for air-cooled data centers",
-      "url": "https://www.datacenterdynamics.com/en/news/sapphire-technologies-launches-oil-free-compressor-for-air-cooled-data-centers/",
-      "description": "Technology works in hot ambient temperatures",
-      "published": "2026-12-14T11:02:32.000Z"
     },
     {
       "source": "MIT Technology Review",
@@ -51,39 +121,18 @@
       "published": "2026-12-14T10:00:00.000Z"
     },
     {
+      "source": "Data Center Knowledge",
+      "title": "Why 2026 Became a Turning Point for Data Center Public Opinion",
+      "url": "https://www.datacenterknowledge.com/data-center-construction/why-2026-became-a-turning-point-for-data-center-public-opinion",
+      "description": "In 2026, public sentiment on data centers turned sharply negative as AI anxiety, energy-cost fears, and politics fueled growing local backlash.",
+      "published": "2026-12-14T10:00:00.000Z"
+    },
+    {
       "source": "DataEngineeringWeekly",
       "title": "Data Engineering Weekly #300",
       "url": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
       "description": "The Weekly Data Engineering Newsletter",
       "published": "2026-12-14T05:48:43.000Z"
-    },
-    {
-      "source": "Ars Technica Tech",
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "description": "\n                        This will boost \"platform security,\" Broadcom tells Ars. \n                    ",
-      "published": "2026-12-11T21:21:37.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "The 800 VDC Shift Runs Through Every Connection Point",
-      "url": "https://www.datacenterknowledge.com/energy-power-supply/the-800-vdc-shift-runs-through-every-connection-point",
-      "description": "As AI racks approach megawatt scale, 800 VDC is emerging as a more efficient power architecture, but connectors, protection, and standards remain key hurdles.",
-      "published": "2026-12-11T18:52:15.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Why dim software factories are the way forward",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "description": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
-      "published": "2026-12-11T18:23:07.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Data Center Expansion Outpaces Monitoring, Survey Finds",
-      "url": "https://www.datacenterknowledge.com/cooling/data-center-expansion-outpaces-monitoring-survey-finds",
-      "description": "A Butlr-commissioned survey suggests many data centers are expanding for AI before monitoring is fully in place, increasing the risk of missed heat and cooling issues.",
-      "published": "2026-12-11T17:30:39.000Z"
     }
   ]
 }

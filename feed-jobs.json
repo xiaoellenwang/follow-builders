@@ -1,200 +1,200 @@
 {
-  "generatedAt": "2026-12-14T13:47:17.279Z",
+  "generatedAt": "2026-12-15T19:22:20.504Z",
   "jobs": [
     {
-      "title": "Software Engineer - AI System (Manufacturing | PERM)",
-      "company": "GMP TECHNOLOGIES (S) PTE LTD",
-      "salary": "S$7,000 – S$15,000",
-      "type": "Permanent",
+      "title": "Senior Business Analyst (AI & Digital Transformation) - (Agency Contract)",
+      "company": "PERSOL SINGAPORE PTE. LTD.",
+      "salary": "S$9,000 – S$13,500",
+      "type": "Contract",
       "skills": [
-        "MES",
-        "Git",
-        "Cloud Applications"
+        "Tableau",
+        "Ai",
+        "Microsoft Azure"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/0d74ec5624ad805ab1a2d00c0658f905",
-      "posted": "2026-12-14T09:34:44.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/e1ea12293602fcb656f2d8a6c4a79b02",
+      "posted": "2026-12-15T14:49:38.000Z"
     },
     {
-      "title": "LLM & RAG Engineer",
-      "company": "PEPPER INTERNET TECHNOLOGY PTE. LTD.",
-      "salary": "S$4,000 – S$5,000",
+      "title": "Lead Forward Deployed AI Data Engineer - FDE",
+      "company": "MENRVA PTE. LTD.",
+      "salary": "S$15,000 – S$20,000",
       "type": "Full Time",
       "skills": [
-        "Knowledge-based Systems",
-        "CITE",
-        "Collaboration"
+        "Ai",
+        "Judgment",
+        "Retrieval-Augmented Generation (RAG)"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/efcab3448602c9af956723d55091507e",
-      "posted": "2026-12-14T08:39:28.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/1bc2222e3173e0c80cdcb8b11b0359cc",
+      "posted": "2026-12-15T14:10:30.000Z"
     },
     {
-      "title": "AI Engineer Graduate (LLM/Multimodal - TikTok Search, Singapore) - 2027 Start (PhD)",
-      "company": "BYTEDANCE PTE. LTD.",
+      "title": "Assistant Manager/Manager - AI Model Risk and Validation - Financial Accounting Advisory Services",
+      "company": "ERNST & YOUNG LLP",
+      "salary": "S$6,400 – S$10,800",
+      "type": "Full Time",
+      "skills": [
+        "Guidance System",
+        "Statistical Modelling",
+        "Mathematics"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/fdb221f1c0a804f8ba8e97fc6cb394d9",
+      "posted": "2026-12-15T12:15:38.000Z"
+    },
+    {
+      "title": "AI Infrastructure Engineer Graduate (TikTok Recommendation Architecture) - 2027 Start",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$6,500 – S$13,000",
+      "type": "Full Time",
+      "skills": [
+        "Creative Problem Solving",
+        "TensorFlow",
+        "Onboarding"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/53f3cf3a0ce033487050a46a4cfde0cc",
+      "posted": "2026-12-15T08:56:04.000Z"
+    },
+    {
+      "title": "AI Engineer (LLM/Multimodal) Graduate (TikTok Search) - 2027 Start (PhD)",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$10,000 – S$20,000",
+      "type": "Full Time",
+      "skills": [
+        "Deep Learning",
+        "Open Innovation",
+        "Onboarding"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/a170d1a65514a4337d7dfe5402bf888e",
+      "posted": "2026-12-15T08:46:50.000Z"
+    },
+    {
+      "title": "Research Engineer/ Research Fellow (AI in IoT networks) - ET 1(1228)",
+      "company": "SINGAPORE INSTITUTE OF TECHNOLOGY",
+      "salary": "S$6,000 – S$8,000",
+      "type": "Contract",
+      "skills": [
+        "Machine Learning",
+        "Wireless Communication",
+        "Research Industry"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/6b8a8354055e8f080f6f5d2169dc895d",
+      "posted": "2026-12-15T08:43:57.000Z"
+    },
+    {
+      "title": "Machine Learning Engineer, Search Recommendation (E-commerce) - Singapore",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$6,500 – S$13,000",
+      "type": "Full Time",
+      "skills": [
+        "Enterprise Search",
+        "Complex Data Sources",
+        "Product Awareness"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/c2e99c50a5a4becbcc5bfd50d7ab5231",
+      "posted": "2026-12-15T08:42:38.000Z"
+    },
+    {
+      "title": "Machine Learning Engineer (Search Recommendation - E-commerce), TikTok Search",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$11,250 – S$22,500",
+      "type": "Full Time",
+      "skills": [
+        "Enterprise Search",
+        "Complex Data Sources",
+        "Product Awareness"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/911896118b0c13ce3783b344b216f713",
+      "posted": "2026-12-15T08:41:42.000Z"
+    },
+    {
+      "title": "DataOps Engineer (MLOps & AI)",
+      "company": "MICHAEL PAGE INTERNATIONAL PTE LTD",
+      "salary": "S$8,333 – S$10,000",
+      "type": "Full Time",
+      "skills": [
+        "Data Products",
+        "Security Controls",
+        "Collaborate With Engineers"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/65760221c71f186e175527235503bccd",
+      "posted": "2026-12-15T08:07:58.000Z"
+    },
+    {
+      "title": "AI Engineer (Video Analytics)",
+      "company": "PENSEES SYSTEMS PTE. LTD.",
+      "salary": "S$4,500 – S$7,000",
+      "type": "Full Time",
+      "skills": [
+        "Data Protection Regulation",
+        "Applications",
+        "Internet Technology"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/62858234bb88ccad7864e7474a1a762e",
+      "posted": "2026-12-15T06:44:04.000Z"
+    },
+    {
+      "title": "Applied AI Engineer (Agentic AI & ML)",
+      "company": "FLINTEX CONSULTING PTE. LTD.",
+      "salary": "S$6,000 – S$8,500",
+      "type": "Contract",
+      "skills": [
+        "Learning Platform",
+        "DevOps",
+        "Design Patterns"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/6be7155c154495d39b3a57ca11b9b4b3",
+      "posted": "2026-12-15T06:30:59.000Z"
+    },
+    {
+      "title": "Senior AI Specialist",
+      "company": "FLINTEX CONSULTING PTE. LTD.",
+      "salary": "S$8,000 – S$9,000",
+      "type": "Contract",
+      "skills": [
+        "Google Workspace",
+        "AI Agents",
+        "Claude API"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/98092d8189958f050136913720b116d8",
+      "posted": "2026-12-15T06:19:48.000Z"
+    },
+    {
+      "title": "Senior Data Engineer, Databricks & AI Automation",
+      "company": "FLINTEX CONSULTING PTE. LTD.",
+      "salary": "S$7,000 – S$9,000",
+      "type": "Contract",
+      "skills": [
+        "Business Data Analysis",
+        "Collaborate With Engineers",
+        "PySpark"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/95d8869c6736e98ed7d1f91efb5c0468",
+      "posted": "2026-12-15T06:08:56.000Z"
+    },
+    {
+      "title": "Software Engineer in Machine Learning Infra - TikTok Recommendation Architecture",
+      "company": "TIKTOK PTE. LTD.",
       "salary": "S$11,250 – S$22,500",
       "type": "Full Time",
       "skills": [
         "Machine Learning",
-        "Onboarding",
-        "Search"
+        "Design",
+        "Modeling Tool"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/faae00b4277896f7ac9a1bf719717e8e",
-      "posted": "2026-12-14T08:27:27.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/db5701f3a10faefb430984ceb054013c",
+      "posted": "2026-12-15T05:58:30.000Z"
     },
     {
-      "title": "Machine Learning Engineer (AI Search), TikTok Search",
-      "company": "TIKTOK PTE. LTD.",
-      "salary": "S$8,000 – S$16,000",
-      "type": "Full Time",
-      "skills": [
-        "Liaising with cross functional teams",
-        "Research Translation",
-        "AI Agents"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/eb05404a42299aa5d434920cad8a73c5",
-      "posted": "2026-12-14T08:16:59.000Z"
-    },
-    {
-      "title": "Machine Learning Engineer (AI Search), TikTok Search",
+      "title": "Software Engineer in Machine Learning Infra, TikTok Recommendation Architecture",
       "company": "TIKTOK PTE. LTD.",
       "salary": "S$6,500 – S$13,000",
       "type": "Full Time",
       "skills": [
-        "Liaising with cross functional teams",
-        "Research Translation",
-        "AI Agents"
+        "Machine Learning",
+        "Design",
+        "Modeling Tool"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/18304f49dcfe6dd2fb2d3604e4b3b499",
-      "posted": "2026-12-14T08:15:42.000Z"
-    },
-    {
-      "title": "Machine Learning Engineer (AI Search ) - TikTok Search",
-      "company": "TIKTOK PTE. LTD.",
-      "salary": "S$8,000 – S$16,000",
-      "type": "Full Time",
-      "skills": [
-        "Liaising with cross functional teams",
-        "Search Engine Technology",
-        "AI Agents"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/b82d76afbc971427ea3dceb4d9db71cd",
-      "posted": "2026-12-14T08:12:57.000Z"
-    },
-    {
-      "title": "Machine Learning Engineer (AI Search ) - TikTok Search",
-      "company": "TIKTOK PTE. LTD.",
-      "salary": "S$11,250 – S$22,500",
-      "type": "Full Time",
-      "skills": [
-        "Liaising with cross functional teams",
-        "AI Agents",
-        "Technical Skills"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/dc1cd7f6a181b3013a68c9e511619e87",
-      "posted": "2026-12-14T08:05:26.000Z"
-    },
-    {
-      "title": "Machine Learning Engineer (Local Services), TikTok Search",
-      "company": "TIKTOK PTE. LTD.",
-      "salary": "S$6,500 – S$13,000",
-      "type": "Full Time",
-      "skills": [
-        "Retrieval-Augmented Generation (RAG)",
-        "Focus Groups",
-        "search terms"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/523c7ea464f57a1345b072cdd552e471",
-      "posted": "2026-12-14T08:02:51.000Z"
-    },
-    {
-      "title": "Machine Learning Engineer - Local Services Search",
-      "company": "TIKTOK PTE. LTD.",
-      "salary": "S$11,250 – S$22,500",
-      "type": "Full Time",
-      "skills": [
-        "Retrieval-Augmented Generation (RAG)",
-        "Travel",
-        "search terms"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/346d75f291cfd9003e6ee682df91cdd3",
-      "posted": "2026-12-14T07:51:26.000Z"
-    },
-    {
-      "title": "AI Engineer Graduate (LLM/Multimodal - TikTok Search) - 2027 Start (PhD)",
-      "company": "TIKTOK PTE. LTD.",
-      "salary": "S$11,250 – S$22,500",
-      "type": "Full Time",
-      "skills": [
-        "Onboarding",
-        "Computer Engineering",
-        "Technical Troubleshooting"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/88092d089ff4273b6c1d9dcd48186334",
-      "posted": "2026-12-14T07:25:33.000Z"
-    },
-    {
-      "title": "Senior AI Engineer",
-      "company": "SURBANA JURONG SERVICES PTE. LTD.",
-      "salary": "S$6,000 – S$8,000",
-      "type": "Full Time",
-      "skills": [
-        "Document Management",
-        "Ai",
-        "Retrieval-Augmented Generation (RAG)"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/6bbc5f4120ebf4880b312f362bb6ba04",
-      "posted": "2026-12-14T07:11:53.000Z"
-    },
-    {
-      "title": "AI Engineer",
-      "company": "SURBANA JURONG SERVICES PTE. LTD.",
-      "salary": "S$4,500 – S$6,500",
-      "type": "Full Time",
-      "skills": [
-        "Document Management",
-        "Ai",
-        "Retrieval-Augmented Generation (RAG)"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/60c458db722754b2e59d53033595c66b",
-      "posted": "2026-12-14T07:10:24.000Z"
-    },
-    {
-      "title": "AI Engineer/Scientist (Financial Services) Senior Associate, Technology Consulting",
-      "company": "ERNST & YOUNG ADVISORY PTE. LTD.",
-      "salary": "S$5,500 – S$9,100",
-      "type": "Permanent",
-      "skills": [
-        "TensorFlow",
-        "Code Quality",
-        "Data Modelling"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/cc73bacb8c6f1354724b253e5d971b48",
-      "posted": "2026-12-14T06:35:39.000Z"
-    },
-    {
-      "title": "Operations Support Engineer (Applied AI & Data Analytics)",
-      "company": "ALPHAEUS PTE. LTD.",
-      "salary": "S$4,800 – S$6,200",
-      "type": "Contract",
-      "skills": [
-        "AI Content Generation for Visual Art Images",
-        "Exploratory Data Analysis",
-        "Generative AI Application Development and Deployment"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/29f40d61b9e56557a211593f4be1c504",
-      "posted": "2026-12-14T06:32:46.000Z"
-    },
-    {
-      "title": "Full Stack Developer (AI-Assisted Engineering & GenAI Integration)",
-      "company": "ALPHAEUS PTE. LTD.",
-      "salary": "S$4,500 – S$5,000",
-      "type": "Contract",
-      "skills": [
-        "Vector Search",
-        "Generative AI Application Development and Deployment",
-        "CSS3"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/0455e933c66379b703c76ab02985ed63",
-      "posted": "2026-12-14T06:27:17.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/efabf1c135af6e5cf9edca96b063cbd4",
+      "posted": "2026-12-15T05:57:32.000Z"
     }
   ]
 }
