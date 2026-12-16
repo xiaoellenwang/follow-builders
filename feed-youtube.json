@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:22:20.504Z",
+  "generatedAt": "2026-12-16T11:39:21.214Z",
   "videos": [
     {
       "channel": "Lenny's Podcast",
@@ -28,13 +28,6 @@
       "url": "https://www.youtube.com/watch?v=wlxIqjlcIBo",
       "published": "2026-12-09T17:00:10.000Z",
       "description": "The hardest part about forward-deployed engineering doesn't have anything to do with engineering | Jack Gaul (Founding Deployed Engineer at Serval)"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "Why Is Everyone Hiring An FDE?",
-      "url": "https://www.youtube.com/watch?v=9RrGhiJ6XQc",
-      "published": "2026-12-09T01:00:05.000Z",
-      "description": "The two reasons why forward deployed engineering is the fastest-growing role in tech | Jack Gaul (Founding Deployed Engineer at Serval)"
     }
   ]
 }

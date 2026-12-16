@@ -1,26 +1,54 @@
 {
-  "generatedAt": "2026-12-15T19:22:20.504Z",
+  "generatedAt": "2026-12-16T11:39:21.214Z",
   "articles": [
     {
-      "source": "The Next Platform",
-      "title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
-      "url": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
-      "description": "",
-      "published": "2026-12-15T18:48:03.000Z"
+      "source": "Data Center Dynamics",
+      "title": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+      "url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+      "description": "Agreement signed with Singapore Economic Development Board",
+      "published": "2026-12-16T10:58:21.000Z"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn loan",
-      "url": "https://www.datacenterdynamics.com/en/news/brightspeed-files-for-chapter-11-bankruptcy-secures-25bn-loan/",
-      "description": "The company says the funding will enable it to continue operating and fulfill fiber network builds",
-      "published": "2026-12-15T18:38:05.000Z"
+      "title": "UpCloud pledges €45m investment in Swedish cloud capacity",
+      "url": "https://www.datacenterdynamics.com/en/news/upcloud-pledges-45m-investment-in-swedish-cloud-capacity/",
+      "description": "Company has launched a location in Piteå",
+      "published": "2026-12-16T10:56:15.000Z"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Automotive tech company Rivian unveils inference card powered by its custom RAP1 chip",
-      "url": "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/",
-      "description": "STAR inference card will serve as interface between vehicles and the company’s in-house simulation infrastructure",
-      "published": "2026-12-15T17:00:48.000Z"
+      "title": "Nvidia's Jensen Huang had more affairs with foreign nationals",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidias-jensen-huang-had-more-affairs-with-foreign-nationals/",
+      "description": "He had previously claimed otherwise, at least since 2023",
+      "published": "2026-12-16T10:44:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "description": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is ha",
+      "published": "2026-12-16T10:00:00.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Europe’s Six-Year Grid Wait Pushes Data Centers Toward On-Site Power",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/europe-s-six-year-grid-wait-pushes-data-centers-toward-on-site-power",
+      "description": "Six-year grid connection waits are pushing European data center developers toward on-site power and phased construction, creating new infrastructure and operational challenges.",
+      "published": "2026-12-16T10:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus",
+      "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/",
+      "description": "The AI firm will backstop interest on the loan at over 8.6 percent",
+      "published": "2026-12-16T09:49:32.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sponsored: The next phase is two-phase",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/the-next-phase-is-two-phase/",
+      "description": "Data centers are feeling the heat. Experts from Legrand and Accelsius explore the cooling technology that could be central to managing the next generation of high-density facilities",
+      "published": "2026-12-16T08:00:00.000Z"
     },
     {
       "source": "Data Center Knowledge",
@@ -28,27 +56,6 @@
       "url": "https://www.datacenterknowledge.com/colocation/the-one-system-your-data-center-didn-t-make-redundant",
       "description": "Data centers plan for redundant power and cooling but often overlook in-building wireless, creating avoidable operational and leasing risks.",
       "published": "2026-12-15T17:00:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "AWS Chile cloud region now generally available",
-      "url": "https://www.datacenterdynamics.com/en/news/aws-chile-cloud-region-now-generally-available/",
-      "description": "One month after it was available to select customers",
-      "published": "2026-12-15T16:50:38.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Visa to establish data center in France",
-      "url": "https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france/",
-      "description": "Will be home to the payment card services' European data center",
-      "published": "2026-12-15T16:42:39.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Korea's KT looks to convert 3,500 telephone exchanges into AI Edge sites",
-      "url": "https://www.datacenterdynamics.com/en/news/koreas-kt-looks-to-convert-3500-telephone-exchanges-into-ai-edge-sites/",
-      "description": "Company latest telco to repurpose legacy copper sites",
-      "published": "2026-12-15T16:35:39.000Z"
     },
     {
       "source": "Data Center Knowledge",
@@ -86,13 +93,6 @@
       "published": "2026-12-15T08:24:23.000Z"
     },
     {
-      "source": "The Next Platform",
-      "title": "To Infinity And Beyond With AI Server Spending!",
-      "url": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
-      "description": "",
-      "published": "2026-12-15T01:46:27.000Z"
-    },
-    {
       "source": "Ars Technica Tech",
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
@@ -112,20 +112,6 @@
       "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
       "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. ",
       "published": "2026-12-14T13:10:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "description": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
-      "published": "2026-12-14T10:00:00.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Why 2026 Became a Turning Point for Data Center Public Opinion",
-      "url": "https://www.datacenterknowledge.com/data-center-construction/why-2026-became-a-turning-point-for-data-center-public-opinion",
-      "description": "In 2026, public sentiment on data centers turned sharply negative as AI anxiety, energy-cost fears, and politics fueled growing local backlash.",
-      "published": "2026-12-14T10:00:00.000Z"
     },
     {
       "source": "DataEngineeringWeekly",
