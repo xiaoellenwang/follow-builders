@@ -1,9 +1,16 @@
 {
-  "generatedAt": "2026-12-16T11:39:21.214Z",
+  "generatedAt": "2026-12-17T05:36:13.991Z",
   "videos": [
     {
       "channel": "Lenny's Podcast",
-      "title": "How on earth does Google keep taking the AI lead?",
+      "title": "PMs Should Be Like Doctors Not Waiters",
+      "url": "https://www.youtube.com/watch?v=2rtLhXSkILo",
+      "published": "2026-12-16T17:00:02.000Z",
+      "description": "Jeff Patton (Author of User Story Mapping) explains why the best PMs act like doctors, not waiters."
+    },
+    {
+      "channel": "Lenny's Podcast",
+      "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
       "url": "https://www.youtube.com/watch?v=fWtz2rP38vs",
       "published": "2026-12-15T13:30:30.000Z",
       "description": "Just months ago, much of tech had written Google off in the AI race. Today, Gemini’s Neon is one of the most beloved frontier models on the market—many builders are calling it the model of the year. Melvin Johnson oversees post-training for Gemini at Google DeepMind and has been on the team since Ge"
@@ -21,13 +28,6 @@
       "url": "https://www.youtube.com/watch?v=ZiRbNb7coWA",
       "published": "2026-12-12T00:00:27.000Z",
       "description": "A forward deployed engineer's favorite word is \"No\" | Jack Gaul (Founding Deployed Engineer at Serval)"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "The Hardest FDE Skill Is Product Sense",
-      "url": "https://www.youtube.com/watch?v=wlxIqjlcIBo",
-      "published": "2026-12-09T17:00:10.000Z",
-      "description": "The hardest part about forward-deployed engineering doesn't have anything to do with engineering | Jack Gaul (Founding Deployed Engineer at Serval)"
     }
   ]
 }

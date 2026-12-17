@@ -1,26 +1,68 @@
 {
-  "generatedAt": "2026-12-16T11:39:21.214Z",
+  "generatedAt": "2026-12-17T05:36:13.991Z",
   "articles": [
     {
       "source": "Data Center Dynamics",
-      "title": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
-      "url": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
-      "description": "Agreement signed with Singapore Economic Development Board",
-      "published": "2026-12-16T10:58:21.000Z"
+      "title": "Edge AI provider Perimeter Compute raises $41m in initial seed funding",
+      "url": "https://www.datacenterdynamics.com/en/news/edge-ai-provider-perimeter-compute-raises-41m-in-initial-seed-funding/",
+      "description": "Round led by Prelude Ventures will fund deployment of capacity",
+      "published": "2026-12-16T17:40:26.000Z"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "UpCloud pledges €45m investment in Swedish cloud capacity",
-      "url": "https://www.datacenterdynamics.com/en/news/upcloud-pledges-45m-investment-in-swedish-cloud-capacity/",
-      "description": "Company has launched a location in Piteå",
-      "published": "2026-12-16T10:56:15.000Z"
+      "title": "Anthropic signs 15-year lease for Macaquire data center in Sydney, Australia",
+      "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-15-year-lease-for-macaquire-data-center-in-sydney-australia/",
+      "description": "Will be the sole tenant of IC3 SuperWest",
+      "published": "2026-12-16T17:20:40.000Z"
     },
     {
       "source": "Data Center Dynamics",
-      "title": "Nvidia's Jensen Huang had more affairs with foreign nationals",
-      "url": "https://www.datacenterdynamics.com/en/news/nvidias-jensen-huang-had-more-affairs-with-foreign-nationals/",
-      "description": "He had previously claimed otherwise, at least since 2023",
-      "published": "2026-12-16T10:44:00.000Z"
+      "title": "Renesas signs $525m agreement to acquire Japanese chip fab from Sharp",
+      "url": "https://www.datacenterdynamics.com/en/news/renesas-signs-525m-agreement-to-acquire-japanese-chip-fab-from-sharp/",
+      "description": "Renesas will take over the site in early April 2027",
+      "published": "2026-12-16T17:00:43.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Inwit's top shareholders launch $1.8bn buyout of Italian towerco",
+      "url": "https://www.datacenterdynamics.com/en/news/inwits-top-shareholders-launch-18bn-buyout-of-italian-towerco/",
+      "description": "As main shareholders look to take Italy's largest tower company private",
+      "published": "2026-12-16T16:51:31.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Azure Boost hardware now available on every new Microsoft VM series",
+      "url": "https://www.datacenterdynamics.com/en/news/azure-boost-hardware-now-available-on-every-new-microsoft-vm-series/",
+      "description": "Delivers up to 400 Gbps of networking on generally available VMs",
+      "published": "2026-12-16T16:48:13.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out th",
+      "published": "2026-12-16T14:10:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "description": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
+      "published": "2026-12-16T14:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+      "published": "2026-12-16T13:30:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
+      "published": "2026-12-16T13:00:00.000Z"
     },
     {
       "source": "MIT Technology Review",
@@ -37,18 +79,11 @@
       "published": "2026-12-16T10:00:00.000Z"
     },
     {
-      "source": "Data Center Dynamics",
-      "title": "Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus",
-      "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-subsidize-interest-on-525bn-terawulf-loan-for-kentucky-ai-campus/",
-      "description": "The AI firm will backstop interest on the loan at over 8.6 percent",
-      "published": "2026-12-16T09:49:32.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Sponsored: The next phase is two-phase",
-      "url": "https://www.datacenterdynamics.com/en/marketwatch/the-next-phase-is-two-phase/",
-      "description": "Data centers are feeling the heat. Experts from Legrand and Accelsius explore the cooling technology that could be central to managing the next generation of high-density facilities",
-      "published": "2026-12-16T08:00:00.000Z"
+      "source": "The Next Platform",
+      "title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
+      "url": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+      "description": "",
+      "published": "2026-12-15T18:48:03.000Z"
     },
     {
       "source": "Data Center Knowledge",
@@ -72,13 +107,6 @@
       "published": "2026-12-15T14:00:00.000Z"
     },
     {
-      "source": "MIT Technology Review",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Roboti",
-      "published": "2026-12-15T13:10:00.000Z"
-    },
-    {
       "source": "Data Center Knowledge",
       "title": "Texas Firms Eye Data Center Upside Amid Cost Pressures",
       "url": "https://www.datacenterknowledge.com/data-center-construction/texas-firms-eye-data-center-upside-amid-cost-pressures",
@@ -86,11 +114,11 @@
       "published": "2026-12-15T10:00:00.000Z"
     },
     {
-      "source": "MIT Technology Review",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "description": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
-      "published": "2026-12-15T08:24:23.000Z"
+      "source": "The Next Platform",
+      "title": "To Infinity And Beyond With AI Server Spending!",
+      "url": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+      "description": "",
+      "published": "2026-12-15T01:46:27.000Z"
     },
     {
       "source": "Ars Technica Tech",
@@ -98,20 +126,6 @@
       "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
       "description": "\n                        The NemesIIS fallout is still very much in play.\n                    ",
       "published": "2026-12-14T21:38:06.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "We might be easier to clone than we think",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
-      "published": "2026-12-14T18:07:49.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. ",
-      "published": "2026-12-14T13:10:00.000Z"
     },
     {
       "source": "DataEngineeringWeekly",
