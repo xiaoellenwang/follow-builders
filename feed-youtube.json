@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-17T05:36:13.991Z",
+  "generatedAt": "2026-12-18T04:59:22.501Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "What's A Third-World Product Culture?",
+      "url": "https://www.youtube.com/watch?v=zVh1oO0nC2M",
+      "published": "2026-12-17T16:00:10.000Z",
+      "description": "Most PM career advice solves \"first-world\" product problems. Jeff Patton (Author of User Story Mapping) explains what most product managers are actually up against."
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "PMs Should Be Like Doctors Not Waiters",
@@ -17,7 +24,7 @@
     },
     {
       "channel": "Lenny's Podcast",
-      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "title": "88 minutes on the basics of building anything | A necessary reminder with Jeff Patton",
       "url": "https://www.youtube.com/watch?v=asPA1ke_c8c",
       "published": "2026-12-13T13:30:32.000Z",
       "description": "Jeff Patton is the author of User Story Mapping, one of the most influential books in product management. Jeff has been coaching product teams for over 20 years, from the earliest days of Agile, and, unlike most guests, has worked with teams across industries, from insurance companies to SMB softwar"

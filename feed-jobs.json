@@ -1,4 +1,200 @@
 {
-  "generatedAt": "2026-12-17T05:36:13.991Z",
-  "jobs": []
+  "generatedAt": "2026-12-18T04:59:22.501Z",
+  "jobs": [
+    {
+      "title": "Data Engineer",
+      "company": "TALENT FIRST PTE. LTD.",
+      "salary": "S$6,000 – S$8,000",
+      "type": "Permanent",
+      "skills": [
+        "API Development",
+        "TensorFlow",
+        "Cloud Technologies"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/a5b256c81aef49080c68a323ae9ec18d",
+      "posted": "2026-12-18T04:36:15.000Z"
+    },
+    {
+      "title": "AI Support Engineer",
+      "company": "OAI SINGAPORE PTE. LTD.",
+      "salary": "S$14,000 – S$21,000",
+      "type": "Full Time",
+      "skills": [
+        "Developed growth strategies",
+        "Business Support",
+        "Technical Customer Support"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/176cfbb78f7dba24d2024e456f28e0eb",
+      "posted": "2026-12-18T03:00:57.000Z"
+    },
+    {
+      "title": "AI Support Engineer (Korea Market)",
+      "company": "OAI SINGAPORE PTE. LTD.",
+      "salary": "S$14,000 – S$21,000",
+      "type": "Full Time",
+      "skills": [
+        "Developed growth strategies",
+        "Business Support",
+        "Technical Customer Support"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/eeb5b3ad4dafca02c91deec018176a59",
+      "posted": "2026-12-18T02:58:25.000Z"
+    },
+    {
+      "title": "AI Support Engineer (Weekend Shift)",
+      "company": "OAI SINGAPORE PTE. LTD.",
+      "salary": "S$14,000 – S$21,000",
+      "type": "Full Time",
+      "skills": [
+        "Developed growth strategies",
+        "Business Support",
+        "Technical Customer Support"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/6fbff026029645a934e5621dcaa8ec1a",
+      "posted": "2026-12-18T02:52:30.000Z"
+    },
+    {
+      "title": "AI Specialist",
+      "company": "INFINITY FINANCIAL ADVISORY PTE. LTD.",
+      "salary": "S$5,000 – S$8,000",
+      "type": "Full Time",
+      "skills": [
+        "Workflow Automation",
+        "Design",
+        "Product Innovation"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/5fd8b04f925539a7a582c54af39162b3",
+      "posted": "2026-12-18T02:02:39.000Z"
+    },
+    {
+      "title": "Senior Backend Engineer | AI Inference Platform & Distributed Systems",
+      "company": "RANDSTAD PTE. LIMITED",
+      "salary": "S$8,000 – S$15,000",
+      "type": "Permanent",
+      "skills": [
+        "Ai",
+        "Kubernetes",
+        "Automated Software Testing"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/dfdeccfa0d97e8de3f8f1c9d6b88e850",
+      "posted": "2026-12-18T01:51:12.000Z"
+    },
+    {
+      "title": "Principal Enterprise AI Architect | Gen AI | Cloud",
+      "company": "RANDSTAD PTE. LIMITED",
+      "salary": "S$9,000 – S$13,000",
+      "type": "Permanent",
+      "skills": [
+        "Influencing Key Stakeholders",
+        "Azure AI",
+        "Team Mentoring"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/fe9cfc9448832b1db771ae3daf3f8711",
+      "posted": "2026-12-18T01:50:21.000Z"
+    },
+    {
+      "title": "Forward Deployed AI Engineer | Generative AI & Enterprise Systems Integration",
+      "company": "RANDSTAD PTE. LIMITED",
+      "salary": "S$7,000 – S$12,000",
+      "type": "Permanent",
+      "skills": [
+        "API Development",
+        "Information Technology and Services",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/7e05b92d6cff21a9ae9491e1e49b473c",
+      "posted": "2026-12-18T01:49:19.000Z"
+    },
+    {
+      "title": "Research Assistant (AI for Computational Electrocatalysis)",
+      "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+      "salary": "S$4,000 – S$7,000",
+      "type": "Contract",
+      "skills": [
+        "Machine Learning",
+        "Materials Science",
+        "Computing"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/597431a7fce454868dc971c715afd07e",
+      "posted": "2026-12-18T01:34:35.000Z"
+    },
+    {
+      "title": "Staff Data Scientist, Enterprise Master Data Governance (Technical Data & AI)",
+      "company": "SEAGATE SINGAPORE INTERNATIONAL HEADQUARTERS PTE. LTD.",
+      "salary": "S$7,000 – S$14,000",
+      "type": "Full Time",
+      "skills": [
+        "API Development",
+        "Business Understanding",
+        "large datasets"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/2705d409732feb349d02973d90d816fe",
+      "posted": "2026-12-18T00:46:39.000Z"
+    },
+    {
+      "title": "AI Enablement & IT Support Engineer",
+      "company": "SEARCH AVENUE PRIVATE LIMITED",
+      "salary": "S$4,000 – S$5,000",
+      "type": "Permanent",
+      "skills": [
+        "Azure AI",
+        "Information Technology and Services",
+        "Windows Network Administration"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/5587c08fb6a6163ba3769baefd6bf65d",
+      "posted": "2026-12-17T14:19:59.000Z"
+    },
+    {
+      "title": "Senior Consultant, Data Scientist (AI & Advanced Analytics), Japanese Speaking",
+      "company": "ABEAM CONSULTING (SINGAPORE) PTE. LTD.",
+      "salary": "S$8,000 – S$10,000",
+      "type": "Contract",
+      "skills": [
+        "validation strategies",
+        "Technical Solution",
+        "Causal Inference"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/02604b47fdc45d37473d14be3ceab87d",
+      "posted": "2026-12-17T09:36:53.000Z"
+    },
+    {
+      "title": "Senior Software Engineer, Agentic AI",
+      "company": "STANDARD CHARTERED BANK",
+      "salary": "S$8,500 – S$17,000",
+      "type": "Permanent",
+      "skills": [
+        "Ai",
+        "AI Agents",
+        "Interpersonal Skills"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/613efc3499d8257c2ec4e5962f5f3ae9",
+      "posted": "2026-12-17T09:16:42.000Z"
+    },
+    {
+      "title": "Principal Engineer, Agentic AI",
+      "company": "STANDARD CHARTERED BANK",
+      "salary": "S$12,600 – S$25,200",
+      "type": "Permanent",
+      "skills": [
+        "API Development",
+        "Visual Identity",
+        "API Management"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/da8b5ffaf005eae4769b04689ee629f9",
+      "posted": "2026-12-17T07:36:50.000Z"
+    },
+    {
+      "title": "Principal Engineer, Agentic AI",
+      "company": "STANDARD CHARTERED BANK",
+      "salary": "S$12,600 – S$25,200",
+      "type": "Permanent",
+      "skills": [
+        "Mentoring",
+        "Architecture",
+        "Kubernetes"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/5d1b28987372b12db14d5d8fcba108a2",
+      "posted": "2026-12-17T07:16:51.000Z"
+    }
+  ]
 }
