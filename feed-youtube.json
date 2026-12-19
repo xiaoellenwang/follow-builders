@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-18T04:59:22.501Z",
+  "generatedAt": "2026-12-19T04:53:21.333Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "The Best User Feedback Is On X",
+      "url": "https://www.youtube.com/watch?v=EjmTeMiDHXQ",
+      "published": "2026-12-18T16:00:24.000Z",
+      "description": "Why the Google team actively listens to harsh feedback on X | Melvin Johnson (Gemini Post-training lead)"
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "What's A Third-World Product Culture?",
@@ -28,13 +35,6 @@
       "url": "https://www.youtube.com/watch?v=asPA1ke_c8c",
       "published": "2026-12-13T13:30:32.000Z",
       "description": "Jeff Patton is the author of User Story Mapping, one of the most influential books in product management. Jeff has been coaching product teams for over 20 years, from the earliest days of Agile, and, unlike most guests, has worked with teams across industries, from insurance companies to SMB softwar"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "How FDEs Avoid Feature Bloat",
-      "url": "https://www.youtube.com/watch?v=ZiRbNb7coWA",
-      "published": "2026-12-12T00:00:27.000Z",
-      "description": "A forward deployed engineer's favorite word is \"No\" | Jack Gaul (Founding Deployed Engineer at Serval)"
     }
   ]
 }

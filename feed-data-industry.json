@@ -1,6 +1,90 @@
 {
-  "generatedAt": "2026-12-18T04:59:22.501Z",
+  "generatedAt": "2026-12-19T04:53:21.333Z",
   "articles": [
+    {
+      "source": "Ars Technica Tech",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "description": "\n                        Nine PBS couldn't access the data after its cloud service provider ghosted it. \n                    ",
+      "published": "2026-12-18T22:55:08.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Four Nokia execs to depart amid disagreements with CEO - report",
+      "url": "https://www.datacenterdynamics.com/en/news/four-nokia-execs-to-depart-amid-disagreements-with-ceo-report/",
+      "description": "Employees have been informed of the departures",
+      "published": "2026-12-18T18:00:46.000Z"
+    },
+    {
+      "source": "Ars Technica Tech",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "description": "\n                        A raft of reports document that more than 100 sites have been infected in recent weeks.\n                    ",
+      "published": "2026-12-18T17:23:52.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "GPUs in Greenhouses",
+      "url": "https://www.datacenterdynamics.com/en/analysis/gpus-in-greenhouses/",
+      "description": "The Netherlands has found a new home for compute",
+      "published": "2026-12-18T17:00:53.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Indonesia's MettaDC partners with local real estate firm for two data center projects",
+      "url": "https://www.datacenterdynamics.com/en/news/indonesias-mettadc-partners-with-local-real-estate-firm-for-two-data-center-projects/",
+      "description": "Operates partners with Trinland for projects in Karawang and Tangerang",
+      "published": "2026-12-18T16:29:24.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Gov't data centers launch in India and South Korea",
+      "url": "https://www.datacenterdynamics.com/en/news/govt-data-centers-launch-in-india-and-south-korea/",
+      "description": "Haryana and Jeju get government-owned facilities",
+      "published": "2026-12-18T16:27:36.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Digital boiler startup Superheat launches GPU-powered water heating system",
+      "url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
+      "description": "Follows from Bitcoin mining heater announced last year",
+      "published": "2026-12-18T16:24:50.000Z"
+    },
+    {
+      "source": "The Next Platform",
+      "title": "NetApp Builds Out Lustre Storage As AI, HPC Workload Demands Grow",
+      "url": "https://www.nextplatform.com/store/2026/12/18/netapp-builds-out-lustre-storage-as-ai-hpc-workload-demands-grow/5317752",
+      "description": "",
+      "published": "2026-12-18T15:10:52.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substan",
+      "published": "2026-12-18T13:10:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Why people aren’t always on board with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "description": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’l",
+      "published": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "description": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google,",
+      "published": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Data Center Power Planning: 5 Trends for 2027",
+      "url": "https://www.datacenterknowledge.com/energy-power-supply/data-center-power-planning-5-trends-for-2027",
+      "description": "Power constraints, AI growth, and utility delays are pushing data centers toward phased energization, on-site generation, and tighter utility coordination.",
+      "published": "2026-12-18T10:00:00.000Z"
+    },
     {
       "source": "DataEngineeringWeekly",
       "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
@@ -23,53 +107,11 @@
       "published": "2026-12-17T18:30:17.000Z"
     },
     {
-      "source": "Data Center Dynamics",
-      "title": "US Pentagon seeks $50bn additional budget for compute - report",
-      "url": "https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report/",
-      "description": "Will go towards deploying and utilizing AI",
-      "published": "2026-12-17T17:40:30.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Mistral AI secures €229m in state-backed debt funding",
-      "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
-      "description": "Will be used to expand AI compute capacity",
-      "published": "2026-12-17T17:20:39.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
-      "url": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
-      "description": "The CEO said the report was “not true”",
-      "published": "2026-12-17T17:00:38.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Boldyn Networks to build shared 5G mobile network across London Heathrow Airport",
-      "url": "https://www.datacenterdynamics.com/en/news/boldyn-networks-to-build-shared-5g-mobile-network-across-london-heathrow-airport/",
-      "description": "This will see Boldyn build and operate a new shared 5G mobile network across Terminals 2, 3, 4 and 5 and the Heathrow Express",
-      "published": "2026-12-17T16:40:36.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Eaton launches NeoCore medium-voltage solid state transformer system",
-      "url": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
-      "description": "Tailored for use in AI data centers",
-      "published": "2026-12-17T16:20:29.000Z"
-    },
-    {
       "source": "MIT Technology Review",
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
       "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the ",
       "published": "2026-12-17T13:10:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "description": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you ",
-      "published": "2026-12-17T11:00:00.000Z"
     },
     {
       "source": "Data Center Knowledge",
@@ -79,53 +121,11 @@
       "published": "2026-12-17T10:00:00.000Z"
     },
     {
-      "source": "MIT Technology Review",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "description": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies",
-      "published": "2026-12-17T09:40:09.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out th",
-      "published": "2026-12-16T14:10:00.000Z"
-    },
-    {
       "source": "Data Center Knowledge",
       "title": "Europe’s Six-Year Grid Wait Pushes Data Centers Toward On-Site Power",
       "url": "https://www.datacenterknowledge.com/energy-power-supply/europe-s-six-year-grid-wait-pushes-data-centers-toward-on-site-power",
       "description": "Six-year grid connection waits are pushing European data center developers toward on-site power and phased construction, creating new infrastructure and operational challenges.",
       "published": "2026-12-16T10:00:00.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
-      "url": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
-      "description": "",
-      "published": "2026-12-15T18:48:03.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "The One System Your Data Center Didn’t Make Redundant",
-      "url": "https://www.datacenterknowledge.com/colocation/the-one-system-your-data-center-didn-t-make-redundant",
-      "description": "Data centers plan for redundant power and cooling but often overlook in-building wireless, creating avoidable operational and leasing risks.",
-      "published": "2026-12-15T17:00:00.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Data Center NDAs Lose Ground as Cities Push Back",
-      "url": "https://www.datacenterknowledge.com/regulations/data-center-ndas-lose-ground-as-cities-push-back",
-      "description": "Cities are demanding more transparency from data center developers as public pushback grows over water, power, noise, and secretive dealmaking.",
-      "published": "2026-12-15T14:30:00.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "The Infrastructure That Got You Here May Be Costing You Too Much",
-      "url": "https://www.datacenterknowledge.com/cloud/the-infrastructure-that-got-you-here-may-be-costing-you-too-much",
-      "description": "As workloads mature, companies should reassess whether cloud-first infrastructure still delivers the best mix of performance, flexibility and cost.",
-      "published": "2026-12-15T14:00:00.000Z"
     }
   ]
 }
