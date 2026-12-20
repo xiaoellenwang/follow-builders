@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-19T04:53:21.333Z",
+  "generatedAt": "2026-12-20T04:42:34.221Z",
   "articles": [
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sponsored: Rethinking the inner workings of the data center",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
+      "description": "Mission-critical piping systems are necessary for data centers to evolve to support AI, HPC, and liquid cooling demands",
+      "published": "2026-12-19T09:00:00.000Z"
+    },
     {
       "source": "Ars Technica Tech",
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -42,13 +49,6 @@
       "url": "https://www.datacenterdynamics.com/en/news/govt-data-centers-launch-in-india-and-south-korea/",
       "description": "Haryana and Jeju get government-owned facilities",
       "published": "2026-12-18T16:27:36.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Digital boiler startup Superheat launches GPU-powered water heating system",
-      "url": "https://www.datacenterdynamics.com/en/news/digital-boiler-startup-superheat-launches-gpu-powered-water-heating-system/",
-      "description": "Follows from Bitcoin mining heater announced last year",
-      "published": "2026-12-18T16:24:50.000Z"
     },
     {
       "source": "The Next Platform",
@@ -119,13 +119,6 @@
       "url": "https://www.datacenterknowledge.com/sustainability/planned-eu-data-centers-could-add-belgium-sized-emissions",
       "description": "A cross-border investigation says Europe’s planned data centers could add 116 million metric tons of annual greenhouse gas emissions, sharpening debates over grid constraints, gas reliance, and renewable-energy claims.",
       "published": "2026-12-17T10:00:00.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Europe’s Six-Year Grid Wait Pushes Data Centers Toward On-Site Power",
-      "url": "https://www.datacenterknowledge.com/energy-power-supply/europe-s-six-year-grid-wait-pushes-data-centers-toward-on-site-power",
-      "description": "Six-year grid connection waits are pushing European data center developers toward on-site power and phased construction, creating new infrastructure and operational challenges.",
-      "published": "2026-12-16T10:00:00.000Z"
     }
   ]
 }

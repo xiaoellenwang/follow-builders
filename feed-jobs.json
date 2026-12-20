@@ -1,6 +1,110 @@
 {
-  "generatedAt": "2026-12-19T04:53:21.333Z",
+  "generatedAt": "2026-12-20T04:42:34.221Z",
   "jobs": [
+    {
+      "title": "[SWDA]Senior ML / AI Engineer (DPA)",
+      "company": "KOPI RECRUIT PTE. LTD.",
+      "salary": "S$7,000 – S$8,000",
+      "type": "Contract",
+      "skills": [
+        "PySpark",
+        "AWS",
+        "Model Deployment"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/5046c3d4efb588c6a633ca3c09acb4ab",
+      "posted": "2026-12-19T23:00:41.000Z"
+    },
+    {
+      "title": "[SWDA]Senior Data Engineer -z",
+      "company": "KOPI RECRUIT PTE. LTD.",
+      "salary": "S$7,000 – S$8,000",
+      "type": "Contract",
+      "skills": [
+        "Spark SQL",
+        "Code Review",
+        "Reconciliation Processes"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/7b7f48fc670dd05a069a903e8ceae3f0",
+      "posted": "2026-12-19T22:52:27.000Z"
+    },
+    {
+      "title": "[GovTech] Senior Data Engineer -z",
+      "company": "KOPI RECRUIT PTE. LTD.",
+      "salary": "S$7,000 – S$8,000",
+      "type": "Contract",
+      "skills": [
+        "Enterprise IT Infrastructure",
+        "ETL Tools",
+        "Pipeline Management"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/d56632964f58c04cf1812a9db612e9dd",
+      "posted": "2026-12-19T22:16:01.000Z"
+    },
+    {
+      "title": "[GovTech]Data Engineer -z",
+      "company": "KOPI RECRUIT PTE. LTD.",
+      "salary": "S$5,000 – S$6,700",
+      "type": "Contract",
+      "skills": [
+        "Common Data Environment Management",
+        "Airflow",
+        "ETL Tools"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/0f824171352c85d9dbb8b792936128c3",
+      "posted": "2026-12-19T22:03:03.000Z"
+    },
+    {
+      "title": "Data Engineer (Tableau & PySpark) | Contract",
+      "company": "NEXBRIDGE RECRUITMENT PTE. LTD.",
+      "salary": "S$5,500 – S$6,500",
+      "type": "Contract",
+      "skills": [
+        "Automation Management in Product Development",
+        "IT Service Operations",
+        "Python Scripting"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/dc2ae68cf62302a8e7a1073392b79c6e",
+      "posted": "2026-12-19T18:11:57.000Z"
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "company": "WINGFIN SINGAPORE PTE. LTD.",
+      "salary": "S$6,000 – S$8,000",
+      "type": "Full Time",
+      "skills": [
+        "Deep Learning",
+        "TensorFlow",
+        "Machine Learning"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/f4317c80d0d19941b7d9a58a97a8bc58",
+      "posted": "2026-12-19T10:14:21.000Z"
+    },
+    {
+      "title": "AI Security Sales Manager $6.5K - $7.5K, Benefits: OTE 80/20 + Variable Bonus + Mobile $120 + Mileage Claim (Bedok MRT)",
+      "company": "OAKTREE CONSULTING",
+      "salary": "S$6,500 – S$7,500",
+      "type": "Permanent",
+      "skills": [
+        "Information Security",
+        "Teamwork",
+        "Security Compliance"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/b113cb6210619df6083f0e7d3b537d83",
+      "posted": "2026-12-19T09:25:53.000Z"
+    },
+    {
+      "title": "AI / Data Scientist Project Manager",
+      "company": "ACHIEVE CAREER CONSULTANT PTE LTD",
+      "salary": "S$4,500 – S$6,500",
+      "type": "Contract",
+      "skills": [
+        "Ai",
+        "Microsoft Azure",
+        "Liaising with project stakeholders"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/769eb94582032bef3013103841bd9e64",
+      "posted": "2026-12-19T08:21:43.000Z"
+    },
     {
       "title": "AI Engineer (LLM/Multimodal) Graduate (TikTok Search) - 2027 Start (PhD)",
       "company": "TIKTOK PTE. LTD.",
@@ -26,19 +130,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/61a7a53d7fbb9027d56445f3d5cf7ae8",
       "posted": "2026-12-18T11:24:06.000Z"
-    },
-    {
-      "title": "Machine Learning Engineer Graduate (TikTok Search) - 2027 Start",
-      "company": "TIKTOK PTE. LTD.",
-      "salary": "S$7,500 – S$15,000",
-      "type": "Full Time",
-      "skills": [
-        "Complex Data Sources",
-        "Ai",
-        "Handling Queries"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/ccaf8fe25c4d251c051744e8e446e70b",
-      "posted": "2026-12-18T11:21:53.000Z"
     },
     {
       "title": "AI Engineer (LLM/Multimodal) Graduate (TikTok Search) - 2027 Start (PhD) (Singapore)",
@@ -104,97 +195,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/3f319bb915f65f28339fdbd95cebb2d4",
       "posted": "2026-12-18T09:14:51.000Z"
-    },
-    {
-      "title": "Cloud Data & AI Platform Engineer",
-      "company": "HOYA HOLDINGS ASIA PACIFIC PTE LTD",
-      "salary": "S$10,000 – S$12,000",
-      "type": "Contract",
-      "skills": [
-        "Azure AI",
-        "Cloud Governance",
-        "Azure DevOps"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/afcc988ead74703ae17b0b0e68e2c349",
-      "posted": "2026-12-18T08:52:00.000Z"
-    },
-    {
-      "title": "LLM/MLLM Algorithm Engineer - Global E-Commerce",
-      "company": "BYTEDANCE PTE. LTD.",
-      "salary": "S$11,250 – S$22,500",
-      "type": "Full Time",
-      "skills": [
-        "TensorFlow",
-        "Compression",
-        "E-commerce Optimization"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/7272166a38357a7c1457acd3b0d307e2",
-      "posted": "2026-12-18T08:23:13.000Z"
-    },
-    {
-      "title": "Algorithm Engineer - Global E-Commerce (Conversational AI)",
-      "company": "BYTEDANCE PTE. LTD.",
-      "salary": "S$11,250 – S$22,500",
-      "type": "Full Time",
-      "skills": [
-        "Expert Systems",
-        "training procedures",
-        "Computer Engineering"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/2d98a42005510004cab1167aa933a666",
-      "posted": "2026-12-18T08:21:18.000Z"
-    },
-    {
-      "title": "Research Scientist - Risk Control Vertical LLM Foundation and Agent - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
-      "company": "BYTEDANCE PTE. LTD.",
-      "salary": "S$11,250 – S$22,500",
-      "type": "Full Time",
-      "skills": [
-        "Onboarding",
-        "Risk Control Self Assessments",
-        "Idea Generation"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/275d766cb1149476c53cb047375a272b",
-      "posted": "2026-12-18T08:08:24.000Z"
-    },
-    {
-      "title": "AI & Robotics Systems Engineer",
-      "company": "DCONSTRUCT ROBOTICS PTE. LTD.",
-      "salary": "S$6,000 – S$10,000",
-      "type": "Permanent",
-      "skills": [
-        "Data Structures",
-        "Artificial Intelligence",
-        "gRPC"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/30a42df74737c283b2e20e7ebcfbb543",
-      "posted": "2026-12-18T07:25:15.000Z"
-    },
-    {
-      "title": "AI Developer (Java | Python | Nodes.Js | AI | LLM | SQL | 24 months contract | up to 8000)",
-      "company": "BGC GROUP PTE. LTD.",
-      "salary": "S$6,500 – S$8,000",
-      "type": "Contract",
-      "skills": [
-        "TensorFlow",
-        "Ai",
-        "Code Review"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/8c9479556251e854f977cb0bc27ab8d9",
-      "posted": "2026-12-18T07:23:01.000Z"
-    },
-    {
-      "title": "Lead Solution Architect - Data & AI",
-      "company": "NOVUS TECHNOLOGIES PTE. LTD.",
-      "salary": "S$10,000 – S$12,000",
-      "type": "Contract",
-      "skills": [
-        "Data Protection",
-        "Effort Estimation",
-        "Vector Search"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/153bb70b31c89e3f8fe18b879fb2f9c4",
-      "posted": "2026-12-18T05:46:26.000Z"
     }
   ]
 }

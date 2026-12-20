@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-19T04:53:21.333Z",
+  "generatedAt": "2026-12-20T04:42:34.221Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "Why You Can't Stop Shipping AI Slop",
+      "url": "https://www.youtube.com/watch?v=9eHF1QqbN1A",
+      "published": "2026-12-19T15:00:09.000Z",
+      "description": "What B.F. Skinner's famous pigeon experiment reveals about why people can't stop shipping AI slop | Jeff Patton (Author of User Story Mapping)"
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "The Best User Feedback Is On X",
