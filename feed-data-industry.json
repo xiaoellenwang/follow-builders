@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-20T04:42:34.221Z",
+  "generatedAt": "2026-12-21T05:13:07.909Z",
   "articles": [
+    {
+      "source": "DataEngineeringWeekly",
+      "title": "[From the Archives] Data Engineering After AI",
+      "url": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
+      "description": "Moving Data Was Never the Point. Meaning It Is.",
+      "published": "2026-12-21T03:11:15.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Back to the future: Are we designing data centers for tomorrow or yesterday?",
+      "url": "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/",
+      "description": "A constant surprise",
+      "published": "2026-12-20T12:00:49.000Z"
+    },
     {
       "source": "Data Center Dynamics",
       "title": "Sponsored: Rethinking the inner workings of the data center",
@@ -44,20 +58,6 @@
       "published": "2026-12-18T16:29:24.000Z"
     },
     {
-      "source": "Data Center Dynamics",
-      "title": "Gov't data centers launch in India and South Korea",
-      "url": "https://www.datacenterdynamics.com/en/news/govt-data-centers-launch-in-india-and-south-korea/",
-      "description": "Haryana and Jeju get government-owned facilities",
-      "published": "2026-12-18T16:27:36.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "NetApp Builds Out Lustre Storage As AI, HPC Workload Demands Grow",
-      "url": "https://www.nextplatform.com/store/2026/12/18/netapp-builds-out-lustre-storage-as-ai-hpc-workload-demands-grow/5317752",
-      "description": "",
-      "published": "2026-12-18T15:10:52.000Z"
-    },
-    {
       "source": "MIT Technology Review",
       "title": "The Download: Changing Hollywood’s longevity narrative",
       "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
@@ -84,41 +84,6 @@
       "url": "https://www.datacenterknowledge.com/energy-power-supply/data-center-power-planning-5-trends-for-2027",
       "description": "Power constraints, AI growth, and utility delays are pushing data centers toward phased energization, on-site generation, and tighter utility coordination.",
       "published": "2026-12-18T10:00:00.000Z"
-    },
-    {
-      "source": "DataEngineeringWeekly",
-      "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
-      "url": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
-      "description": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out",
-      "published": "2026-12-18T01:38:26.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "Oracle Cloud Revenues Finally On Track To Surpass Cloud Capex",
-      "url": "https://www.nextplatform.com/cloud/2026/12/17/oracle-cloud-revenues-finally-on-track-to-surpass-cloud-capex/5317465",
-      "description": "",
-      "published": "2026-12-17T19:29:45.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-      "description": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Vol",
-      "published": "2026-12-17T18:30:17.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the ",
-      "published": "2026-12-17T13:10:00.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Planned EU Data Centers Could Add Belgium-Sized Emissions",
-      "url": "https://www.datacenterknowledge.com/sustainability/planned-eu-data-centers-could-add-belgium-sized-emissions",
-      "description": "A cross-border investigation says Europe’s planned data centers could add 116 million metric tons of annual greenhouse gas emissions, sharpening debates over grid constraints, gas reliance, and renewable-energy claims.",
-      "published": "2026-12-17T10:00:00.000Z"
     }
   ]
 }

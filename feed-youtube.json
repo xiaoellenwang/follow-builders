@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-20T04:42:34.221Z",
+  "generatedAt": "2026-12-21T05:13:07.909Z",
   "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "How Google Trains Their Models On Design",
+      "url": "https://www.youtube.com/watch?v=x8KhPIN4RrA",
+      "published": "2026-12-20T16:00:09.000Z",
+      "description": "How Google teaches their models to have taste | Melvin Johnson (Gemini Post-Training Lead)"
+    },
     {
       "channel": "Lenny's Podcast",
       "title": "Why You Can't Stop Shipping AI Slop",
@@ -35,13 +42,6 @@
       "url": "https://www.youtube.com/watch?v=fWtz2rP38vs",
       "published": "2026-12-15T13:30:30.000Z",
       "description": "Just months ago, much of tech had written Google off in the AI race. Today, Gemini’s Neon is one of the most beloved frontier models on the market—many builders are calling it the model of the year. Melvin Johnson oversees post-training for Gemini at Google DeepMind and has been on the team since Ge"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "88 minutes on the basics of building anything | A necessary reminder with Jeff Patton",
-      "url": "https://www.youtube.com/watch?v=asPA1ke_c8c",
-      "published": "2026-12-13T13:30:32.000Z",
-      "description": "Jeff Patton is the author of User Story Mapping, one of the most influential books in product management. Jeff has been coaching product teams for over 20 years, from the earliest days of Agile, and, unlike most guests, has worked with teams across industries, from insurance companies to SMB softwar"
     }
   ]
 }
