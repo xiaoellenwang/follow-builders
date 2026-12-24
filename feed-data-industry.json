@@ -1,6 +1,83 @@
 {
-  "generatedAt": "2026-12-23T05:46:40.249Z",
+  "generatedAt": "2026-12-24T05:49:54.688Z",
   "articles": [
+    {
+      "source": "The Next Platform",
+      "title": "Lawrence Livermore Keeps Its Options Wide Open For “El Capitan” Successor",
+      "url": "https://www.nextplatform.com/hpc/2026/12/23/lawrence-livermore-keeps-its-options-wide-open-for-el-capitan-successor/5318348",
+      "description": "",
+      "published": "2026-12-23T22:37:06.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The problem with crop-based jet fuel",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "description": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec",
+      "published": "2026-12-23T17:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "description": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this informat",
+      "published": "2026-12-23T17:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "description": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol",
+      "published": "2026-12-23T17:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "The 100-hour threshold",
+      "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
+      "description": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
+      "published": "2026-12-23T16:42:25.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
+      "url": "https://www.datacenterdynamics.com/en/opinions/why-investors-are-rethinking-data-center-deals-and-what-they-want-to-see-in-2027/",
+      "description": "As we move into 2027, the industry needs to broaden its definition of what makes digital infrastructure a financeable asset",
+      "published": "2026-12-23T16:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Data center contractors aren’t short on work, they’re short on visibility",
+      "url": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/",
+      "description": "Remote sites, compressed schedules, and ever-larger prefab assemblies are testing how contractors plan, coordinate, and track the work",
+      "published": "2026-12-23T15:30:47.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "New sovereign cloud launched by Thales in Germany",
+      "url": "https://www.datacenterdynamics.com/en/news/new-sovereign-cloud-launched-by-thales-in-germany/",
+      "description": "Platform built using technology provided by Google Cloud",
+      "published": "2026-12-23T15:16:40.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Humain signs deals for AI data center power infrastructure",
+      "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+      "description": "CEO says AI complex as big as a third of Manhattan may open in Q1 2027",
+      "published": "2026-12-23T15:06:54.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its pr",
+      "published": "2026-12-23T13:10:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "This astrophysicist’s techniques could reveal the very first stars",
+      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+      "description": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”&#160; But it was here—as a po",
+      "published": "2026-12-23T10:00:00.000Z"
+    },
     {
       "source": "DataEngineeringWeekly",
       "title": "[From the Archives] Thinking Like a Data Engineer",
@@ -23,74 +100,11 @@
       "published": "2026-12-22T20:05:14.000Z"
     },
     {
-      "source": "Data Center Dynamics",
-      "title": "Nebius signs $778m GPU deal with State of Israel",
-      "url": "https://www.datacenterdynamics.com/en/news/nebius-signs-778m-gpu-deal-with-state-of-israel/",
-      "description": "Part of broader move to boost Israeli AI capabilities",
-      "published": "2026-12-22T17:38:45.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Macquarie to transfer control of Hull fiber company KCOM to lenders - report",
-      "url": "https://www.datacenterdynamics.com/en/news/macquarie-to-transfer-control-of-hull-fiber-company-kcom-to-lenders-report/",
-      "description": "Macquarie has seen its efforts to sell the company fall short",
-      "published": "2026-12-22T17:29:17.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has favored its Starlink service",
-      "url": "https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/",
-      "description": "The company has hit back at senator's claims that BEAD has favored SpaceX",
-      "published": "2026-12-22T17:28:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "XGS starts test drilling for Meta-linked enhanced geothermal project in New Mexico",
-      "url": "https://www.datacenterdynamics.com/en/news/xgs-starts-test-drilling-for-meta-linked-enhanced-geothermal-project-in-new-mexico/",
-      "description": "The power plant is expected to total 150MW at full capacity",
-      "published": "2026-12-22T17:13:58.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "UK government could pause post-2030 grid connection offers, threatening data center development - report",
-      "url": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/",
-      "description": "Could be announced as early as Thursday",
-      "published": "2026-12-22T17:10:32.000Z"
-    },
-    {
       "source": "The Next Platform",
       "title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
       "url": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
       "description": "PARTNER CONTENT: A new center of gravity",
       "published": "2026-12-22T16:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; ",
-      "published": "2026-12-22T13:10:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "description": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
-      "published": "2026-12-22T10:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "MIT Technology Review’s most popular stories of 2026",
-      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "description": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and h",
-      "published": "2026-12-22T10:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate",
-      "published": "2026-12-21T19:26:41.000Z"
     },
     {
       "source": "Data Center Knowledge",
@@ -126,20 +140,6 @@
       "url": "https://www.datacenterknowledge.com/edge-data-centers/orbital-ai-still-depends-on-earth-networks",
       "description": "Space-based computing may eventually support AI workloads in orbit, but its near-term value will depend on terrestrial networks needed to move data to space and return results to Earth.",
       "published": "2026-12-21T16:40:50.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type ",
-      "published": "2026-12-21T13:10:00.000Z"
-    },
-    {
-      "source": "DataEngineeringWeekly",
-      "title": "[From the Archives] Data Engineering After AI",
-      "url": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
-      "description": "Moving Data Was Never the Point. Meaning It Is.",
-      "published": "2026-12-21T03:11:15.000Z"
     }
   ]
 }
