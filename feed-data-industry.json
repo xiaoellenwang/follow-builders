@@ -1,6 +1,55 @@
 {
-  "generatedAt": "2026-12-24T05:49:54.688Z",
+  "generatedAt": "2026-12-25T05:40:25.114Z",
   "articles": [
+    {
+      "source": "Data Center Dynamics",
+      "title": "Maroc Telecom to merge Moov Africa and Celtiis in Benin",
+      "url": "https://www.datacenterdynamics.com/en/news/maroc-telecom-to-merge-moov-africa-and-celtiis-in-benin/",
+      "description": "As part of an agreement with Beninese government",
+      "published": "2026-12-24T15:17:12.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "PJM Auction Falls 16.3 GW Short of Needed Power as Data Center Demand Grows",
+      "url": "https://www.datacenterknowledge.com/ai-data-centers/pjm-auction-falls-16-3-gw-short-of-needed-power-as-data-center-demand-grows",
+      "description": "PJM’s latest capacity auction highlights the challenge data center developers face in securing electricity across the region, as demand grows faster than available generation and state leaders call for emergency action.",
+      "published": "2026-12-24T15:13:22.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+      "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
+      "description": "Company continues string of compute deals since Latitude acquisition",
+      "published": "2026-12-24T10:57:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Megaspeed to face criminal charges in Singapore - report",
+      "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
+      "description": "Firm has been linked to illegal supply of Nvidia GPUs to China",
+      "published": "2026-12-24T10:51:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+      "url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
+      "description": "Japanese memory chip firm sets out to protect satellites from irradiation, a barely-understood problem no one wants to talk about",
+      "published": "2026-12-24T10:47:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Out now: The End of Year Supplement 2026",
+      "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/",
+      "description": "Reflecting on a tumultuous 12 months for the data center sector",
+      "published": "2026-12-24T10:41:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "description": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
+      "published": "2026-12-24T10:00:00.000Z"
+    },
     {
       "source": "The Next Platform",
       "title": "Lawrence Livermore Keeps Its Options Wide Open For “El Capitan” Successor",
@@ -30,53 +79,11 @@
       "published": "2026-12-23T17:00:00.000Z"
     },
     {
-      "source": "Data Center Dynamics",
-      "title": "The 100-hour threshold",
-      "url": "https://www.datacenterdynamics.com/en/analysis/the-100-hour-threshold/",
-      "description": "With data centers pushing grids to their limits, a 100-hour battery could hold the solution",
-      "published": "2026-12-23T16:42:25.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Sponsored: Why investors are rethinking data center deals – and what they want to see in 2027",
-      "url": "https://www.datacenterdynamics.com/en/opinions/why-investors-are-rethinking-data-center-deals-and-what-they-want-to-see-in-2027/",
-      "description": "As we move into 2027, the industry needs to broaden its definition of what makes digital infrastructure a financeable asset",
-      "published": "2026-12-23T16:00:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Data center contractors aren’t short on work, they’re short on visibility",
-      "url": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/",
-      "description": "Remote sites, compressed schedules, and ever-larger prefab assemblies are testing how contractors plan, coordinate, and track the work",
-      "published": "2026-12-23T15:30:47.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "New sovereign cloud launched by Thales in Germany",
-      "url": "https://www.datacenterdynamics.com/en/news/new-sovereign-cloud-launched-by-thales-in-germany/",
-      "description": "Platform built using technology provided by Google Cloud",
-      "published": "2026-12-23T15:16:40.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Humain signs deals for AI data center power infrastructure",
-      "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
-      "description": "CEO says AI complex as big as a third of Manhattan may open in Q1 2027",
-      "published": "2026-12-23T15:06:54.000Z"
-    },
-    {
       "source": "MIT Technology Review",
       "title": "The Download: Science’s existential AI crisis and the right to know",
       "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
       "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its pr",
       "published": "2026-12-23T13:10:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "This astrophysicist’s techniques could reveal the very first stars",
-      "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
-      "description": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”&#160; But it was here—as a po",
-      "published": "2026-12-23T10:00:00.000Z"
     },
     {
       "source": "DataEngineeringWeekly",
@@ -105,41 +112,6 @@
       "url": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
       "description": "PARTNER CONTENT: A new center of gravity",
       "published": "2026-12-22T16:00:00.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "5 Data Center Networking Trends to Watch in 2027",
-      "url": "https://www.datacenterknowledge.com/networking/5-data-center-networking-trends-to-watch-in-2027",
-      "description": "AI is pushing data center networks to evolve fast, driving demand for SmartNICs, 1.6T Ethernet, greater efficiency, and tighter control.",
-      "published": "2026-12-21T18:53:30.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "As Goes The HBM Market, So Goes The AI Market",
-      "url": "https://www.nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
-      "description": "",
-      "published": "2026-12-21T18:09:06.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "US Chip Controls Reshape Southeast Asia’s Data Centers",
-      "url": "https://www.datacenterknowledge.com/data-center-site-selection/us-chip-controls-reshape-southeast-asia-s-data-centers",
-      "description": "Advanced chip access and exposure to US controls are increasingly determining which Southeast Asian data center projects get financed and built.",
-      "published": "2026-12-21T17:34:25.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "If the Government Orders an AI Stop, Who Executes It?",
-      "url": "https://www.datacenterknowledge.com/regulations/if-the-government-orders-an-ai-stop-who-executes-it-",
-      "description": "New state and federal AI shutdown proposals assume dangerous models can be stopped, but neither clearly says who at the data center must carry out the order.",
-      "published": "2026-12-21T16:58:00.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Orbital AI Still Depends on Earth Networks",
-      "url": "https://www.datacenterknowledge.com/edge-data-centers/orbital-ai-still-depends-on-earth-networks",
-      "description": "Space-based computing may eventually support AI workloads in orbit, but its near-term value will depend on terrestrial networks needed to move data to space and return results to Earth.",
-      "published": "2026-12-21T16:40:50.000Z"
     }
   ]
 }

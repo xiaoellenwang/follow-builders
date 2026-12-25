@@ -1,4 +1,40 @@
 {
-  "generatedAt": "2026-12-24T05:49:54.688Z",
-  "videos": []
+  "generatedAt": "2026-12-25T05:40:25.114Z",
+  "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "Why AI is silently making everyone a creator | Inside the next creator economy",
+      "url": "https://www.youtube.com/watch?v=jYb8SDka3aw",
+      "published": "2026-12-22T13:30:00.000Z",
+      "description": "Suno is one of the fastest-growing consumer businesses of all time and one of the most under-the-radar success stories in AI. Jack Brody is its chief product officer, leading product, design, growth, and data science. Before Suno, he spent a decade at Snap, starting as a product designer and going o"
+    },
+    {
+      "channel": "Lenny's Podcast",
+      "title": "How Post-Training Actually Works",
+      "url": "https://www.youtube.com/watch?v=VbF00nrg1s8",
+      "published": "2026-12-21T15:00:06.000Z",
+      "description": "An 80-second explanation of AI post-training | Melvin Johnson (Gemini Post-Training Lead"
+    },
+    {
+      "channel": "Lenny's Podcast",
+      "title": "How Google Trains Their Models On Design",
+      "url": "https://www.youtube.com/watch?v=x8KhPIN4RrA",
+      "published": "2026-12-20T16:00:09.000Z",
+      "description": "How Google teaches their models to have taste | Melvin Johnson (Gemini Post-Training Lead)"
+    },
+    {
+      "channel": "Lenny's Podcast",
+      "title": "Why You Can't Stop Shipping AI Slop",
+      "url": "https://www.youtube.com/watch?v=9eHF1QqbN1A",
+      "published": "2026-12-19T15:00:09.000Z",
+      "description": "What B.F. Skinner's famous pigeon experiment reveals about why people can't stop shipping AI slop | Jeff Patton (Author of User Story Mapping)"
+    },
+    {
+      "channel": "Lenny's Podcast",
+      "title": "The Best User Feedback Is On X",
+      "url": "https://www.youtube.com/watch?v=EjmTeMiDHXQ",
+      "published": "2026-12-18T16:00:24.000Z",
+      "description": "Why the Google team actively listens to harsh feedback on X | Melvin Johnson (Gemini Post-training lead)"
+    }
+  ]
 }
