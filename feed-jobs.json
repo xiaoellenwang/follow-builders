@@ -1,6 +1,45 @@
 {
-  "generatedAt": "2026-12-25T05:40:25.114Z",
+  "generatedAt": "2026-12-26T05:36:04.944Z",
   "jobs": [
+    {
+      "title": "AI / Data Scientist Project Manager",
+      "company": "ACHIEVE CAREER CONSULTANT PTE LTD",
+      "salary": "S$4,500 – S$6,500",
+      "type": "Contract",
+      "skills": [
+        "Ai",
+        "Microsoft Azure",
+        "Liaising with project stakeholders"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/493e68d5425254fd332bd93dbe9aea01",
+      "posted": "2026-12-26T05:24:09.000Z"
+    },
+    {
+      "title": "AI Cloud Platform Engineer | Kubernetes & ML Infrastructure",
+      "company": "RANDSTAD PTE. LIMITED",
+      "salary": "S$7,000 – S$12,000",
+      "type": "Part Time",
+      "skills": [
+        "release requirements",
+        "Fault Diagnosis",
+        "Engineering Product Design Facilitation"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/68586821bc9076a34bfe11717c3c9c77",
+      "posted": "2026-12-26T03:06:26.000Z"
+    },
+    {
+      "title": "Fullstack Engineer (AI Platform)",
+      "company": "PERSOL SINGAPORE PTE. LTD.",
+      "salary": "S$6,500 – S$7,500",
+      "type": "Full Time",
+      "skills": [
+        "Workflow Automation",
+        "Computer Engineering",
+        "AI Governance"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/612436bc2a730264ca93909f39d14abd",
+      "posted": "2026-12-25T15:37:35.000Z"
+    },
     {
       "title": "Machine Learning Research Engineer (Garena)",
       "company": "GARENA ONLINE PRIVATE LIMITED",
@@ -65,19 +104,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/980571e5c406967719d721ec8a7d1794",
       "posted": "2026-12-24T08:19:22.000Z"
-    },
-    {
-      "title": "Frontend Engineer (AI Cloud Platform)",
-      "company": "STARRY RECRUITMENT PTE. LTD.",
-      "salary": "S$8,000 – S$13,000",
-      "type": "Permanent",
-      "skills": [
-        "Dashboards",
-        "Design",
-        "Cloud Applications"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/ef4d62d67b2476476e1cd77ed6528864",
-      "posted": "2026-12-24T07:58:56.000Z"
     },
     {
       "title": "Senior AI Researcher (LLM Post-Training)",
@@ -169,32 +195,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/76d25bb62c7ef2aedc12cce81059ed50",
       "posted": "2026-12-24T05:37:24.000Z"
-    },
-    {
-      "title": "AI Specialist",
-      "company": "FLINTEX CONSULTING PTE. LTD.",
-      "salary": "S$6,000 – S$8,500",
-      "type": "Contract",
-      "skills": [
-        "Retrieval-Augmented Generation (RAG)",
-        "Design",
-        "Enterprise Integration Solution"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/5284b5bb01645ccf96fbf890279bafe0",
-      "posted": "2026-12-24T05:36:57.000Z"
-    },
-    {
-      "title": "Gen AI Engineers (RAG/LLM)",
-      "company": "ES RECRUITMENT PTE. LTD.",
-      "salary": "S$8,000 – S$9,400",
-      "type": "Contract",
-      "skills": [
-        "Model Based Software Development",
-        "Data Wrangling",
-        "Amazon Bedrock"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/950f1e9080b6f1e329175b0577ef5722",
-      "posted": "2026-12-24T04:51:19.000Z"
     }
   ]
 }

@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-25T05:40:25.114Z",
+  "generatedAt": "2026-12-26T05:36:04.944Z",
   "articles": [
+    {
+      "source": "MIT Technology Review",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "description": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching ",
+      "published": "2026-12-25T10:00:00.000Z"
+    },
     {
       "source": "Data Center Dynamics",
       "title": "Maroc Telecom to merge Moov Africa and Celtiis in Benin",
@@ -77,41 +84,6 @@
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "description": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol",
       "published": "2026-12-23T17:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its pr",
-      "published": "2026-12-23T13:10:00.000Z"
-    },
-    {
-      "source": "DataEngineeringWeekly",
-      "title": "[From the Archives] Thinking Like a Data Engineer",
-      "url": "https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a",
-      "description": "A Journey Beyond Code &#8212; Toward Systems, Curiosity, and Confidence",
-      "published": "2026-12-23T04:53:20.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Why Data Center Curtailment Must Be Built into SLAs",
-      "url": "https://www.datacenterknowledge.com/energy-power-supply/why-data-center-curtailment-must-be-built-into-slas",
-      "description": "Data centers on conditional grid service must build curtailment into SLAs and prove performance with metered results, not promises.",
-      "published": "2026-12-22T23:26:45.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "A Tale Of Three Ethernets",
-      "url": "https://www.nextplatform.com/connect/2026/12/22/a-tale-of-three-ethernets/5318219",
-      "description": "",
-      "published": "2026-12-22T20:05:14.000Z"
-    },
-    {
-      "source": "The Next Platform",
-      "title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
-      "url": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
-      "description": "PARTNER CONTENT: A new center of gravity",
-      "published": "2026-12-22T16:00:00.000Z"
     }
   ]
 }

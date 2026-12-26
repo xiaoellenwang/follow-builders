@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:40:25.114Z",
+  "generatedAt": "2026-12-26T05:36:04.944Z",
   "videos": [
     {
       "channel": "Lenny's Podcast",
@@ -28,13 +28,6 @@
       "url": "https://www.youtube.com/watch?v=9eHF1QqbN1A",
       "published": "2026-12-19T15:00:09.000Z",
       "description": "What B.F. Skinner's famous pigeon experiment reveals about why people can't stop shipping AI slop | Jeff Patton (Author of User Story Mapping)"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "The Best User Feedback Is On X",
-      "url": "https://www.youtube.com/watch?v=EjmTeMiDHXQ",
-      "published": "2026-12-18T16:00:24.000Z",
-      "description": "Why the Google team actively listens to harsh feedback on X | Melvin Johnson (Gemini Post-training lead)"
     }
   ]
 }
