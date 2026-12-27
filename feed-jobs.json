@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-12-26T05:36:04.944Z",
+  "generatedAt": "2026-12-27T05:27:17.265Z",
   "jobs": [
+    {
+      "title": "Full Stack Engineer (AI experience required)",
+      "company": "INTUIT RECRUITMENT PTE. LTD.",
+      "salary": "S$5,000 – S$7,600",
+      "type": "Contract",
+      "skills": [
+        "HTML + CSS",
+        "API Development",
+        "Front-End Architecture"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/6b459c68ea8d0323a87b6265181d210a",
+      "posted": "2026-12-26T23:51:13.000Z"
+    },
+    {
+      "title": "AI Engineer",
+      "company": "CARECAM PTE. LTD.",
+      "salary": "S$6,000 – S$8,000",
+      "type": "Full Time",
+      "skills": [
+        "Deep Learning",
+        "TensorFlow",
+        "Technical Documentation"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/d305bbd2936e8b70822dbe92a9f77bb6",
+      "posted": "2026-12-26T14:07:29.000Z"
+    },
     {
       "title": "AI / Data Scientist Project Manager",
       "company": "ACHIEVE CAREER CONSULTANT PTE LTD",
@@ -169,32 +195,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/9745c3a7efc033f41ebea4a94625b159",
       "posted": "2026-12-24T05:49:51.000Z"
-    },
-    {
-      "title": "AI Engineer (contract)",
-      "company": "NSEARCH GLOBAL PTE. LTD.",
-      "salary": "S$8,500 – S$12,500",
-      "type": "Contract",
-      "skills": [
-        "Web accessibility",
-        "AWS",
-        "TypeScript"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/de2e406aaea5ffcd68f4e7429d264ef8",
-      "posted": "2026-12-24T05:45:53.000Z"
-    },
-    {
-      "title": "Data Scientist (Machine Learning)",
-      "company": "FLINTEX CONSULTING PTE. LTD.",
-      "salary": "S$6,000 – S$8,500",
-      "type": "Contract",
-      "skills": [
-        "Dashboards",
-        "Validation",
-        "Data Pipeline"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/76d25bb62c7ef2aedc12cce81059ed50",
-      "posted": "2026-12-24T05:37:24.000Z"
     }
   ]
 }
