@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:27:17.265Z",
+  "generatedAt": "2026-12-28T05:56:04.597Z",
   "articles": [
     {
       "source": "MIT Technology Review",
@@ -7,55 +7,6 @@
       "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
       "description": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching ",
       "published": "2026-12-25T10:00:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Maroc Telecom to merge Moov Africa and Celtiis in Benin",
-      "url": "https://www.datacenterdynamics.com/en/news/maroc-telecom-to-merge-moov-africa-and-celtiis-in-benin/",
-      "description": "As part of an agreement with Beninese government",
-      "published": "2026-12-24T15:17:12.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "PJM Auction Falls 16.3 GW Short of Needed Power as Data Center Demand Grows",
-      "url": "https://www.datacenterknowledge.com/ai-data-centers/pjm-auction-falls-16-3-gw-short-of-needed-power-as-data-center-demand-grows",
-      "description": "PJM’s latest capacity auction highlights the challenge data center developers face in securing electricity across the region, as demand grows faster than available generation and state leaders call for emergency action.",
-      "published": "2026-12-24T15:13:22.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
-      "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
-      "description": "Company continues string of compute deals since Latitude acquisition",
-      "published": "2026-12-24T10:57:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Megaspeed to face criminal charges in Singapore - report",
-      "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
-      "description": "Firm has been linked to illegal supply of Nvidia GPUs to China",
-      "published": "2026-12-24T10:51:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
-      "url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
-      "description": "Japanese memory chip firm sets out to protect satellites from irradiation, a barely-understood problem no one wants to talk about",
-      "published": "2026-12-24T10:47:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Out now: The End of Year Supplement 2026",
-      "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/",
-      "description": "Reflecting on a tumultuous 12 months for the data center sector",
-      "published": "2026-12-24T10:41:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "description": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
-      "published": "2026-12-24T10:00:00.000Z"
     }
   ]
 }

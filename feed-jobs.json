@@ -1,31 +1,96 @@
 {
-  "generatedAt": "2026-12-27T05:27:17.265Z",
+  "generatedAt": "2026-12-28T05:56:04.597Z",
   "jobs": [
     {
-      "title": "Full Stack Engineer (AI experience required)",
-      "company": "INTUIT RECRUITMENT PTE. LTD.",
-      "salary": "S$5,000 – S$7,600",
-      "type": "Contract",
+      "title": "AI Research Engineer",
+      "company": "HUMMINGBIRD BIOSCIENCE PTE. LTD.",
+      "salary": "S$10,000 – S$20,000",
+      "type": "Full Time",
       "skills": [
-        "HTML + CSS",
-        "API Development",
-        "Front-End Architecture"
+        "Project Team Management",
+        "Operations",
+        "Automated Software Testing"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/6b459c68ea8d0323a87b6265181d210a",
-      "posted": "2026-12-26T23:51:13.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/a0c2db3042717c7d3917cdf2e1ee13b3",
+      "posted": "2026-12-28T04:11:48.000Z"
     },
     {
       "title": "AI Engineer",
-      "company": "CARECAM PTE. LTD.",
-      "salary": "S$6,000 – S$8,000",
+      "company": "MIKOMIKO PTE. LTD.",
+      "salary": "S$4,500 – S$7,800",
       "type": "Full Time",
       "skills": [
-        "Deep Learning",
-        "TensorFlow",
-        "Technical Documentation"
+        "Collaborate With Engineers",
+        "Comics",
+        "Multimodal AI"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/d305bbd2936e8b70822dbe92a9f77bb6",
-      "posted": "2026-12-26T14:07:29.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/36d2b6eff8fde07744d48812523362d1",
+      "posted": "2026-12-28T03:48:37.000Z"
+    },
+    {
+      "title": "Senior AI Engineer",
+      "company": "MARS CONSULTING PTE. LTD.",
+      "salary": "S$5,000 – S$8,000",
+      "type": "Full Time",
+      "skills": [
+        "Design",
+        "Regulatory Compliance",
+        "Data Pipeline"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/8c052e3266109586aa58221bb1d2a48d",
+      "posted": "2026-12-28T03:32:27.000Z"
+    },
+    {
+      "title": "AI Delivery Lead",
+      "company": "SIVANTOS PTE. LTD.",
+      "salary": "S$10,000 – S$13,000",
+      "type": "Permanent",
+      "skills": [
+        "Security",
+        "Development",
+        "Deliver Ongoing Business Intelligence"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/4dc9e1f5db3c4fd0cc447f67631542cd",
+      "posted": "2026-12-28T03:22:46.000Z"
+    },
+    {
+      "title": "AI Software Manager",
+      "company": "ADECCO PERSONNEL PTE LTD",
+      "salary": "S$8,000 – S$9,500",
+      "type": "Permanent",
+      "skills": [
+        "Technical Team Management",
+        "Transportation Route and Schedule Planning",
+        "Electronic Procurement"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/a5c022753229cb783b9587eff9135d40",
+      "posted": "2026-12-28T02:46:01.000Z"
+    },
+    {
+      "title": "Software Engineer (AI)",
+      "company": "STAR CAREER CONSULTING PTE. LTD.",
+      "salary": "S$6,000 – S$10,000",
+      "type": "Permanent",
+      "skills": [
+        "Microsoft Azure",
+        "Generative AI Application Development and Deployment",
+        "AWS"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/8b52952f2a7667374f7b676c19a78e23",
+      "posted": "2026-12-28T01:58:09.000Z"
+    },
+    {
+      "title": "Software Engineer (AI)",
+      "company": "STAR CAREER CONSULTING PTE. LTD.",
+      "salary": "S$6,000 – S$10,000",
+      "type": "Permanent",
+      "skills": [
+        "Microsoft Azure",
+        "Generative AI Application Development and Deployment",
+        "AWS"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/9c7a6d69409e4a053a54f8dd2981ea77",
+      "posted": "2026-12-28T01:53:51.000Z"
     },
     {
       "title": "AI / Data Scientist Project Manager",
@@ -41,19 +106,6 @@
       "posted": "2026-12-26T05:24:09.000Z"
     },
     {
-      "title": "AI Cloud Platform Engineer | Kubernetes & ML Infrastructure",
-      "company": "RANDSTAD PTE. LIMITED",
-      "salary": "S$7,000 – S$12,000",
-      "type": "Part Time",
-      "skills": [
-        "release requirements",
-        "Fault Diagnosis",
-        "Engineering Product Design Facilitation"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/68586821bc9076a34bfe11717c3c9c77",
-      "posted": "2026-12-26T03:06:26.000Z"
-    },
-    {
       "title": "Fullstack Engineer (AI Platform)",
       "company": "PERSOL SINGAPORE PTE. LTD.",
       "salary": "S$6,500 – S$7,500",
@@ -65,136 +117,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/612436bc2a730264ca93909f39d14abd",
       "posted": "2026-12-25T15:37:35.000Z"
-    },
-    {
-      "title": "Machine Learning Research Engineer (Garena)",
-      "company": "GARENA ONLINE PRIVATE LIMITED",
-      "salary": "S$7,000 – S$14,000",
-      "type": "Permanent",
-      "skills": [
-        "Speech",
-        "real-time applications",
-        "Reasoning Skills"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/95e44873f7e6018c453c28b06e537b6e",
-      "posted": "2026-12-25T03:33:09.000Z"
-    },
-    {
-      "title": "AI Full Stack Engineer (Garena)",
-      "company": "GARENA ONLINE PRIVATE LIMITED",
-      "salary": "S$7,000 – S$14,000",
-      "type": "Permanent",
-      "skills": [
-        "Ai",
-        "Quick Learning",
-        "Tools Development"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/d44f8a6ccbdaa90f43edd100128fb760",
-      "posted": "2026-12-25T03:29:46.000Z"
-    },
-    {
-      "title": "Quantitative Research Intern (AI & Systematic Investment Strategies, Capital Markets)",
-      "company": "TORCHCAST AI PTE. LTD.",
-      "salary": "S$2,600 – S$4,333",
-      "type": "Part Time",
-      "skills": [
-        "Results analysis",
-        "Science and Math",
-        "Pipeline Development"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/83eb7c1eadd5d0733fc7bf1eebe4b240",
-      "posted": "2026-12-24T08:28:15.000Z"
-    },
-    {
-      "title": "AI Research Intern (AI Research)",
-      "company": "TORCHCAST AI PTE. LTD.",
-      "salary": "S$2,600 – S$4,333",
-      "type": "Part Time",
-      "skills": [
-        "Independent Research",
-        "Deep Learning",
-        "Machine Learning"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/d44ac1f655a4ebb5f237b3309c4afb76",
-      "posted": "2026-12-24T08:26:48.000Z"
-    },
-    {
-      "title": "AI Engineer***",
-      "company": "ETHOS SEARCH ASSOCIATES PTE. LTD.",
-      "salary": "S$5,000 – S$8,000",
-      "type": "Contract",
-      "skills": [
-        "TensorFlow",
-        "Machine Learning",
-        "scikit-learn"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/980571e5c406967719d721ec8a7d1794",
-      "posted": "2026-12-24T08:19:22.000Z"
-    },
-    {
-      "title": "Senior AI Researcher (LLM Post-Training)",
-      "company": "SHOPEE IP SINGAPORE PRIVATE LIMITED",
-      "salary": "S$15,000 – S$22,000",
-      "type": "Permanent",
-      "skills": [
-        "Tool Selection",
-        "Mobile Testing",
-        "Multimodal AI"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/fc7a3bc002608cab7d2f4230a3a5fc9b",
-      "posted": "2026-12-24T07:33:06.000Z"
-    },
-    {
-      "title": "AI Engineer - #1927",
-      "company": "JOBSTER PRIVATE LTD.",
-      "salary": "S$10,000 – S$12,000",
-      "type": "Contract",
-      "skills": [
-        "Azure AI",
-        "A+",
-        "Amazon Bedrock"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/50e7162aa86e374c14b7bb090ca21aa5",
-      "posted": "2026-12-24T07:05:16.000Z"
-    },
-    {
-      "title": "Principal/Staff ML/AI Engineer, Product Engineering, STPG (Evergreen)",
-      "company": "MICRON SEMICONDUCTOR ASIA OPERATIONS PTE. LTD.",
-      "salary": "S$7,000 – S$13,500",
-      "type": "Full Time",
-      "skills": [
-        "Liaising with cross functional teams",
-        "Ai",
-        "Validation"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/0f440c2a71603d02891ae5d83b21069a",
-      "posted": "2026-12-24T06:13:13.000Z"
-    },
-    {
-      "title": "Principal/Staff ML/AI Engineer, Product Engineering, STPG (Evergreen)",
-      "company": "MICRON SEMICONDUCTOR ASIA OPERATIONS PTE. LTD.",
-      "salary": "S$8,000 – S$15,000",
-      "type": "Full Time",
-      "skills": [
-        "Machine Learning",
-        "large datasets",
-        "Workflow"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/9cb1d158ff71ca6117124b01934c6067",
-      "posted": "2026-12-24T06:08:48.000Z"
-    },
-    {
-      "title": "SMTS/MTS ML/AI Solutions Engineer - STPG NAND Product Engineering",
-      "company": "MICRON SEMICONDUCTOR ASIA OPERATIONS PTE. LTD.",
-      "salary": "S$8,000 – S$15,000",
-      "type": "Full Time",
-      "skills": [
-        "Computer Engineering",
-        "Continuous Improvement",
-        "Extensive Work Experience"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/9745c3a7efc033f41ebea4a94625b159",
-      "posted": "2026-12-24T05:49:51.000Z"
     }
   ]
 }

@@ -1,33 +1,4 @@
 {
-  "generatedAt": "2026-12-27T05:27:17.265Z",
-  "videos": [
-    {
-      "channel": "Lenny's Podcast",
-      "title": "Creating Is The New Scrolling",
-      "url": "https://www.youtube.com/watch?v=PHKlW6eSffw",
-      "published": "2026-12-26T12:00:37.000Z",
-      "description": "\"Instead of spending an hour doom scrolling on TikTok, you're spending an hour being creative and making something\" | Jack Brody (CPO of Suno)"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "Why AI is silently making everyone a creator | Inside the next creator economy",
-      "url": "https://www.youtube.com/watch?v=jYb8SDka3aw",
-      "published": "2026-12-22T13:30:00.000Z",
-      "description": "Suno is one of the fastest-growing consumer businesses of all time and one of the most under-the-radar success stories in AI. Jack Brody is its chief product officer, leading product, design, growth, and data science. Before Suno, he spent a decade at Snap, starting as a product designer and going o"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "How Post-Training Actually Works",
-      "url": "https://www.youtube.com/watch?v=VbF00nrg1s8",
-      "published": "2026-12-21T15:00:06.000Z",
-      "description": "An 80-second explanation of AI post-training | Melvin Johnson (Gemini Post-Training Lead"
-    },
-    {
-      "channel": "Lenny's Podcast",
-      "title": "How Google Trains Their Models On Design",
-      "url": "https://www.youtube.com/watch?v=x8KhPIN4RrA",
-      "published": "2026-12-20T16:00:09.000Z",
-      "description": "How Google teaches their models to have taste | Melvin Johnson (Gemini Post-Training Lead)"
-    }
-  ]
+  "generatedAt": "2026-12-28T05:56:04.597Z",
+  "videos": []
 }
