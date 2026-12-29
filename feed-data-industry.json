@@ -1,12 +1,47 @@
 {
-  "generatedAt": "2026-12-28T05:56:04.597Z",
+  "generatedAt": "2026-12-29T06:54:12.510Z",
   "articles": [
     {
+      "source": "Data Center Knowledge",
+      "title": "Global Data Center Battle Spills into Courts",
+      "url": "https://www.datacenterknowledge.com/business/global-data-center-battle-spills-into-courts",
+      "description": "Residents in Japan and Virginia are taking data center developers to court, adding a legal front to a broader fight over the infrastructure, costs and community impacts tied to the AI buildout.",
+      "published": "2026-12-28T16:54:06.000Z"
+    },
+    {
+      "source": "Ars Technica Tech",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "description": "\n                        The good, the bad, and the hype of AI's role in today's security regimens.\n                    ",
+      "published": "2026-12-28T13:00:38.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+      "description": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
+      "published": "2026-12-28T11:40:31.000Z"
+    },
+    {
       "source": "MIT Technology Review",
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "description": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching ",
-      "published": "2026-12-25T10:00:00.000Z"
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "description": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
+      "published": "2026-12-28T10:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "description": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s",
+      "published": "2026-12-28T10:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+      "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+      "description": "Yet to be deployed in live grid operations",
+      "published": "2026-12-28T08:01:07.000Z"
     }
   ]
 }
