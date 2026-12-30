@@ -1,18 +1,174 @@
 {
-  "generatedAt": "2026-12-29T06:54:12.510Z",
+  "generatedAt": "2026-12-30T05:57:32.771Z",
   "jobs": [
     {
-      "title": "AI Governance Consultant",
-      "company": "OX CONSULTANCY PTE. LTD.",
-      "salary": "S$9,000 – S$11,000",
+      "title": "Software Engineering, Machine Learning",
+      "company": "FACEBOOK SINGAPORE PTE. LTD.",
+      "salary": "S$13,500 – S$20,840",
+      "type": "Permanent",
+      "skills": [
+        "TensorFlow",
+        "Machine Learning",
+        "Scalability"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/7b5ab8a51c9b5fcf36823d35892603cc",
+      "posted": "2026-12-30T05:12:49.000Z"
+    },
+    {
+      "title": "Data Engineer/Scientist",
+      "company": "INTERSOFTKK (SINGAPORE) PTE. LTD.",
+      "salary": "S$6,000 – S$7,000",
       "type": "Contract",
       "skills": [
-        "Regulatory Risk Assessment",
-        "Regulatory Compliance",
-        "Development"
+        "Machine Learning",
+        "Dashboards",
+        "Scala"
       ],
-      "url": "https://www.mycareersfuture.gov.sg/job/77158557a119258c736f692bb1a5f981",
-      "posted": "2026-12-29T05:34:11.000Z"
+      "url": "https://www.mycareersfuture.gov.sg/job/ff6cd9a5711b977c1efd95b9ac886577",
+      "posted": "2026-12-30T04:14:46.000Z"
+    },
+    {
+      "title": "Computer Vision Engineer",
+      "company": "RED ALPHA CYBERSECURITY PTE. LTD.",
+      "salary": "S$6,000 – S$8,500",
+      "type": "Contract",
+      "skills": [
+        "Independent Research",
+        "Deep Learning",
+        "TensorFlow"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/fb0116548afbf6bdf631a0267ea7636d",
+      "posted": "2026-12-30T03:40:24.000Z"
+    },
+    {
+      "title": "Security Engineer – Agentic AI Security",
+      "company": "RED ALPHA CYBERSECURITY PTE. LTD.",
+      "salary": "S$7,000 – S$10,000",
+      "type": "Contract",
+      "skills": [
+        "Mitigation",
+        "Data Protection",
+        "Retrieval-Augmented Generation (RAG)"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/8a299ba6c8ef33d1a71af9ea1067c73c",
+      "posted": "2026-12-30T03:38:19.000Z"
+    },
+    {
+      "title": "Data Engineer (strong in Python, permanent with bonuses) Salary around $9500 +",
+      "company": "RECRUIT EXPRESS PTE LTD",
+      "salary": "S$7,500 – S$9,700",
+      "type": "Permanent",
+      "skills": [
+        "Expert Systems",
+        "Computer Engineering",
+        "Integrated Supply Chain Management"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/c25c27328ce0ca5d8ad96c8c96a5e1e6",
+      "posted": "2026-12-30T03:36:38.000Z"
+    },
+    {
+      "title": "Junior AI / ML Engineer #10481",
+      "company": "ANRADUS PTE. LTD.",
+      "salary": "S$3,000 – S$4,500",
+      "type": "Full Time",
+      "skills": [
+        "documentation of test results",
+        "Ai",
+        "Distributed Platforms"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/4fbff0c17faa75c2d75747b01529a974",
+      "posted": "2026-12-30T02:48:19.000Z"
+    },
+    {
+      "title": "AI Engineer",
+      "company": "COGNIZANT TECHNOLOGY SOLUTIONS ASIA PACIFIC PTE. LTD.",
+      "salary": "S$7,500 – S$10,000",
+      "type": "Permanent",
+      "skills": [
+        "Design",
+        "AI Agents",
+        "Enterprise Services"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/4cbb906a9b0c82d35876a3a3084425d4",
+      "posted": "2026-12-30T02:18:29.000Z"
+    },
+    {
+      "title": "M02 - ML/AI Engineer (FAM)",
+      "company": "FPT ASIA PACIFIC PTE. LTD.",
+      "salary": "S$9,000 – S$10,000",
+      "type": "Permanent",
+      "skills": [
+        "Ai",
+        "Retrieval-Augmented Generation (RAG)",
+        "Fraud Investigation Planning and Execution"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/3a31512e6e0040e83c2c338e09b2b4e0",
+      "posted": "2026-12-30T02:01:21.000Z"
+    },
+    {
+      "title": "AI Engineer (AI Products)",
+      "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+      "salary": "S$5,000 – S$9,500",
+      "type": "Contract",
+      "skills": [
+        "training procedures",
+        "re-engineering projects",
+        "AI Governance"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/a421f78661c056ce9bb7c1c331c4fdf3",
+      "posted": "2026-12-30T01:24:55.000Z"
+    },
+    {
+      "title": "Lead / Expert AI Architect",
+      "company": "DUOTECH PTE. LTD.",
+      "salary": "S$13,000 – S$18,000",
+      "type": "Permanent",
+      "skills": [
+        "Machine Learning",
+        "Cloud Monitoring",
+        "Time Series Analysis"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/0e951a564f3f9e2ef1d2cfbd5022e578",
+      "posted": "2026-12-29T10:07:03.000Z"
+    },
+    {
+      "title": "AI Engineer",
+      "company": "TAIDII PTE. LTD.",
+      "salary": "S$4,000 – S$6,000",
+      "type": "Full Time",
+      "skills": [
+        "Back-End Systems",
+        "Workflow Automation",
+        "Search Engine Technology"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/2f776ad92b31765ec0de0526ab210acc",
+      "posted": "2026-12-29T09:44:56.000Z"
+    },
+    {
+      "title": "Applied AI Engineer (Agentic AI & ML)",
+      "company": "FLINTEX CONSULTING PTE. LTD.",
+      "salary": "S$6,000 – S$8,500",
+      "type": "Contract",
+      "skills": [
+        "Learning Platform",
+        "DevOps",
+        "Design Patterns"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/f7ab7be8ecf83dd67954620c73501a0c",
+      "posted": "2026-12-29T08:35:09.000Z"
+    },
+    {
+      "title": "AI Specialist",
+      "company": "SEMBCORP UTILITIES PTE LTD",
+      "salary": "S$7,000 – S$10,000",
+      "type": "Permanent",
+      "skills": [
+        "Machine Learning",
+        "Utility Industry",
+        "Forecasting"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/c016d4a15622232fc4004e2a5461839f",
+      "posted": "2026-12-29T08:18:21.000Z"
     },
     {
       "title": "Full‑Stack Applied AI Engineer (Agentic AI)",
@@ -28,58 +184,6 @@
       "posted": "2026-12-29T05:25:12.000Z"
     },
     {
-      "title": "Data Scientist / Applied AI Engineer – YOLO & Video Analytics",
-      "company": "FLINTEX CONSULTING PTE. LTD.",
-      "salary": "S$6,000 – S$8,000",
-      "type": "Contract",
-      "skills": [
-        "Development",
-        "version releases",
-        "Tracking Systems"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/0b95842cf4ab31cce04110e2d8efb0d1",
-      "posted": "2026-12-29T05:00:56.000Z"
-    },
-    {
-      "title": "Senior Data Engineer, Databricks & AI Automation",
-      "company": "FLINTEX CONSULTING PTE. LTD.",
-      "salary": "S$6,500 – S$8,500",
-      "type": "Permanent",
-      "skills": [
-        "Business Data Analysis",
-        "Collaborate With Engineers",
-        "PySpark"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/f149139d518aeb8f3dcfa3f060a63e05",
-      "posted": "2026-12-29T04:44:46.000Z"
-    },
-    {
-      "title": "Senior Data & AI Engineer",
-      "company": "RANDSTAD PTE. LIMITED",
-      "salary": "S$7,500 – S$8,500",
-      "type": "Full Time",
-      "skills": [
-        "Customer Segmentation",
-        "Troubleshooting",
-        "Development"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/29072620f6b6dfb1b988805966a93f68",
-      "posted": "2026-12-29T04:03:14.000Z"
-    },
-    {
-      "title": "Technical Support Engineer (CCTV, Door Access, Network, AI Analytics, etc)",
-      "company": "VISKOU SYSTEM PTE. LTD.",
-      "salary": "S$3,500 – S$5,500",
-      "type": "Full Time",
-      "skills": [
-        "Graduate Recruitment",
-        "Incentives",
-        "Root Cause Analysis"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/d9b715593f3f242e0d4fd2aec827cb8c",
-      "posted": "2026-12-29T03:22:58.000Z"
-    },
-    {
       "title": "AI Engineer",
       "company": "EQUATORIAL MARINE FUEL MANAGEMENT SERVICES PTE. LTD.",
       "salary": "S$5,000 – S$6,000",
@@ -91,110 +195,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/26071120615ef3ae66ea038947132bfc",
       "posted": "2026-12-29T02:29:01.000Z"
-    },
-    {
-      "title": "Machine Learning Researcher",
-      "company": "CGG SERVICES (SINGAPORE) PTE. LTD.",
-      "salary": "S$6,500 – S$8,500",
-      "type": "Permanent",
-      "skills": [
-        "TensorFlow",
-        "Machine Learning",
-        "Mathematics"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/4ee56d7efb303707a5dc6774fdb18b3f",
-      "posted": "2026-12-29T02:24:13.000Z"
-    },
-    {
-      "title": "Technical Lead, Gen AI",
-      "company": "HAYS SPECIALIST RECRUITMENT PTE. LTD.",
-      "salary": "S$7,500 – S$9,000",
-      "type": "Full Time",
-      "skills": [
-        "Scalability",
-        "Kubernetes",
-        "governance framework"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/3f816fcec6fab54567594a5003059139",
-      "posted": "2026-12-29T01:39:15.000Z"
-    },
-    {
-      "title": "AI Developer 2",
-      "company": "ILLUMINA INTERNATIONAL GENOMICS PTE. LTD.",
-      "salary": "S$6,400 – S$8,700",
-      "type": "Permanent",
-      "skills": [
-        "JSON",
-        "Enterprise Integration Solution",
-        "AI Agents"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/82939f90bd14f283133ff46694aa1992",
-      "posted": "2026-12-29T01:22:28.000Z"
-    },
-    {
-      "title": "AI Security Researcher",
-      "company": "PERSOL SINGAPORE PTE. LTD.",
-      "salary": "S$8,000 – S$15,000",
-      "type": "Contract",
-      "skills": [
-        "CCS",
-        "TensorFlow",
-        "Ai"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/e7fb82baa179b2e652611ed7a178efe7",
-      "posted": "2026-12-29T00:53:23.000Z"
-    },
-    {
-      "title": "AI/ML ENGINEER",
-      "company": "ADECCO PERSONNEL PTE LTD",
-      "salary": "S$8,000 – S$15,000",
-      "type": "Contract",
-      "skills": [
-        "Data Protection",
-        "TensorFlow",
-        "Model Serving"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/e1a3070a8b57353aeef93090cd9d1c8c",
-      "posted": "2026-12-28T09:59:26.000Z"
-    },
-    {
-      "title": "Artificial Intelligence Engineers",
-      "company": "ES TECH CONSULTANCY PTE. LTD.",
-      "salary": "S$7,200 – S$10,000",
-      "type": "Contract",
-      "skills": [
-        "Ai",
-        "Generative AI Model Development and Fine Tuning",
-        "Amazon Bedrock"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/887ca947214e837ae3121dc2c1b59d7d",
-      "posted": "2026-12-28T07:08:22.000Z"
-    },
-    {
-      "title": "AI Engineer",
-      "company": "MIKOMIKO PTE. LTD.",
-      "salary": "S$4,500 – S$7,800",
-      "type": "Full Time",
-      "skills": [
-        "Collaborate With Engineers",
-        "Comics",
-        "Multimodal AI"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/36d2b6eff8fde07744d48812523362d1",
-      "posted": "2026-12-28T03:48:37.000Z"
-    },
-    {
-      "title": "Senior AI Engineer",
-      "company": "MARS CONSULTING PTE. LTD.",
-      "salary": "S$5,000 – S$8,000",
-      "type": "Full Time",
-      "skills": [
-        "Design",
-        "Regulatory Compliance",
-        "Data Pipeline"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/8c052e3266109586aa58221bb1d2a48d",
-      "posted": "2026-12-28T03:32:27.000Z"
     }
   ]
 }

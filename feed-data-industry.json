@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-29T06:54:12.510Z",
+  "generatedAt": "2026-12-30T05:57:32.771Z",
   "articles": [
+    {
+      "source": "Data Center Knowledge",
+      "title": "CoreWeave Adds Wireless Security to Protect AI Data Centers",
+      "url": "https://www.datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers",
+      "description": "Matt Bellingeri, CoreWeave's head of data center security, discusses the growing threat from unauthorized wireless devices, why traditional security controls can miss them and how the company plans to expand monitoring across its facilities.",
+      "published": "2026-12-29T14:30:52.000Z"
+    },
+    {
+      "source": "Data Center Knowledge",
+      "title": "Singapore Charges Megaspeed in $162M Nvidia Server Transfer Case",
+      "url": "https://www.datacenterknowledge.com/infrastructure/singapore-charges-megaspeed-in-162m-nvidia-server-transfer-case",
+      "description": "Prosecutors allege the cloud computing company conspired to transfer 576 servers containing Nvidia chips. The case exposes weaknesses in tracking AI hardware through international supply chains.",
+      "published": "2026-12-29T13:33:54.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "description": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extende",
+      "published": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "description": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-disco",
+      "published": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+      "description": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+      "published": "2026-12-29T08:01:00.000Z"
+    },
     {
       "source": "Data Center Knowledge",
       "title": "Global Data Center Battle Spills into Courts",
