@@ -1,4 +1,26 @@
 {
-  "generatedAt": "2026-12-30T05:57:32.771Z",
-  "videos": []
+  "generatedAt": "2026-12-31T05:58:40.125Z",
+  "videos": [
+    {
+      "channel": "Lenny's Podcast",
+      "title": "The Problem With 996 Hustle Culture",
+      "url": "https://www.youtube.com/watch?v=MDm1dJibiTQ",
+      "published": "2026-12-29T13:00:20.000Z",
+      "description": "Working 996 just to say you work hard? Suno CPO Jack Brody isn't buying it."
+    },
+    {
+      "channel": "Lenny's Podcast",
+      "title": "What Music History Says About AI",
+      "url": "https://www.youtube.com/watch?v=EnVM0kVMoHg",
+      "published": "2026-12-27T13:00:06.000Z",
+      "description": "Bob Dylan got booed for playing the electric guitar. Suno CPO Jack Brody shares what music history can teach us about the future of AI adoption."
+    },
+    {
+      "channel": "Lenny's Podcast",
+      "title": "Creating Is The New Scrolling",
+      "url": "https://www.youtube.com/watch?v=PHKlW6eSffw",
+      "published": "2026-12-26T12:00:37.000Z",
+      "description": "\"Instead of spending an hour doom scrolling on TikTok, you're spending an hour being creative and making something\" | Jack Brody (CPO of Suno)"
+    }
+  ]
 }
