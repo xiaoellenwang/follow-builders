@@ -1,6 +1,110 @@
 {
-  "generatedAt": "2026-12-31T05:58:40.125Z",
+  "generatedAt": "2027-01-01T06:28:20.386Z",
   "jobs": [
+    {
+      "title": "AI ENGINEER",
+      "company": "PIXEL AUTOMATION PTE. LTD.",
+      "salary": "S$5,000 – S$7,000",
+      "type": "Full Time",
+      "skills": [
+        "Machine Learning",
+        "Design",
+        "large datasets"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/f94161e6cbe748d7539b3b9c761d90fb",
+      "posted": "2026-12-31T08:53:44.000Z"
+    },
+    {
+      "title": "261013248 Senior FX Cross Border Payments and AI Engineer (Vice President)",
+      "company": "CITIBANK N.A.",
+      "salary": "S$14,300 – S$19,000",
+      "type": "Full Time",
+      "skills": [
+        "Liaising with cross functional teams",
+        "Design",
+        "working with IT systems"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/2f76425991eda7b4efd39d4075ab42f0",
+      "posted": "2026-12-31T08:53:02.000Z"
+    },
+    {
+      "title": "FullStack Software Engineer Graduate, (TikTok Client — AI-Powered Audio & Video Creation) - 2027 Start",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$8,000 – S$16,000",
+      "type": "Permanent",
+      "skills": [
+        "Teamwork",
+        "Computer Engineering",
+        "Object Oriented Concepts"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/b53f45aab0ea6c5dfa91b24e4735dac5",
+      "posted": "2026-12-31T07:36:26.000Z"
+    },
+    {
+      "title": "Fullstack Engineer (Data Application & AI Agent), TikTok Live - Singapore",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$8,000 – S$16,000",
+      "type": "Permanent",
+      "skills": [
+        "Wealth Management",
+        "Asset Management",
+        "CSS"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/9b3f225a367781509ed1792f2b7a01de",
+      "posted": "2026-12-31T07:34:16.000Z"
+    },
+    {
+      "title": "Fullstack Engineer (Data Application & AI Agent) - TikTok Live - Singapore",
+      "company": "TIKTOK PTE. LTD.",
+      "salary": "S$14,000 – S$28,000",
+      "type": "Permanent",
+      "skills": [
+        "Wealth Management",
+        "Asset Management",
+        "CSS"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/b7902b8ec6823c09a991030acd972537",
+      "posted": "2026-12-31T07:33:29.000Z"
+    },
+    {
+      "title": "AI/ML Engineer",
+      "company": "TEMUS PTE. LTD.",
+      "salary": "S$5,000 – S$9,000",
+      "type": "Full Time",
+      "skills": [
+        "Ai",
+        "Generative AI Application Development and Deployment",
+        "Reinforcement Learning"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/06f5e5bd48b25d0a2f198031d7d8b290",
+      "posted": "2026-12-31T07:23:04.000Z"
+    },
+    {
+      "title": "Full Stack AI Engineer",
+      "company": "RAPSYS TECHNOLOGIES PTE. LTD.",
+      "salary": "S$6,500 – S$7,500",
+      "type": "Contract",
+      "skills": [
+        "Automation Management in Product Development",
+        "Claude API",
+        "Diagnostics"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/311a4241307a9bd7c2c3620ee04d2a5c",
+      "posted": "2026-12-31T07:13:16.000Z"
+    },
+    {
+      "title": "AI Engineer",
+      "company": "RAPSYS TECHNOLOGIES PTE. LTD.",
+      "salary": "S$6,500 – S$7,500",
+      "type": "Contract",
+      "skills": [
+        "Ai",
+        "Automation Management in Product Development",
+        "Claude API"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/e4d8667117dd4d817808a3768d08e402",
+      "posted": "2026-12-31T07:04:36.000Z"
+    },
     {
       "title": "Data Scientist (Machine Learning)",
       "company": "FLINTEX CONSULTING PTE. LTD.",
@@ -91,110 +195,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/e042fbc622fa1c3bc43f6a851067477d",
       "posted": "2026-12-31T02:54:22.000Z"
-    },
-    {
-      "title": "[T04] Machine Learning Engineer (ML) - Permanent Role",
-      "company": "TALENTSIS PTE. LTD.",
-      "salary": "S$5,500 – S$6,500",
-      "type": "Permanent",
-      "skills": [
-        "API Development",
-        "Liaising with cross functional teams",
-        "Collaborate With Engineers"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/1ef1b56cbcaa4025ce37c4afc9c363fe",
-      "posted": "2026-12-31T02:41:36.000Z"
-    },
-    {
-      "title": "Full Stack (Java/Springboot and AI application) up to 8000 SGD in public sector",
-      "company": "BGC GROUP PTE. LTD.",
-      "salary": "S$6,000 – S$8,000",
-      "type": "Contract",
-      "skills": [
-        "Ai",
-        "CSS",
-        "PHP"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/71ea2abd56a9221a70443cb94d0b6ea2",
-      "posted": "2026-12-31T02:22:12.000Z"
-    },
-    {
-      "title": "Research Fellow (Artificial Intelligence)",
-      "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-      "salary": "S$6,000 – S$12,000",
-      "type": "Contract",
-      "skills": [
-        "Data Fusion",
-        "Idea Generation",
-        "Automation Technology"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/f95af9886a80753514678f8c95bf8825",
-      "posted": "2026-12-30T08:49:26.000Z"
-    },
-    {
-      "title": "Senior AI/ML Engineer",
-      "company": "INCOME INSURANCE LIMITED",
-      "salary": "S$9,000 – S$15,000",
-      "type": "Permanent",
-      "skills": [
-        "Game Artificial Intelligence Development",
-        "Business Design",
-        "Architectural Patterns"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/30ec789a16098ddde72f7b920302b781",
-      "posted": "2026-12-30T08:31:56.000Z"
-    },
-    {
-      "title": "AI Application Engineer",
-      "company": "COGNIZANT TECHNOLOGY SOLUTIONS ASIA PACIFIC PTE. LTD.",
-      "salary": "S$8,000 – S$11,000",
-      "type": "Permanent",
-      "skills": [
-        "Ai",
-        "Development of Prototypes",
-        "TypeScript"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/23a21a258ca8c8223a745e311c8f0741",
-      "posted": "2026-12-30T07:21:31.000Z"
-    },
-    {
-      "title": "AI Engineer",
-      "company": "MERIDIAN & SATURN CAPITAL PTE. LTD.",
-      "salary": "S$5,000 – S$10,000",
-      "type": "Full Time",
-      "skills": [
-        "TensorFlow",
-        "Machine Learning",
-        "Ai"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/d697df8cc5a49549430745ea33eb70ec",
-      "posted": "2026-12-30T07:18:13.000Z"
-    },
-    {
-      "title": "Research Scientist Intern, LLM-Native Recommendation Systems (PhD)",
-      "company": "FACEBOOK SINGAPORE PTE. LTD.",
-      "salary": "S$8,125 – S$11,333",
-      "type": "Internship/Attachment",
-      "skills": [
-        "Machine Learning",
-        "Ai",
-        "Inter-professional Collaboration"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/801c58ac04a7ddfd16023156bba8cbdf",
-      "posted": "2026-12-30T06:37:31.000Z"
-    },
-    {
-      "title": "Data Engineer/Scientist",
-      "company": "INTERSOFTKK (SINGAPORE) PTE. LTD.",
-      "salary": "S$6,000 – S$7,000",
-      "type": "Contract",
-      "skills": [
-        "Machine Learning",
-        "Dashboards",
-        "Scala"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/ff6cd9a5711b977c1efd95b9ac886577",
-      "posted": "2026-12-30T04:14:46.000Z"
     }
   ]
 }

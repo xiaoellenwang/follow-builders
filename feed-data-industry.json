@@ -1,19 +1,54 @@
 {
-  "generatedAt": "2026-12-31T05:58:40.125Z",
+  "generatedAt": "2027-01-01T06:28:20.386Z",
   "articles": [
+    {
+      "source": "Data Center Dynamics",
+      "title": "US to set 15% tariff on refined copper imports",
+      "url": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+      "description": "New year, new costs",
+      "published": "2026-12-31T22:30:31.000Z"
+    },
+    {
+      "source": "DataEngineeringWeekly",
+      "title": "DEW 2027 - Trends & Predictions",
+      "url": "https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions",
+      "description": "From 2026&#8217;s unforgiving AI agents to 2027&#8217;s shifts in data modeling, infrastructure, and decision engineering&#8212;a roadmap for what to learn next",
+      "published": "2026-12-31T19:15:02.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+      "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+      "description": "Requires $8bn in additional capital spending",
+      "published": "2026-12-31T17:03:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network",
+      "url": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/",
+      "description": "Starlink for the Moon",
+      "published": "2026-12-31T16:46:33.000Z"
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "description": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the",
+      "published": "2026-12-31T10:00:00.000Z"
+    },
+    {
+      "source": "Data Center Dynamics",
+      "title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+      "url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
+      "description": "$3.2m pre-seed ODC startup taps flight-proven manufacturer for tricky engineering challenges",
+      "published": "2026-12-31T08:00:48.000Z"
+    },
     {
       "source": "Data Center Dynamics",
       "title": "The AI boom is creating a new opportunity in urban mining",
       "url": "https://www.datacenterdynamics.com/en/opinions/the-ai-boom-is-creating-a-new-opportunity-in-urban-mining/",
       "description": "A product's useful life is not necessarily the end of its value",
       "published": "2026-12-30T15:30:45.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "From coal and Bitcoins to sandwiches and AI",
-      "url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
-      "description": "DCD visits TeraWulf’s Lake Mariner campus in Buffalo, New York",
-      "published": "2026-12-30T12:00:44.000Z"
     },
     {
       "source": "MIT Technology Review",
@@ -37,13 +72,6 @@
       "published": "2026-12-30T10:00:00.000Z"
     },
     {
-      "source": "Data Center Dynamics",
-      "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
-      "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
-      "description": "Environmental groups voice concern over turbines' portable status",
-      "published": "2026-12-30T08:00:49.000Z"
-    },
-    {
       "source": "Data Center Knowledge",
       "title": "CoreWeave Adds Wireless Security to Protect AI Data Centers",
       "url": "https://www.datacenterknowledge.com/security-and-risk-management/coreweave-adds-wireless-security-to-protect-ai-data-centers",
@@ -63,41 +91,6 @@
       "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "description": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extende",
       "published": "2026-12-29T10:00:00.000Z"
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Four predictions for cybersecurity in 2027",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "description": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-disco",
-      "published": "2026-12-29T10:00:00.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
-      "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
-      "description": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
-      "published": "2026-12-29T08:01:00.000Z"
-    },
-    {
-      "source": "Data Center Knowledge",
-      "title": "Global Data Center Battle Spills into Courts",
-      "url": "https://www.datacenterknowledge.com/business/global-data-center-battle-spills-into-courts",
-      "description": "Residents in Japan and Virginia are taking data center developers to court, adding a legal front to a broader fight over the infrastructure, costs and community impacts tied to the AI buildout.",
-      "published": "2026-12-28T16:54:06.000Z"
-    },
-    {
-      "source": "Ars Technica Tech",
-      "title": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "description": "\n                        The good, the bad, and the hype of AI's role in today's security regimens.\n                    ",
-      "published": "2026-12-28T13:00:38.000Z"
-    },
-    {
-      "source": "Data Center Dynamics",
-      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
-      "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
-      "description": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem",
-      "published": "2026-12-28T11:40:31.000Z"
     }
   ]
 }
