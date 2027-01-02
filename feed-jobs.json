@@ -1,6 +1,84 @@
 {
-  "generatedAt": "2027-01-01T06:28:20.386Z",
+  "generatedAt": "2027-01-02T05:50:12.390Z",
   "jobs": [
+    {
+      "title": "AI / Data Scientist Project Manager",
+      "company": "ACHIEVE CAREER CONSULTANT PTE LTD",
+      "salary": "S$4,500 – S$6,500",
+      "type": "Contract",
+      "skills": [
+        "Ai",
+        "Microsoft Azure",
+        "Liaising with project stakeholders"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/a3c50c63ab00d5e060688f825c5efc19",
+      "posted": "2027-01-02T05:05:51.000Z"
+    },
+    {
+      "title": "Forward Deployed Engineer (AI Agents for Businesses)",
+      "company": "OTTER DIGITAL PTE. LTD.",
+      "salary": "S$5,500 – S$7,000",
+      "type": "Permanent",
+      "skills": [
+        "Requirements Gathering",
+        "Troubleshooting",
+        "Process Automation"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/be3924e8ce077e0d849f31a84fcdc964",
+      "posted": "2027-01-01T12:43:33.000Z"
+    },
+    {
+      "title": "Cloud Engineer / Architect – AI Infrastructure",
+      "company": "PERSOL SINGAPORE PTE. LTD.",
+      "salary": "S$8,800 – S$11,800",
+      "type": "Part Time",
+      "skills": [
+        "Client-Server Environment",
+        "Terraform",
+        "Cloud Administration"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/72706a05706b7f5091a24adee98467cb",
+      "posted": "2027-01-01T07:37:01.000Z"
+    },
+    {
+      "title": "Senior Software Engineer (React/ Java/ Gitlab CI/CD/ AI coding)",
+      "company": "PERSOL SINGAPORE PTE. LTD.",
+      "salary": "S$8,000 – S$11,800",
+      "type": "Full Time",
+      "skills": [
+        "Lead Generation",
+        "Technical Team Management",
+        "Engineering Safety and Security Standards"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/b03517ced178ef5442bdc92d366130b4",
+      "posted": "2027-01-01T07:25:48.000Z"
+    },
+    {
+      "title": "Project Coordinator (AI/ Data Analytics/ Digital Transformation/ Gen AI)",
+      "company": "PERSOL SINGAPORE PTE. LTD.",
+      "salary": "S$4,500 – S$7,000",
+      "type": "Full Time",
+      "skills": [
+        "Microsoft 365",
+        "Ai",
+        "Forecasting"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/171bc21a31ccb23fef1945f80b07c702",
+      "posted": "2027-01-01T07:12:32.000Z"
+    },
+    {
+      "title": "AI and Data Engineer",
+      "company": "SN REAL ESTATE PTE. LTD.",
+      "salary": "S$3,500 – S$4,500",
+      "type": "Full Time",
+      "skills": [
+        "Analyse Market Needs",
+        "Good Documentation Practices",
+        "Sales Support"
+      ],
+      "url": "https://www.mycareersfuture.gov.sg/job/29acbd81b40205f6774406cdaeaefb03",
+      "posted": "2027-01-01T06:48:10.000Z"
+    },
     {
       "title": "AI ENGINEER",
       "company": "PIXEL AUTOMATION PTE. LTD.",
@@ -39,32 +117,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/b53f45aab0ea6c5dfa91b24e4735dac5",
       "posted": "2026-12-31T07:36:26.000Z"
-    },
-    {
-      "title": "Fullstack Engineer (Data Application & AI Agent), TikTok Live - Singapore",
-      "company": "TIKTOK PTE. LTD.",
-      "salary": "S$8,000 – S$16,000",
-      "type": "Permanent",
-      "skills": [
-        "Wealth Management",
-        "Asset Management",
-        "CSS"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/9b3f225a367781509ed1792f2b7a01de",
-      "posted": "2026-12-31T07:34:16.000Z"
-    },
-    {
-      "title": "Fullstack Engineer (Data Application & AI Agent) - TikTok Live - Singapore",
-      "company": "TIKTOK PTE. LTD.",
-      "salary": "S$14,000 – S$28,000",
-      "type": "Permanent",
-      "skills": [
-        "Wealth Management",
-        "Asset Management",
-        "CSS"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/b7902b8ec6823c09a991030acd972537",
-      "posted": "2026-12-31T07:33:29.000Z"
     },
     {
       "title": "AI/ML Engineer",
@@ -130,58 +182,6 @@
       ],
       "url": "https://www.mycareersfuture.gov.sg/job/09088ca9118a4d2cf51965626e8f3bae",
       "posted": "2026-12-31T05:27:52.000Z"
-    },
-    {
-      "title": "AI Customer Engineer, Google Cloud - Singapore",
-      "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
-      "salary": "S$11,500 – S$23,000",
-      "type": "Full Time",
-      "skills": [
-        "Workshop Delivery",
-        "Analysis of Data Sources",
-        "Technical Customer Support"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/74e816565171c172c730c7a6c3fee94f",
-      "posted": "2026-12-31T03:36:47.000Z"
-    },
-    {
-      "title": "AI Algorithms Specialist  (Master",
-      "company": "REOLINK TECHNOLOGY PTE. LTD.",
-      "salary": "S$10,000 – S$18,000",
-      "type": "Permanent",
-      "skills": [
-        "Deep Learning",
-        "Compression",
-        "Machine Learning"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/6872cc33096d942dd34fcb4914e11c8c",
-      "posted": "2026-12-31T03:30:48.000Z"
-    },
-    {
-      "title": "Product Manager, Cross Sector Enterprises, Applied AI, DeepMind - Singapore",
-      "company": "GOOGLE ASIA PACIFIC PTE. LTD.",
-      "salary": "S$16,000 – S$32,000",
-      "type": "Full Time",
-      "skills": [
-        "Project Analysis",
-        "Machine Learning",
-        "Ai"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/3eab018991870b9101a7434dc4ca654e",
-      "posted": "2026-12-31T03:24:46.000Z"
-    },
-    {
-      "title": "ASSISTANT RESEARCH OFFICER (Data Analytics / Machine Learning)",
-      "company": "WILMAR INTERNATIONAL LIMITED",
-      "salary": "S$3,800 – S$5,500",
-      "type": "Permanent",
-      "skills": [
-        "Machine Learning",
-        "Computer Engineering",
-        "Programming Languages"
-      ],
-      "url": "https://www.mycareersfuture.gov.sg/job/f663f47f2ade3c73ca4d724537deb222",
-      "posted": "2026-12-31T02:55:48.000Z"
     },
     {
       "title": "Research Scientist (Machine Learning & Data Analytics)",
